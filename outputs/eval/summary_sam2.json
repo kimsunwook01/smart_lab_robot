@@ -1,0 +1,156 @@
+{
+ "mean_iou": 0.8612206721159527,
+ "iou_ge_0.5": 0.952063914780293,
+ "err3d_cm_median": 2.237064460609341,
+ "errxy_cm_median": 1.6407767621604956,
+ "err3d_surface_cm_median": 5.330993824866716,
+ "latency_ms": 97.58523272511755,
+ "n": 2253,
+ "by_lighting": {
+  "bright": {
+   "iou": 0.8809,
+   "err3d_cm": 2.2833,
+   "n": 751
+  },
+  "dark": {
+   "iou": 0.8361,
+   "err3d_cm": 2.2371,
+   "n": 751
+  },
+  "dim": {
+   "iou": 0.8666,
+   "err3d_cm": 2.2182,
+   "n": 751
+  }
+ },
+ "by_distance": {
+  "far": {
+   "iou": 0.8209,
+   "err3d_cm": 2.1368,
+   "n": 786
+  },
+  "mid": {
+   "iou": 0.8594,
+   "err3d_cm": 1.9205,
+   "n": 798
+  },
+  "near": {
+   "iou": 0.9108,
+   "err3d_cm": 3.9548,
+   "n": 669
+  }
+ },
+ "by_occlusion": {
+  "box": {
+   "iou": 0.8554,
+   "err3d_cm": 3.0463,
+   "n": 1098
+  },
+  "none": {
+   "iou": 0.8667,
+   "err3d_cm": 1.9228,
+   "n": 1155
+  }
+ },
+ "by_arrangement": {
+  "canonical": {
+   "iou": 0.8809,
+   "err3d_cm": 2.0907,
+   "n": 789
+  },
+  "seed101": {
+   "iou": 0.8439,
+   "err3d_cm": 2.3132,
+   "n": 735
+  },
+  "seed202": {
+   "iou": 0.8574,
+   "err3d_cm": 2.4874,
+   "n": 729
+  }
+ },
+ "by_bench": {
+  "bench_a1": {
+   "iou": 0.9062,
+   "err3d_cm": 1.6936,
+   "n": 450
+  },
+  "bench_a2": {
+   "iou": 0.8392,
+   "err3d_cm": 1.7585,
+   "n": 747
+  },
+  "bench_b1": {
+   "iou": 0.8732,
+   "err3d_cm": 5.7281,
+   "n": 348
+  },
+  "bench_b2": {
+   "iou": 0.8587,
+   "err3d_cm": 3.3345,
+   "n": 555
+  },
+  "fume_hood_a": {
+   "iou": 0.8179,
+   "err3d_cm": 1.8446,
+   "n": 153
+  }
+ },
+ "by_cls": {
+  "beaker": {
+   "iou": 0.8922,
+   "err3d_cm": 2.1935,
+   "n": 408
+  },
+  "bunsen burner": {
+   "iou": 0.6929,
+   "err3d_cm": 3.4474,
+   "n": 84
+  },
+  "desk lamp": {
+   "iou": 0.7928,
+   "err3d_cm": 11.8467,
+   "n": 90
+  },
+  "fire extinguisher": {
+   "iou": 0.9254,
+   "err3d_cm": 4.9899,
+   "n": 72
+  },
+  "first aid kit": {
+   "iou": 0.9522,
+   "err3d_cm": 3.8457,
+   "n": 108
+  },
+  "microscope": {
+   "iou": 0.8096,
+   "err3d_cm": 8.5842,
+   "n": 216
+  },
+  "plastic bottle": {
+   "iou": 0.9107,
+   "err3d_cm": 2.163,
+   "n": 204
+  },
+  "reagent bottle": {
+   "iou": 0.8935,
+   "err3d_cm": 1.1604,
+   "n": 747
+  },
+  "spray bottle": {
+   "iou": 0.9396,
+   "err3d_cm": 1.5689,
+   "n": 108
+  },
+  "test tube rack": {
+   "iou": 0.6012,
+   "err3d_cm": 15.5378,
+   "n": 162
+  },
+  "toolbox": {
+   "iou": 0.9316,
+   "err3d_cm": 11.4345,
+   "n": 54
+  }
+ }
+}

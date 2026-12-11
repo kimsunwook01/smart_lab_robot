@@ -1,0 +1,2254 @@
+stem,cls,name,pixels,lighting,distance,occlusion,arrangement,bench
+test_0000,reagent bottle,bottle_dark_a,435,bright,near,none,canonical,bench_a1
+test_0000,reagent bottle,bottle_dark_d,1515,bright,near,none,canonical,bench_a1
+test_0000,reagent bottle,bottle_clear_c,2425,bright,near,none,canonical,bench_a1
+test_0000,reagent bottle,bottle_clear_b,1234,bright,near,none,canonical,bench_a1
+test_0000,beaker,beaker_large,9259,bright,near,none,canonical,bench_a1
+test_0000,beaker,beaker_med,7374,bright,near,none,canonical,bench_a1
+test_0000,test tube rack,test_tube_rack,5087,bright,near,none,canonical,bench_a1
+test_0000,plastic bottle,bleach_bottle_a,2554,bright,near,none,canonical,bench_a1
+test_0001,reagent bottle,bottle_dark_a,435,dim,near,none,canonical,bench_a1
+test_0001,reagent bottle,bottle_dark_d,1515,dim,near,none,canonical,bench_a1
+test_0001,reagent bottle,bottle_clear_c,2425,dim,near,none,canonical,bench_a1
+test_0001,reagent bottle,bottle_clear_b,1234,dim,near,none,canonical,bench_a1
+test_0001,beaker,beaker_large,9259,dim,near,none,canonical,bench_a1
+test_0001,beaker,beaker_med,7374,dim,near,none,canonical,bench_a1
+test_0001,test tube rack,test_tube_rack,5087,dim,near,none,canonical,bench_a1
+test_0001,plastic bottle,bleach_bottle_a,2554,dim,near,none,canonical,bench_a1
+test_0002,reagent bottle,bottle_dark_a,435,dark,near,none,canonical,bench_a1
+test_0002,reagent bottle,bottle_dark_d,1515,dark,near,none,canonical,bench_a1
+test_0002,reagent bottle,bottle_clear_c,2425,dark,near,none,canonical,bench_a1
+test_0002,reagent bottle,bottle_clear_b,1234,dark,near,none,canonical,bench_a1
+test_0002,beaker,beaker_large,9259,dark,near,none,canonical,bench_a1
+test_0002,beaker,beaker_med,7374,dark,near,none,canonical,bench_a1
+test_0002,test tube rack,test_tube_rack,5087,dark,near,none,canonical,bench_a1
+test_0002,plastic bottle,bleach_bottle_a,2554,dark,near,none,canonical,bench_a1
+test_0003,reagent bottle,bottle_dark_a,435,bright,near,box,canonical,bench_a1
+test_0003,reagent bottle,bottle_dark_d,1515,bright,near,box,canonical,bench_a1
+test_0003,reagent bottle,bottle_clear_c,2425,bright,near,box,canonical,bench_a1
+test_0003,reagent bottle,bottle_clear_b,1234,bright,near,box,canonical,bench_a1
+test_0003,beaker,beaker_large,5018,bright,near,box,canonical,bench_a1
+test_0003,beaker,beaker_med,7374,bright,near,box,canonical,bench_a1
+test_0003,test tube rack,test_tube_rack,5087,bright,near,box,canonical,bench_a1
+test_0003,plastic bottle,bleach_bottle_a,2554,bright,near,box,canonical,bench_a1
+test_0004,reagent bottle,bottle_dark_a,435,dim,near,box,canonical,bench_a1
+test_0004,reagent bottle,bottle_dark_d,1515,dim,near,box,canonical,bench_a1
+test_0004,reagent bottle,bottle_clear_c,2425,dim,near,box,canonical,bench_a1
+test_0004,reagent bottle,bottle_clear_b,1234,dim,near,box,canonical,bench_a1
+test_0004,beaker,beaker_large,5018,dim,near,box,canonical,bench_a1
+test_0004,beaker,beaker_med,7374,dim,near,box,canonical,bench_a1
+test_0004,test tube rack,test_tube_rack,5087,dim,near,box,canonical,bench_a1
+test_0004,plastic bottle,bleach_bottle_a,2554,dim,near,box,canonical,bench_a1
+test_0005,reagent bottle,bottle_dark_a,435,dark,near,box,canonical,bench_a1
+test_0005,reagent bottle,bottle_dark_d,1515,dark,near,box,canonical,bench_a1
+test_0005,reagent bottle,bottle_clear_c,2425,dark,near,box,canonical,bench_a1
+test_0005,reagent bottle,bottle_clear_b,1234,dark,near,box,canonical,bench_a1
+test_0005,beaker,beaker_large,5018,dark,near,box,canonical,bench_a1
+test_0005,beaker,beaker_med,7374,dark,near,box,canonical,bench_a1
+test_0005,test tube rack,test_tube_rack,5087,dark,near,box,canonical,bench_a1
+test_0005,plastic bottle,bleach_bottle_a,2554,dark,near,box,canonical,bench_a1
+test_0006,reagent bottle,bottle_dark_a,851,bright,mid,none,canonical,bench_a1
+test_0006,reagent bottle,bottle_dark_d,767,bright,mid,none,canonical,bench_a1
+test_0006,reagent bottle,bottle_clear_c,1079,bright,mid,none,canonical,bench_a1
+test_0006,reagent bottle,bottle_clear_b,586,bright,mid,none,canonical,bench_a1
+test_0006,beaker,beaker_large,3686,bright,mid,none,canonical,bench_a1
+test_0006,beaker,beaker_med,3098,bright,mid,none,canonical,bench_a1
+test_0006,test tube rack,test_tube_rack,2116,bright,mid,none,canonical,bench_a1
+test_0006,bunsen burner,bunsen_burner,1830,bright,mid,none,canonical,bench_a1
+test_0006,plastic bottle,bleach_bottle_a,1439,bright,mid,none,canonical,bench_a1
+test_0007,reagent bottle,bottle_dark_a,851,dim,mid,none,canonical,bench_a1
+test_0007,reagent bottle,bottle_dark_d,767,dim,mid,none,canonical,bench_a1
+test_0007,reagent bottle,bottle_clear_c,1079,dim,mid,none,canonical,bench_a1
+test_0007,reagent bottle,bottle_clear_b,586,dim,mid,none,canonical,bench_a1
+test_0007,beaker,beaker_large,3686,dim,mid,none,canonical,bench_a1
+test_0007,beaker,beaker_med,3098,dim,mid,none,canonical,bench_a1
+test_0007,test tube rack,test_tube_rack,2116,dim,mid,none,canonical,bench_a1
+test_0007,bunsen burner,bunsen_burner,1830,dim,mid,none,canonical,bench_a1
+test_0007,plastic bottle,bleach_bottle_a,1439,dim,mid,none,canonical,bench_a1
+test_0008,reagent bottle,bottle_dark_a,851,dark,mid,none,canonical,bench_a1
+test_0008,reagent bottle,bottle_dark_d,767,dark,mid,none,canonical,bench_a1
+test_0008,reagent bottle,bottle_clear_c,1079,dark,mid,none,canonical,bench_a1
+test_0008,reagent bottle,bottle_clear_b,586,dark,mid,none,canonical,bench_a1
+test_0008,beaker,beaker_large,3686,dark,mid,none,canonical,bench_a1
+test_0008,beaker,beaker_med,3098,dark,mid,none,canonical,bench_a1
+test_0008,test tube rack,test_tube_rack,2116,dark,mid,none,canonical,bench_a1
+test_0008,bunsen burner,bunsen_burner,1830,dark,mid,none,canonical,bench_a1
+test_0008,plastic bottle,bleach_bottle_a,1439,dark,mid,none,canonical,bench_a1
+test_0009,reagent bottle,bottle_dark_a,851,bright,mid,box,canonical,bench_a1
+test_0009,reagent bottle,bottle_dark_d,767,bright,mid,box,canonical,bench_a1
+test_0009,reagent bottle,bottle_clear_c,1079,bright,mid,box,canonical,bench_a1
+test_0009,reagent bottle,bottle_clear_b,586,bright,mid,box,canonical,bench_a1
+test_0009,beaker,beaker_large,1812,bright,mid,box,canonical,bench_a1
+test_0009,beaker,beaker_med,3098,bright,mid,box,canonical,bench_a1
+test_0009,test tube rack,test_tube_rack,2116,bright,mid,box,canonical,bench_a1
+test_0009,bunsen burner,bunsen_burner,1830,bright,mid,box,canonical,bench_a1
+test_0009,plastic bottle,bleach_bottle_a,1439,bright,mid,box,canonical,bench_a1
+test_0010,reagent bottle,bottle_dark_a,851,dim,mid,box,canonical,bench_a1
+test_0010,reagent bottle,bottle_dark_d,767,dim,mid,box,canonical,bench_a1
+test_0010,reagent bottle,bottle_clear_c,1079,dim,mid,box,canonical,bench_a1
+test_0010,reagent bottle,bottle_clear_b,586,dim,mid,box,canonical,bench_a1
+test_0010,beaker,beaker_large,1812,dim,mid,box,canonical,bench_a1
+test_0010,beaker,beaker_med,3098,dim,mid,box,canonical,bench_a1
+test_0010,test tube rack,test_tube_rack,2116,dim,mid,box,canonical,bench_a1
+test_0010,bunsen burner,bunsen_burner,1830,dim,mid,box,canonical,bench_a1
+test_0010,plastic bottle,bleach_bottle_a,1439,dim,mid,box,canonical,bench_a1
+test_0011,reagent bottle,bottle_dark_a,851,dark,mid,box,canonical,bench_a1
+test_0011,reagent bottle,bottle_dark_d,767,dark,mid,box,canonical,bench_a1
+test_0011,reagent bottle,bottle_clear_c,1079,dark,mid,box,canonical,bench_a1
+test_0011,reagent bottle,bottle_clear_b,586,dark,mid,box,canonical,bench_a1
+test_0011,beaker,beaker_large,1812,dark,mid,box,canonical,bench_a1
+test_0011,beaker,beaker_med,3098,dark,mid,box,canonical,bench_a1
+test_0011,test tube rack,test_tube_rack,2116,dark,mid,box,canonical,bench_a1
+test_0011,bunsen burner,bunsen_burner,1830,dark,mid,box,canonical,bench_a1
+test_0011,plastic bottle,bleach_bottle_a,1439,dark,mid,box,canonical,bench_a1
+test_0012,reagent bottle,bottle_dark_a,380,bright,far,none,canonical,bench_a1
+test_0012,reagent bottle,bottle_dark_d,394,bright,far,none,canonical,bench_a1
+test_0012,reagent bottle,bottle_clear_c,499,bright,far,none,canonical,bench_a1
+test_0012,reagent bottle,bottle_clear_b,293,bright,far,none,canonical,bench_a1
+test_0012,beaker,beaker_large,1671,bright,far,none,canonical,bench_a1
+test_0012,beaker,beaker_med,1381,bright,far,none,canonical,bench_a1
+test_0012,test tube rack,test_tube_rack,939,bright,far,none,canonical,bench_a1
+test_0012,bunsen burner,bunsen_burner,745,bright,far,none,canonical,bench_a1
+test_0012,plastic bottle,bleach_bottle_a,698,bright,far,none,canonical,bench_a1
+test_0012,fire extinguisher,extinguisher_a,209,bright,far,none,canonical,bench_a1
+test_0013,reagent bottle,bottle_dark_a,380,dim,far,none,canonical,bench_a1
+test_0013,reagent bottle,bottle_dark_d,394,dim,far,none,canonical,bench_a1
+test_0013,reagent bottle,bottle_clear_c,499,dim,far,none,canonical,bench_a1
+test_0013,reagent bottle,bottle_clear_b,293,dim,far,none,canonical,bench_a1
+test_0013,beaker,beaker_large,1671,dim,far,none,canonical,bench_a1
+test_0013,beaker,beaker_med,1381,dim,far,none,canonical,bench_a1
+test_0013,test tube rack,test_tube_rack,939,dim,far,none,canonical,bench_a1
+test_0013,bunsen burner,bunsen_burner,745,dim,far,none,canonical,bench_a1
+test_0013,plastic bottle,bleach_bottle_a,698,dim,far,none,canonical,bench_a1
+test_0013,fire extinguisher,extinguisher_a,209,dim,far,none,canonical,bench_a1
+test_0014,reagent bottle,bottle_dark_a,380,dark,far,none,canonical,bench_a1
+test_0014,reagent bottle,bottle_dark_d,394,dark,far,none,canonical,bench_a1
+test_0014,reagent bottle,bottle_clear_c,499,dark,far,none,canonical,bench_a1
+test_0014,reagent bottle,bottle_clear_b,293,dark,far,none,canonical,bench_a1
+test_0014,beaker,beaker_large,1671,dark,far,none,canonical,bench_a1
+test_0014,beaker,beaker_med,1381,dark,far,none,canonical,bench_a1
+test_0014,test tube rack,test_tube_rack,939,dark,far,none,canonical,bench_a1
+test_0014,bunsen burner,bunsen_burner,745,dark,far,none,canonical,bench_a1
+test_0014,plastic bottle,bleach_bottle_a,698,dark,far,none,canonical,bench_a1
+test_0014,fire extinguisher,extinguisher_a,209,dark,far,none,canonical,bench_a1
+test_0015,reagent bottle,bottle_dark_a,380,bright,far,box,canonical,bench_a1
+test_0015,reagent bottle,bottle_dark_d,394,bright,far,box,canonical,bench_a1
+test_0015,reagent bottle,bottle_clear_c,499,bright,far,box,canonical,bench_a1
+test_0015,reagent bottle,bottle_clear_b,293,bright,far,box,canonical,bench_a1
+test_0015,beaker,beaker_large,799,bright,far,box,canonical,bench_a1
+test_0015,beaker,beaker_med,1381,bright,far,box,canonical,bench_a1
+test_0015,test tube rack,test_tube_rack,939,bright,far,box,canonical,bench_a1
+test_0015,bunsen burner,bunsen_burner,745,bright,far,box,canonical,bench_a1
+test_0015,plastic bottle,bleach_bottle_a,698,bright,far,box,canonical,bench_a1
+test_0015,fire extinguisher,extinguisher_a,209,bright,far,box,canonical,bench_a1
+test_0016,reagent bottle,bottle_dark_a,380,dim,far,box,canonical,bench_a1
+test_0016,reagent bottle,bottle_dark_d,394,dim,far,box,canonical,bench_a1
+test_0016,reagent bottle,bottle_clear_c,499,dim,far,box,canonical,bench_a1
+test_0016,reagent bottle,bottle_clear_b,293,dim,far,box,canonical,bench_a1
+test_0016,beaker,beaker_large,799,dim,far,box,canonical,bench_a1
+test_0016,beaker,beaker_med,1381,dim,far,box,canonical,bench_a1
+test_0016,test tube rack,test_tube_rack,939,dim,far,box,canonical,bench_a1
+test_0016,bunsen burner,bunsen_burner,745,dim,far,box,canonical,bench_a1
+test_0016,plastic bottle,bleach_bottle_a,698,dim,far,box,canonical,bench_a1
+test_0016,fire extinguisher,extinguisher_a,209,dim,far,box,canonical,bench_a1
+test_0017,reagent bottle,bottle_dark_a,380,dark,far,box,canonical,bench_a1
+test_0017,reagent bottle,bottle_dark_d,394,dark,far,box,canonical,bench_a1
+test_0017,reagent bottle,bottle_clear_c,499,dark,far,box,canonical,bench_a1
+test_0017,reagent bottle,bottle_clear_b,293,dark,far,box,canonical,bench_a1
+test_0017,beaker,beaker_large,799,dark,far,box,canonical,bench_a1
+test_0017,beaker,beaker_med,1381,dark,far,box,canonical,bench_a1
+test_0017,test tube rack,test_tube_rack,939,dark,far,box,canonical,bench_a1
+test_0017,bunsen burner,bunsen_burner,745,dark,far,box,canonical,bench_a1
+test_0017,plastic bottle,bleach_bottle_a,698,dark,far,box,canonical,bench_a1
+test_0017,fire extinguisher,extinguisher_a,209,dark,far,box,canonical,bench_a1
+test_0018,reagent bottle,bottle_dark_a,98,bright,near,none,canonical,bench_a2
+test_0018,reagent bottle,bottle_clear_c,97,bright,near,none,canonical,bench_a2
+test_0018,beaker,beaker_large,133,bright,near,none,canonical,bench_a2
+test_0018,beaker,beaker_med,214,bright,near,none,canonical,bench_a2
+test_0018,test tube rack,test_tube_rack,85,bright,near,none,canonical,bench_a2
+test_0018,bunsen burner,bunsen_burner,196,bright,near,none,canonical,bench_a2
+test_0018,reagent bottle,bottle_dark_b,1751,bright,near,none,canonical,bench_a2
+test_0018,beaker,beaker_small,2657,bright,near,none,canonical,bench_a2
+test_0018,reagent bottle,bottle_clear_a,1441,bright,near,none,canonical,bench_a2
+test_0018,reagent bottle,bottle_dark_c,1669,bright,near,none,canonical,bench_a2
+test_0018,plastic bottle,gallon_jug_a,2991,bright,near,none,canonical,bench_a2
+test_0018,spray bottle,spray_bottle_a,3182,bright,near,none,canonical,bench_a2
+test_0018,fire extinguisher,extinguisher_a,2109,bright,near,none,canonical,bench_a2
+test_0019,reagent bottle,bottle_dark_a,98,dim,near,none,canonical,bench_a2
+test_0019,reagent bottle,bottle_clear_c,97,dim,near,none,canonical,bench_a2
+test_0019,beaker,beaker_large,133,dim,near,none,canonical,bench_a2
+test_0019,beaker,beaker_med,214,dim,near,none,canonical,bench_a2
+test_0019,test tube rack,test_tube_rack,85,dim,near,none,canonical,bench_a2
+test_0019,bunsen burner,bunsen_burner,196,dim,near,none,canonical,bench_a2
+test_0019,reagent bottle,bottle_dark_b,1751,dim,near,none,canonical,bench_a2
+test_0019,beaker,beaker_small,2657,dim,near,none,canonical,bench_a2
+test_0019,reagent bottle,bottle_clear_a,1441,dim,near,none,canonical,bench_a2
+test_0019,reagent bottle,bottle_dark_c,1669,dim,near,none,canonical,bench_a2
+test_0019,plastic bottle,gallon_jug_a,2991,dim,near,none,canonical,bench_a2
+test_0019,spray bottle,spray_bottle_a,3182,dim,near,none,canonical,bench_a2
+test_0019,fire extinguisher,extinguisher_a,2109,dim,near,none,canonical,bench_a2
+test_0020,reagent bottle,bottle_dark_a,98,dark,near,none,canonical,bench_a2
+test_0020,reagent bottle,bottle_clear_c,97,dark,near,none,canonical,bench_a2
+test_0020,beaker,beaker_large,133,dark,near,none,canonical,bench_a2
+test_0020,beaker,beaker_med,214,dark,near,none,canonical,bench_a2
+test_0020,test tube rack,test_tube_rack,85,dark,near,none,canonical,bench_a2
+test_0020,bunsen burner,bunsen_burner,196,dark,near,none,canonical,bench_a2
+test_0020,reagent bottle,bottle_dark_b,1751,dark,near,none,canonical,bench_a2
+test_0020,beaker,beaker_small,2657,dark,near,none,canonical,bench_a2
+test_0020,reagent bottle,bottle_clear_a,1441,dark,near,none,canonical,bench_a2
+test_0020,reagent bottle,bottle_dark_c,1669,dark,near,none,canonical,bench_a2
+test_0020,plastic bottle,gallon_jug_a,2991,dark,near,none,canonical,bench_a2
+test_0020,spray bottle,spray_bottle_a,3182,dark,near,none,canonical,bench_a2
+test_0020,fire extinguisher,extinguisher_a,2109,dark,near,none,canonical,bench_a2
+test_0021,reagent bottle,bottle_dark_a,98,bright,near,box,canonical,bench_a2
+test_0021,reagent bottle,bottle_clear_c,97,bright,near,box,canonical,bench_a2
+test_0021,beaker,beaker_large,133,bright,near,box,canonical,bench_a2
+test_0021,beaker,beaker_med,214,bright,near,box,canonical,bench_a2
+test_0021,test tube rack,test_tube_rack,85,bright,near,box,canonical,bench_a2
+test_0021,bunsen burner,bunsen_burner,196,bright,near,box,canonical,bench_a2
+test_0021,reagent bottle,bottle_dark_b,1751,bright,near,box,canonical,bench_a2
+test_0021,beaker,beaker_small,326,bright,near,box,canonical,bench_a2
+test_0021,reagent bottle,bottle_dark_c,1669,bright,near,box,canonical,bench_a2
+test_0021,plastic bottle,gallon_jug_a,2991,bright,near,box,canonical,bench_a2
+test_0021,spray bottle,spray_bottle_a,3182,bright,near,box,canonical,bench_a2
+test_0021,fire extinguisher,extinguisher_a,2109,bright,near,box,canonical,bench_a2
+test_0022,reagent bottle,bottle_dark_a,98,dim,near,box,canonical,bench_a2
+test_0022,reagent bottle,bottle_clear_c,97,dim,near,box,canonical,bench_a2
+test_0022,beaker,beaker_large,133,dim,near,box,canonical,bench_a2
+test_0022,beaker,beaker_med,214,dim,near,box,canonical,bench_a2
+test_0022,test tube rack,test_tube_rack,85,dim,near,box,canonical,bench_a2
+test_0022,bunsen burner,bunsen_burner,196,dim,near,box,canonical,bench_a2
+test_0022,reagent bottle,bottle_dark_b,1751,dim,near,box,canonical,bench_a2
+test_0022,beaker,beaker_small,326,dim,near,box,canonical,bench_a2
+test_0022,reagent bottle,bottle_dark_c,1669,dim,near,box,canonical,bench_a2
+test_0022,plastic bottle,gallon_jug_a,2991,dim,near,box,canonical,bench_a2
+test_0022,spray bottle,spray_bottle_a,3182,dim,near,box,canonical,bench_a2
+test_0022,fire extinguisher,extinguisher_a,2109,dim,near,box,canonical,bench_a2
+test_0023,reagent bottle,bottle_dark_a,98,dark,near,box,canonical,bench_a2
+test_0023,reagent bottle,bottle_clear_c,97,dark,near,box,canonical,bench_a2
+test_0023,beaker,beaker_large,133,dark,near,box,canonical,bench_a2
+test_0023,beaker,beaker_med,214,dark,near,box,canonical,bench_a2
+test_0023,test tube rack,test_tube_rack,85,dark,near,box,canonical,bench_a2
+test_0023,bunsen burner,bunsen_burner,196,dark,near,box,canonical,bench_a2
+test_0023,reagent bottle,bottle_dark_b,1751,dark,near,box,canonical,bench_a2
+test_0023,beaker,beaker_small,326,dark,near,box,canonical,bench_a2
+test_0023,reagent bottle,bottle_dark_c,1669,dark,near,box,canonical,bench_a2
+test_0023,plastic bottle,gallon_jug_a,2991,dark,near,box,canonical,bench_a2
+test_0023,spray bottle,spray_bottle_a,3182,dark,near,box,canonical,bench_a2
+test_0023,fire extinguisher,extinguisher_a,2109,dark,near,box,canonical,bench_a2
+test_0024,reagent bottle,bottle_dark_a,96,bright,mid,none,canonical,bench_a2
+test_0024,reagent bottle,bottle_dark_d,107,bright,mid,none,canonical,bench_a2
+test_0024,reagent bottle,bottle_clear_c,139,bright,mid,none,canonical,bench_a2
+test_0024,reagent bottle,bottle_clear_b,82,bright,mid,none,canonical,bench_a2
+test_0024,beaker,beaker_large,428,bright,mid,none,canonical,bench_a2
+test_0024,beaker,beaker_med,341,bright,mid,none,canonical,bench_a2
+test_0024,test tube rack,test_tube_rack,230,bright,mid,none,canonical,bench_a2
+test_0024,bunsen burner,bunsen_burner,165,bright,mid,none,canonical,bench_a2
+test_0024,plastic bottle,bleach_bottle_a,216,bright,mid,none,canonical,bench_a2
+test_0024,reagent bottle,bottle_dark_b,770,bright,mid,none,canonical,bench_a2
+test_0024,beaker,beaker_small,1185,bright,mid,none,canonical,bench_a2
+test_0024,reagent bottle,bottle_clear_a,672,bright,mid,none,canonical,bench_a2
+test_0024,reagent bottle,bottle_dark_c,794,bright,mid,none,canonical,bench_a2
+test_0024,plastic bottle,gallon_jug_a,4302,bright,mid,none,canonical,bench_a2
+test_0024,spray bottle,spray_bottle_a,1410,bright,mid,none,canonical,bench_a2
+test_0024,fire extinguisher,extinguisher_a,1370,bright,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_dark_a,96,dim,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_dark_d,107,dim,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_clear_c,139,dim,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_clear_b,82,dim,mid,none,canonical,bench_a2
+test_0025,beaker,beaker_large,428,dim,mid,none,canonical,bench_a2
+test_0025,beaker,beaker_med,341,dim,mid,none,canonical,bench_a2
+test_0025,test tube rack,test_tube_rack,230,dim,mid,none,canonical,bench_a2
+test_0025,bunsen burner,bunsen_burner,165,dim,mid,none,canonical,bench_a2
+test_0025,plastic bottle,bleach_bottle_a,216,dim,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_dark_b,770,dim,mid,none,canonical,bench_a2
+test_0025,beaker,beaker_small,1185,dim,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_clear_a,672,dim,mid,none,canonical,bench_a2
+test_0025,reagent bottle,bottle_dark_c,794,dim,mid,none,canonical,bench_a2
+test_0025,plastic bottle,gallon_jug_a,4302,dim,mid,none,canonical,bench_a2
+test_0025,spray bottle,spray_bottle_a,1410,dim,mid,none,canonical,bench_a2
+test_0025,fire extinguisher,extinguisher_a,1370,dim,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_dark_a,96,dark,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_dark_d,107,dark,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_clear_c,139,dark,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_clear_b,82,dark,mid,none,canonical,bench_a2
+test_0026,beaker,beaker_large,428,dark,mid,none,canonical,bench_a2
+test_0026,beaker,beaker_med,341,dark,mid,none,canonical,bench_a2
+test_0026,test tube rack,test_tube_rack,230,dark,mid,none,canonical,bench_a2
+test_0026,bunsen burner,bunsen_burner,165,dark,mid,none,canonical,bench_a2
+test_0026,plastic bottle,bleach_bottle_a,216,dark,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_dark_b,770,dark,mid,none,canonical,bench_a2
+test_0026,beaker,beaker_small,1185,dark,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_clear_a,672,dark,mid,none,canonical,bench_a2
+test_0026,reagent bottle,bottle_dark_c,794,dark,mid,none,canonical,bench_a2
+test_0026,plastic bottle,gallon_jug_a,4302,dark,mid,none,canonical,bench_a2
+test_0026,spray bottle,spray_bottle_a,1410,dark,mid,none,canonical,bench_a2
+test_0026,fire extinguisher,extinguisher_a,1370,dark,mid,none,canonical,bench_a2
+test_0027,reagent bottle,bottle_dark_a,96,bright,mid,box,canonical,bench_a2
+test_0027,reagent bottle,bottle_dark_d,107,bright,mid,box,canonical,bench_a2
+test_0027,reagent bottle,bottle_clear_c,139,bright,mid,box,canonical,bench_a2
+test_0027,reagent bottle,bottle_clear_b,82,bright,mid,box,canonical,bench_a2
+test_0027,beaker,beaker_large,428,bright,mid,box,canonical,bench_a2
+test_0027,beaker,beaker_med,341,bright,mid,box,canonical,bench_a2
+test_0027,test tube rack,test_tube_rack,230,bright,mid,box,canonical,bench_a2
+test_0027,bunsen burner,bunsen_burner,165,bright,mid,box,canonical,bench_a2
+test_0027,plastic bottle,bleach_bottle_a,216,bright,mid,box,canonical,bench_a2
+test_0027,reagent bottle,bottle_dark_b,770,bright,mid,box,canonical,bench_a2
+test_0027,beaker,beaker_small,352,bright,mid,box,canonical,bench_a2
+test_0027,reagent bottle,bottle_clear_a,67,bright,mid,box,canonical,bench_a2
+test_0027,reagent bottle,bottle_dark_c,794,bright,mid,box,canonical,bench_a2
+test_0027,plastic bottle,gallon_jug_a,4302,bright,mid,box,canonical,bench_a2
+test_0027,spray bottle,spray_bottle_a,1410,bright,mid,box,canonical,bench_a2
+test_0027,fire extinguisher,extinguisher_a,1370,bright,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_dark_a,96,dim,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_dark_d,107,dim,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_clear_c,139,dim,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_clear_b,82,dim,mid,box,canonical,bench_a2
+test_0028,beaker,beaker_large,428,dim,mid,box,canonical,bench_a2
+test_0028,beaker,beaker_med,341,dim,mid,box,canonical,bench_a2
+test_0028,test tube rack,test_tube_rack,230,dim,mid,box,canonical,bench_a2
+test_0028,bunsen burner,bunsen_burner,165,dim,mid,box,canonical,bench_a2
+test_0028,plastic bottle,bleach_bottle_a,216,dim,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_dark_b,770,dim,mid,box,canonical,bench_a2
+test_0028,beaker,beaker_small,352,dim,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_clear_a,67,dim,mid,box,canonical,bench_a2
+test_0028,reagent bottle,bottle_dark_c,794,dim,mid,box,canonical,bench_a2
+test_0028,plastic bottle,gallon_jug_a,4302,dim,mid,box,canonical,bench_a2
+test_0028,spray bottle,spray_bottle_a,1410,dim,mid,box,canonical,bench_a2
+test_0028,fire extinguisher,extinguisher_a,1370,dim,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_dark_a,96,dark,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_dark_d,107,dark,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_clear_c,139,dark,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_clear_b,82,dark,mid,box,canonical,bench_a2
+test_0029,beaker,beaker_large,428,dark,mid,box,canonical,bench_a2
+test_0029,beaker,beaker_med,341,dark,mid,box,canonical,bench_a2
+test_0029,test tube rack,test_tube_rack,230,dark,mid,box,canonical,bench_a2
+test_0029,bunsen burner,bunsen_burner,165,dark,mid,box,canonical,bench_a2
+test_0029,plastic bottle,bleach_bottle_a,216,dark,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_dark_b,770,dark,mid,box,canonical,bench_a2
+test_0029,beaker,beaker_small,352,dark,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_clear_a,67,dark,mid,box,canonical,bench_a2
+test_0029,reagent bottle,bottle_dark_c,794,dark,mid,box,canonical,bench_a2
+test_0029,plastic bottle,gallon_jug_a,4302,dark,mid,box,canonical,bench_a2
+test_0029,spray bottle,spray_bottle_a,1410,dark,mid,box,canonical,bench_a2
+test_0029,fire extinguisher,extinguisher_a,1370,dark,mid,box,canonical,bench_a2
+test_0030,reagent bottle,bottle_dark_d,74,bright,far,none,canonical,bench_a2
+test_0030,reagent bottle,bottle_clear_c,81,bright,far,none,canonical,bench_a2
+test_0030,beaker,beaker_large,279,bright,far,none,canonical,bench_a2
+test_0030,beaker,beaker_med,221,bright,far,none,canonical,bench_a2
+test_0030,test tube rack,test_tube_rack,155,bright,far,none,canonical,bench_a2
+test_0030,bunsen burner,bunsen_burner,111,bright,far,none,canonical,bench_a2
+test_0030,plastic bottle,bleach_bottle_a,150,bright,far,none,canonical,bench_a2
+test_0030,reagent bottle,bottle_dark_b,354,bright,far,none,canonical,bench_a2
+test_0030,beaker,beaker_small,544,bright,far,none,canonical,bench_a2
+test_0030,reagent bottle,bottle_clear_a,330,bright,far,none,canonical,bench_a2
+test_0030,reagent bottle,bottle_dark_c,403,bright,far,none,canonical,bench_a2
+test_0030,plastic bottle,gallon_jug_a,1904,bright,far,none,canonical,bench_a2
+test_0030,spray bottle,spray_bottle_a,686,bright,far,none,canonical,bench_a2
+test_0030,fire extinguisher,extinguisher_a,976,bright,far,none,canonical,bench_a2
+test_0031,reagent bottle,bottle_dark_d,74,dim,far,none,canonical,bench_a2
+test_0031,reagent bottle,bottle_clear_c,81,dim,far,none,canonical,bench_a2
+test_0031,beaker,beaker_large,279,dim,far,none,canonical,bench_a2
+test_0031,beaker,beaker_med,221,dim,far,none,canonical,bench_a2
+test_0031,test tube rack,test_tube_rack,155,dim,far,none,canonical,bench_a2
+test_0031,bunsen burner,bunsen_burner,111,dim,far,none,canonical,bench_a2
+test_0031,plastic bottle,bleach_bottle_a,150,dim,far,none,canonical,bench_a2
+test_0031,reagent bottle,bottle_dark_b,354,dim,far,none,canonical,bench_a2
+test_0031,beaker,beaker_small,544,dim,far,none,canonical,bench_a2
+test_0031,reagent bottle,bottle_clear_a,330,dim,far,none,canonical,bench_a2
+test_0031,reagent bottle,bottle_dark_c,403,dim,far,none,canonical,bench_a2
+test_0031,plastic bottle,gallon_jug_a,1904,dim,far,none,canonical,bench_a2
+test_0031,spray bottle,spray_bottle_a,686,dim,far,none,canonical,bench_a2
+test_0031,fire extinguisher,extinguisher_a,976,dim,far,none,canonical,bench_a2
+test_0032,reagent bottle,bottle_dark_d,74,dark,far,none,canonical,bench_a2
+test_0032,reagent bottle,bottle_clear_c,81,dark,far,none,canonical,bench_a2
+test_0032,beaker,beaker_large,279,dark,far,none,canonical,bench_a2
+test_0032,beaker,beaker_med,221,dark,far,none,canonical,bench_a2
+test_0032,test tube rack,test_tube_rack,155,dark,far,none,canonical,bench_a2
+test_0032,bunsen burner,bunsen_burner,111,dark,far,none,canonical,bench_a2
+test_0032,plastic bottle,bleach_bottle_a,150,dark,far,none,canonical,bench_a2
+test_0032,reagent bottle,bottle_dark_b,354,dark,far,none,canonical,bench_a2
+test_0032,beaker,beaker_small,544,dark,far,none,canonical,bench_a2
+test_0032,reagent bottle,bottle_clear_a,330,dark,far,none,canonical,bench_a2
+test_0032,reagent bottle,bottle_dark_c,403,dark,far,none,canonical,bench_a2
+test_0032,plastic bottle,gallon_jug_a,1904,dark,far,none,canonical,bench_a2
+test_0032,spray bottle,spray_bottle_a,686,dark,far,none,canonical,bench_a2
+test_0032,fire extinguisher,extinguisher_a,976,dark,far,none,canonical,bench_a2
+test_0033,reagent bottle,bottle_dark_d,74,bright,far,box,canonical,bench_a2
+test_0033,reagent bottle,bottle_clear_c,81,bright,far,box,canonical,bench_a2
+test_0033,beaker,beaker_large,279,bright,far,box,canonical,bench_a2
+test_0033,beaker,beaker_med,221,bright,far,box,canonical,bench_a2
+test_0033,test tube rack,test_tube_rack,155,bright,far,box,canonical,bench_a2
+test_0033,bunsen burner,bunsen_burner,111,bright,far,box,canonical,bench_a2
+test_0033,plastic bottle,bleach_bottle_a,150,bright,far,box,canonical,bench_a2
+test_0033,reagent bottle,bottle_dark_b,354,bright,far,box,canonical,bench_a2
+test_0033,beaker,beaker_small,212,bright,far,box,canonical,bench_a2
+test_0033,reagent bottle,bottle_clear_a,112,bright,far,box,canonical,bench_a2
+test_0033,reagent bottle,bottle_dark_c,403,bright,far,box,canonical,bench_a2
+test_0033,plastic bottle,gallon_jug_a,1904,bright,far,box,canonical,bench_a2
+test_0033,spray bottle,spray_bottle_a,686,bright,far,box,canonical,bench_a2
+test_0033,fire extinguisher,extinguisher_a,976,bright,far,box,canonical,bench_a2
+test_0034,reagent bottle,bottle_dark_d,74,dim,far,box,canonical,bench_a2
+test_0034,reagent bottle,bottle_clear_c,81,dim,far,box,canonical,bench_a2
+test_0034,beaker,beaker_large,279,dim,far,box,canonical,bench_a2
+test_0034,beaker,beaker_med,221,dim,far,box,canonical,bench_a2
+test_0034,test tube rack,test_tube_rack,155,dim,far,box,canonical,bench_a2
+test_0034,bunsen burner,bunsen_burner,111,dim,far,box,canonical,bench_a2
+test_0034,plastic bottle,bleach_bottle_a,150,dim,far,box,canonical,bench_a2
+test_0034,reagent bottle,bottle_dark_b,354,dim,far,box,canonical,bench_a2
+test_0034,beaker,beaker_small,212,dim,far,box,canonical,bench_a2
+test_0034,reagent bottle,bottle_clear_a,112,dim,far,box,canonical,bench_a2
+test_0034,reagent bottle,bottle_dark_c,403,dim,far,box,canonical,bench_a2
+test_0034,plastic bottle,gallon_jug_a,1904,dim,far,box,canonical,bench_a2
+test_0034,spray bottle,spray_bottle_a,686,dim,far,box,canonical,bench_a2
+test_0034,fire extinguisher,extinguisher_a,976,dim,far,box,canonical,bench_a2
+test_0035,reagent bottle,bottle_dark_d,74,dark,far,box,canonical,bench_a2
+test_0035,reagent bottle,bottle_clear_c,81,dark,far,box,canonical,bench_a2
+test_0035,beaker,beaker_large,279,dark,far,box,canonical,bench_a2
+test_0035,beaker,beaker_med,221,dark,far,box,canonical,bench_a2
+test_0035,test tube rack,test_tube_rack,155,dark,far,box,canonical,bench_a2
+test_0035,bunsen burner,bunsen_burner,111,dark,far,box,canonical,bench_a2
+test_0035,plastic bottle,bleach_bottle_a,150,dark,far,box,canonical,bench_a2
+test_0035,reagent bottle,bottle_dark_b,354,dark,far,box,canonical,bench_a2
+test_0035,beaker,beaker_small,212,dark,far,box,canonical,bench_a2
+test_0035,reagent bottle,bottle_clear_a,112,dark,far,box,canonical,bench_a2
+test_0035,reagent bottle,bottle_dark_c,403,dark,far,box,canonical,bench_a2
+test_0035,plastic bottle,gallon_jug_a,1904,dark,far,box,canonical,bench_a2
+test_0035,spray bottle,spray_bottle_a,686,dark,far,box,canonical,bench_a2
+test_0035,fire extinguisher,extinguisher_a,976,dark,far,box,canonical,bench_a2
+test_0036,microscope,microscope_b1,14990,bright,near,none,canonical,bench_b1
+test_0036,microscope,microscope_b2,4160,bright,near,none,canonical,bench_b1
+test_0036,desk lamp,lamp_b,2187,bright,near,none,canonical,bench_b1
+test_0036,first aid kit,medical_box_b,22818,bright,near,none,canonical,bench_b1
+test_0036,reagent bottle,bottle_dark_b1,2146,bright,near,none,canonical,bench_b1
+test_0036,reagent bottle,bottle_clear_b1,2775,bright,near,none,canonical,bench_b1
+test_0037,microscope,microscope_b1,14990,dim,near,none,canonical,bench_b1
+test_0037,microscope,microscope_b2,4160,dim,near,none,canonical,bench_b1
+test_0037,desk lamp,lamp_b,2187,dim,near,none,canonical,bench_b1
+test_0037,first aid kit,medical_box_b,22818,dim,near,none,canonical,bench_b1
+test_0037,reagent bottle,bottle_dark_b1,2146,dim,near,none,canonical,bench_b1
+test_0037,reagent bottle,bottle_clear_b1,2775,dim,near,none,canonical,bench_b1
+test_0038,microscope,microscope_b1,14990,dark,near,none,canonical,bench_b1
+test_0038,microscope,microscope_b2,4160,dark,near,none,canonical,bench_b1
+test_0038,desk lamp,lamp_b,2187,dark,near,none,canonical,bench_b1
+test_0038,first aid kit,medical_box_b,22818,dark,near,none,canonical,bench_b1
+test_0038,reagent bottle,bottle_dark_b1,2146,dark,near,none,canonical,bench_b1
+test_0038,reagent bottle,bottle_clear_b1,2775,dark,near,none,canonical,bench_b1
+test_0039,microscope,microscope_b1,14990,bright,near,box,canonical,bench_b1
+test_0039,microscope,microscope_b2,1770,bright,near,box,canonical,bench_b1
+test_0039,desk lamp,lamp_b,2187,bright,near,box,canonical,bench_b1
+test_0039,first aid kit,medical_box_b,22818,bright,near,box,canonical,bench_b1
+test_0039,reagent bottle,bottle_dark_b1,2146,bright,near,box,canonical,bench_b1
+test_0039,reagent bottle,bottle_clear_b1,2775,bright,near,box,canonical,bench_b1
+test_0040,microscope,microscope_b1,14990,dim,near,box,canonical,bench_b1
+test_0040,microscope,microscope_b2,1770,dim,near,box,canonical,bench_b1
+test_0040,desk lamp,lamp_b,2187,dim,near,box,canonical,bench_b1
+test_0040,first aid kit,medical_box_b,22818,dim,near,box,canonical,bench_b1
+test_0040,reagent bottle,bottle_dark_b1,2146,dim,near,box,canonical,bench_b1
+test_0040,reagent bottle,bottle_clear_b1,2775,dim,near,box,canonical,bench_b1
+test_0041,microscope,microscope_b1,14990,dark,near,box,canonical,bench_b1
+test_0041,microscope,microscope_b2,1770,dark,near,box,canonical,bench_b1
+test_0041,desk lamp,lamp_b,2187,dark,near,box,canonical,bench_b1
+test_0041,first aid kit,medical_box_b,22818,dark,near,box,canonical,bench_b1
+test_0041,reagent bottle,bottle_dark_b1,2146,dark,near,box,canonical,bench_b1
+test_0041,reagent bottle,bottle_clear_b1,2775,dark,near,box,canonical,bench_b1
+test_0042,microscope,microscope_b1,6479,bright,mid,none,canonical,bench_b1
+test_0042,microscope,microscope_b2,1793,bright,mid,none,canonical,bench_b1
+test_0042,desk lamp,lamp_b,3378,bright,mid,none,canonical,bench_b1
+test_0042,first aid kit,medical_box_b,12710,bright,mid,none,canonical,bench_b1
+test_0042,beaker,beaker_b1,3797,bright,mid,none,canonical,bench_b1
+test_0042,reagent bottle,bottle_dark_b1,937,bright,mid,none,canonical,bench_b1
+test_0042,reagent bottle,bottle_clear_b1,1246,bright,mid,none,canonical,bench_b1
+test_0043,microscope,microscope_b1,6479,dim,mid,none,canonical,bench_b1
+test_0043,microscope,microscope_b2,1793,dim,mid,none,canonical,bench_b1
+test_0043,desk lamp,lamp_b,3378,dim,mid,none,canonical,bench_b1
+test_0043,first aid kit,medical_box_b,12710,dim,mid,none,canonical,bench_b1
+test_0043,beaker,beaker_b1,3797,dim,mid,none,canonical,bench_b1
+test_0043,reagent bottle,bottle_dark_b1,937,dim,mid,none,canonical,bench_b1
+test_0043,reagent bottle,bottle_clear_b1,1246,dim,mid,none,canonical,bench_b1
+test_0044,microscope,microscope_b1,6479,dark,mid,none,canonical,bench_b1
+test_0044,microscope,microscope_b2,1793,dark,mid,none,canonical,bench_b1
+test_0044,desk lamp,lamp_b,3378,dark,mid,none,canonical,bench_b1
+test_0044,first aid kit,medical_box_b,12710,dark,mid,none,canonical,bench_b1
+test_0044,beaker,beaker_b1,3797,dark,mid,none,canonical,bench_b1
+test_0044,reagent bottle,bottle_dark_b1,937,dark,mid,none,canonical,bench_b1
+test_0044,reagent bottle,bottle_clear_b1,1246,dark,mid,none,canonical,bench_b1
+test_0045,microscope,microscope_b1,6479,bright,mid,box,canonical,bench_b1
+test_0045,microscope,microscope_b2,620,bright,mid,box,canonical,bench_b1
+test_0045,desk lamp,lamp_b,3378,bright,mid,box,canonical,bench_b1
+test_0045,first aid kit,medical_box_b,12710,bright,mid,box,canonical,bench_b1
+test_0045,beaker,beaker_b1,3797,bright,mid,box,canonical,bench_b1
+test_0045,reagent bottle,bottle_dark_b1,937,bright,mid,box,canonical,bench_b1
+test_0045,reagent bottle,bottle_clear_b1,1246,bright,mid,box,canonical,bench_b1
+test_0046,microscope,microscope_b1,6479,dim,mid,box,canonical,bench_b1
+test_0046,microscope,microscope_b2,620,dim,mid,box,canonical,bench_b1
+test_0046,desk lamp,lamp_b,3378,dim,mid,box,canonical,bench_b1
+test_0046,first aid kit,medical_box_b,12710,dim,mid,box,canonical,bench_b1
+test_0046,beaker,beaker_b1,3797,dim,mid,box,canonical,bench_b1
+test_0046,reagent bottle,bottle_dark_b1,937,dim,mid,box,canonical,bench_b1
+test_0046,reagent bottle,bottle_clear_b1,1246,dim,mid,box,canonical,bench_b1
+test_0047,microscope,microscope_b1,6479,dark,mid,box,canonical,bench_b1
+test_0047,microscope,microscope_b2,620,dark,mid,box,canonical,bench_b1
+test_0047,desk lamp,lamp_b,3378,dark,mid,box,canonical,bench_b1
+test_0047,first aid kit,medical_box_b,12710,dark,mid,box,canonical,bench_b1
+test_0047,beaker,beaker_b1,3797,dark,mid,box,canonical,bench_b1
+test_0047,reagent bottle,bottle_dark_b1,937,dark,mid,box,canonical,bench_b1
+test_0047,reagent bottle,bottle_clear_b1,1246,dark,mid,box,canonical,bench_b1
+test_0048,microscope,microscope_b1,3044,bright,far,none,canonical,bench_b1
+test_0048,microscope,microscope_b2,852,bright,far,none,canonical,bench_b1
+test_0048,desk lamp,lamp_b,1671,bright,far,none,canonical,bench_b1
+test_0048,first aid kit,medical_box_b,4893,bright,far,none,canonical,bench_b1
+test_0048,beaker,beaker_b1,1551,bright,far,none,canonical,bench_b1
+test_0048,reagent bottle,bottle_dark_b1,412,bright,far,none,canonical,bench_b1
+test_0048,reagent bottle,bottle_clear_b1,563,bright,far,none,canonical,bench_b1
+test_0049,microscope,microscope_b1,3044,dim,far,none,canonical,bench_b1
+test_0049,microscope,microscope_b2,852,dim,far,none,canonical,bench_b1
+test_0049,desk lamp,lamp_b,1671,dim,far,none,canonical,bench_b1
+test_0049,first aid kit,medical_box_b,4893,dim,far,none,canonical,bench_b1
+test_0049,beaker,beaker_b1,1551,dim,far,none,canonical,bench_b1
+test_0049,reagent bottle,bottle_dark_b1,412,dim,far,none,canonical,bench_b1
+test_0049,reagent bottle,bottle_clear_b1,563,dim,far,none,canonical,bench_b1
+test_0050,microscope,microscope_b1,3044,dark,far,none,canonical,bench_b1
+test_0050,microscope,microscope_b2,852,dark,far,none,canonical,bench_b1
+test_0050,desk lamp,lamp_b,1671,dark,far,none,canonical,bench_b1
+test_0050,first aid kit,medical_box_b,4893,dark,far,none,canonical,bench_b1
+test_0050,beaker,beaker_b1,1551,dark,far,none,canonical,bench_b1
+test_0050,reagent bottle,bottle_dark_b1,412,dark,far,none,canonical,bench_b1
+test_0050,reagent bottle,bottle_clear_b1,563,dark,far,none,canonical,bench_b1
+test_0051,microscope,microscope_b1,3044,bright,far,box,canonical,bench_b1
+test_0051,microscope,microscope_b2,257,bright,far,box,canonical,bench_b1
+test_0051,desk lamp,lamp_b,1671,bright,far,box,canonical,bench_b1
+test_0051,first aid kit,medical_box_b,4893,bright,far,box,canonical,bench_b1
+test_0051,beaker,beaker_b1,1551,bright,far,box,canonical,bench_b1
+test_0051,reagent bottle,bottle_dark_b1,412,bright,far,box,canonical,bench_b1
+test_0051,reagent bottle,bottle_clear_b1,563,bright,far,box,canonical,bench_b1
+test_0052,microscope,microscope_b1,3044,dim,far,box,canonical,bench_b1
+test_0052,microscope,microscope_b2,257,dim,far,box,canonical,bench_b1
+test_0052,desk lamp,lamp_b,1671,dim,far,box,canonical,bench_b1
+test_0052,first aid kit,medical_box_b,4893,dim,far,box,canonical,bench_b1
+test_0052,beaker,beaker_b1,1551,dim,far,box,canonical,bench_b1
+test_0052,reagent bottle,bottle_dark_b1,412,dim,far,box,canonical,bench_b1
+test_0052,reagent bottle,bottle_clear_b1,563,dim,far,box,canonical,bench_b1
+test_0053,microscope,microscope_b1,3044,dark,far,box,canonical,bench_b1
+test_0053,microscope,microscope_b2,257,dark,far,box,canonical,bench_b1
+test_0053,desk lamp,lamp_b,1671,dark,far,box,canonical,bench_b1
+test_0053,first aid kit,medical_box_b,4893,dark,far,box,canonical,bench_b1
+test_0053,beaker,beaker_b1,1551,dark,far,box,canonical,bench_b1
+test_0053,reagent bottle,bottle_dark_b1,412,dark,far,box,canonical,bench_b1
+test_0053,reagent bottle,bottle_clear_b1,563,dark,far,box,canonical,bench_b1
+test_0054,microscope,microscope_b1,267,bright,near,none,canonical,bench_b2
+test_0054,microscope,microscope_b2,67,bright,near,none,canonical,bench_b2
+test_0054,first aid kit,medical_box_b,1031,bright,near,none,canonical,bench_b2
+test_0054,toolbox,toolbox_b,17539,bright,near,none,canonical,bench_b2
+test_0054,spray bottle,spray_bottle_b,3602,bright,near,none,canonical,bench_b2
+test_0054,reagent bottle,bottle_clear_d,1915,bright,near,none,canonical,bench_b2
+test_0054,reagent bottle,bottle_dark_e,1438,bright,near,none,canonical,bench_b2
+test_0054,plastic bottle,bleach_bottle_b,2458,bright,near,none,canonical,bench_b2
+test_0054,beaker,beaker_b1,252,bright,near,none,canonical,bench_b2
+test_0054,reagent bottle,bottle_dark_b1,135,bright,near,none,canonical,bench_b2
+test_0054,reagent bottle,bottle_clear_b1,149,bright,near,none,canonical,bench_b2
+test_0055,microscope,microscope_b1,267,dim,near,none,canonical,bench_b2
+test_0055,microscope,microscope_b2,67,dim,near,none,canonical,bench_b2
+test_0055,first aid kit,medical_box_b,1031,dim,near,none,canonical,bench_b2
+test_0055,toolbox,toolbox_b,17539,dim,near,none,canonical,bench_b2
+test_0055,spray bottle,spray_bottle_b,3602,dim,near,none,canonical,bench_b2
+test_0055,reagent bottle,bottle_clear_d,1915,dim,near,none,canonical,bench_b2
+test_0055,reagent bottle,bottle_dark_e,1438,dim,near,none,canonical,bench_b2
+test_0055,plastic bottle,bleach_bottle_b,2458,dim,near,none,canonical,bench_b2
+test_0055,beaker,beaker_b1,252,dim,near,none,canonical,bench_b2
+test_0055,reagent bottle,bottle_dark_b1,135,dim,near,none,canonical,bench_b2
+test_0055,reagent bottle,bottle_clear_b1,149,dim,near,none,canonical,bench_b2
+test_0056,microscope,microscope_b1,267,dark,near,none,canonical,bench_b2
+test_0056,microscope,microscope_b2,67,dark,near,none,canonical,bench_b2
+test_0056,first aid kit,medical_box_b,1031,dark,near,none,canonical,bench_b2
+test_0056,toolbox,toolbox_b,17539,dark,near,none,canonical,bench_b2
+test_0056,spray bottle,spray_bottle_b,3602,dark,near,none,canonical,bench_b2
+test_0056,reagent bottle,bottle_clear_d,1915,dark,near,none,canonical,bench_b2
+test_0056,reagent bottle,bottle_dark_e,1438,dark,near,none,canonical,bench_b2
+test_0056,plastic bottle,bleach_bottle_b,2458,dark,near,none,canonical,bench_b2
+test_0056,beaker,beaker_b1,252,dark,near,none,canonical,bench_b2
+test_0056,reagent bottle,bottle_dark_b1,135,dark,near,none,canonical,bench_b2
+test_0056,reagent bottle,bottle_clear_b1,149,dark,near,none,canonical,bench_b2
+test_0057,microscope,microscope_b1,267,bright,near,box,canonical,bench_b2
+test_0057,microscope,microscope_b2,67,bright,near,box,canonical,bench_b2
+test_0057,first aid kit,medical_box_b,1031,bright,near,box,canonical,bench_b2
+test_0057,toolbox,toolbox_b,17539,bright,near,box,canonical,bench_b2
+test_0057,spray bottle,spray_bottle_b,1148,bright,near,box,canonical,bench_b2
+test_0057,reagent bottle,bottle_dark_e,1438,bright,near,box,canonical,bench_b2
+test_0057,plastic bottle,bleach_bottle_b,2458,bright,near,box,canonical,bench_b2
+test_0057,beaker,beaker_b1,252,bright,near,box,canonical,bench_b2
+test_0057,reagent bottle,bottle_dark_b1,135,bright,near,box,canonical,bench_b2
+test_0057,reagent bottle,bottle_clear_b1,149,bright,near,box,canonical,bench_b2
+test_0058,microscope,microscope_b1,267,dim,near,box,canonical,bench_b2
+test_0058,microscope,microscope_b2,67,dim,near,box,canonical,bench_b2
+test_0058,first aid kit,medical_box_b,1031,dim,near,box,canonical,bench_b2
+test_0058,toolbox,toolbox_b,17539,dim,near,box,canonical,bench_b2
+test_0058,spray bottle,spray_bottle_b,1148,dim,near,box,canonical,bench_b2
+test_0058,reagent bottle,bottle_dark_e,1438,dim,near,box,canonical,bench_b2
+test_0058,plastic bottle,bleach_bottle_b,2458,dim,near,box,canonical,bench_b2
+test_0058,beaker,beaker_b1,252,dim,near,box,canonical,bench_b2
+test_0058,reagent bottle,bottle_dark_b1,135,dim,near,box,canonical,bench_b2
+test_0058,reagent bottle,bottle_clear_b1,149,dim,near,box,canonical,bench_b2
+test_0059,microscope,microscope_b1,267,dark,near,box,canonical,bench_b2
+test_0059,microscope,microscope_b2,67,dark,near,box,canonical,bench_b2
+test_0059,first aid kit,medical_box_b,1031,dark,near,box,canonical,bench_b2
+test_0059,toolbox,toolbox_b,17539,dark,near,box,canonical,bench_b2
+test_0059,spray bottle,spray_bottle_b,1148,dark,near,box,canonical,bench_b2
+test_0059,reagent bottle,bottle_dark_e,1438,dark,near,box,canonical,bench_b2
+test_0059,plastic bottle,bleach_bottle_b,2458,dark,near,box,canonical,bench_b2
+test_0059,beaker,beaker_b1,252,dark,near,box,canonical,bench_b2
+test_0059,reagent bottle,bottle_dark_b1,135,dark,near,box,canonical,bench_b2
+test_0059,reagent bottle,bottle_clear_b1,149,dark,near,box,canonical,bench_b2
+test_0060,microscope,microscope_b1,808,bright,mid,none,canonical,bench_b2
+test_0060,microscope,microscope_b2,258,bright,mid,none,canonical,bench_b2
+test_0060,desk lamp,lamp_b,446,bright,mid,none,canonical,bench_b2
+test_0060,first aid kit,medical_box_b,907,bright,mid,none,canonical,bench_b2
+test_0060,toolbox,toolbox_b,7904,bright,mid,none,canonical,bench_b2
+test_0060,spray bottle,spray_bottle_b,1687,bright,mid,none,canonical,bench_b2
+test_0060,reagent bottle,bottle_clear_d,919,bright,mid,none,canonical,bench_b2
+test_0060,reagent bottle,bottle_dark_e,691,bright,mid,none,canonical,bench_b2
+test_0060,plastic bottle,bleach_bottle_b,1562,bright,mid,none,canonical,bench_b2
+test_0060,beaker,beaker_b1,354,bright,mid,none,canonical,bench_b2
+test_0060,reagent bottle,bottle_dark_b1,97,bright,mid,none,canonical,bench_b2
+test_0060,reagent bottle,bottle_clear_b1,150,bright,mid,none,canonical,bench_b2
+test_0061,microscope,microscope_b1,808,dim,mid,none,canonical,bench_b2
+test_0061,microscope,microscope_b2,258,dim,mid,none,canonical,bench_b2
+test_0061,desk lamp,lamp_b,446,dim,mid,none,canonical,bench_b2
+test_0061,first aid kit,medical_box_b,907,dim,mid,none,canonical,bench_b2
+test_0061,toolbox,toolbox_b,7904,dim,mid,none,canonical,bench_b2
+test_0061,spray bottle,spray_bottle_b,1687,dim,mid,none,canonical,bench_b2
+test_0061,reagent bottle,bottle_clear_d,919,dim,mid,none,canonical,bench_b2
+test_0061,reagent bottle,bottle_dark_e,691,dim,mid,none,canonical,bench_b2
+test_0061,plastic bottle,bleach_bottle_b,1562,dim,mid,none,canonical,bench_b2
+test_0061,beaker,beaker_b1,354,dim,mid,none,canonical,bench_b2
+test_0061,reagent bottle,bottle_dark_b1,97,dim,mid,none,canonical,bench_b2
+test_0061,reagent bottle,bottle_clear_b1,150,dim,mid,none,canonical,bench_b2
+test_0062,microscope,microscope_b1,808,dark,mid,none,canonical,bench_b2
+test_0062,microscope,microscope_b2,258,dark,mid,none,canonical,bench_b2
+test_0062,desk lamp,lamp_b,446,dark,mid,none,canonical,bench_b2
+test_0062,first aid kit,medical_box_b,907,dark,mid,none,canonical,bench_b2
+test_0062,toolbox,toolbox_b,7904,dark,mid,none,canonical,bench_b2
+test_0062,spray bottle,spray_bottle_b,1687,dark,mid,none,canonical,bench_b2
+test_0062,reagent bottle,bottle_clear_d,919,dark,mid,none,canonical,bench_b2
+test_0062,reagent bottle,bottle_dark_e,691,dark,mid,none,canonical,bench_b2
+test_0062,plastic bottle,bleach_bottle_b,1562,dark,mid,none,canonical,bench_b2
+test_0062,beaker,beaker_b1,354,dark,mid,none,canonical,bench_b2
+test_0062,reagent bottle,bottle_dark_b1,97,dark,mid,none,canonical,bench_b2
+test_0062,reagent bottle,bottle_clear_b1,150,dark,mid,none,canonical,bench_b2
+test_0063,microscope,microscope_b1,808,bright,mid,box,canonical,bench_b2
+test_0063,microscope,microscope_b2,258,bright,mid,box,canonical,bench_b2
+test_0063,desk lamp,lamp_b,446,bright,mid,box,canonical,bench_b2
+test_0063,first aid kit,medical_box_b,907,bright,mid,box,canonical,bench_b2
+test_0063,toolbox,toolbox_b,7904,bright,mid,box,canonical,bench_b2
+test_0063,spray bottle,spray_bottle_b,641,bright,mid,box,canonical,bench_b2
+test_0063,reagent bottle,bottle_clear_d,99,bright,mid,box,canonical,bench_b2
+test_0063,reagent bottle,bottle_dark_e,691,bright,mid,box,canonical,bench_b2
+test_0063,plastic bottle,bleach_bottle_b,1562,bright,mid,box,canonical,bench_b2
+test_0063,beaker,beaker_b1,354,bright,mid,box,canonical,bench_b2
+test_0063,reagent bottle,bottle_dark_b1,97,bright,mid,box,canonical,bench_b2
+test_0063,reagent bottle,bottle_clear_b1,150,bright,mid,box,canonical,bench_b2
+test_0064,microscope,microscope_b1,808,dim,mid,box,canonical,bench_b2
+test_0064,microscope,microscope_b2,258,dim,mid,box,canonical,bench_b2
+test_0064,desk lamp,lamp_b,446,dim,mid,box,canonical,bench_b2
+test_0064,first aid kit,medical_box_b,907,dim,mid,box,canonical,bench_b2
+test_0064,toolbox,toolbox_b,7904,dim,mid,box,canonical,bench_b2
+test_0064,spray bottle,spray_bottle_b,641,dim,mid,box,canonical,bench_b2
+test_0064,reagent bottle,bottle_clear_d,99,dim,mid,box,canonical,bench_b2
+test_0064,reagent bottle,bottle_dark_e,691,dim,mid,box,canonical,bench_b2
+test_0064,plastic bottle,bleach_bottle_b,1562,dim,mid,box,canonical,bench_b2
+test_0064,beaker,beaker_b1,354,dim,mid,box,canonical,bench_b2
+test_0064,reagent bottle,bottle_dark_b1,97,dim,mid,box,canonical,bench_b2
+test_0064,reagent bottle,bottle_clear_b1,150,dim,mid,box,canonical,bench_b2
+test_0065,microscope,microscope_b1,808,dark,mid,box,canonical,bench_b2
+test_0065,microscope,microscope_b2,258,dark,mid,box,canonical,bench_b2
+test_0065,desk lamp,lamp_b,446,dark,mid,box,canonical,bench_b2
+test_0065,first aid kit,medical_box_b,907,dark,mid,box,canonical,bench_b2
+test_0065,toolbox,toolbox_b,7904,dark,mid,box,canonical,bench_b2
+test_0065,spray bottle,spray_bottle_b,641,dark,mid,box,canonical,bench_b2
+test_0065,reagent bottle,bottle_clear_d,99,dark,mid,box,canonical,bench_b2
+test_0065,reagent bottle,bottle_dark_e,691,dark,mid,box,canonical,bench_b2
+test_0065,plastic bottle,bleach_bottle_b,1562,dark,mid,box,canonical,bench_b2
+test_0065,beaker,beaker_b1,354,dark,mid,box,canonical,bench_b2
+test_0065,reagent bottle,bottle_dark_b1,97,dark,mid,box,canonical,bench_b2
+test_0065,reagent bottle,bottle_clear_b1,150,dark,mid,box,canonical,bench_b2
+test_0066,microscope,microscope_b1,540,bright,far,none,canonical,bench_b2
+test_0066,microscope,microscope_b2,162,bright,far,none,canonical,bench_b2
+test_0066,desk lamp,lamp_b,291,bright,far,none,canonical,bench_b2
+test_0066,first aid kit,medical_box_b,592,bright,far,none,canonical,bench_b2
+test_0066,toolbox,toolbox_b,3024,bright,far,none,canonical,bench_b2
+test_0066,spray bottle,spray_bottle_b,795,bright,far,none,canonical,bench_b2
+test_0066,reagent bottle,bottle_clear_d,447,bright,far,none,canonical,bench_b2
+test_0066,reagent bottle,bottle_dark_e,352,bright,far,none,canonical,bench_b2
+test_0066,plastic bottle,bleach_bottle_b,695,bright,far,none,canonical,bench_b2
+test_0066,beaker,beaker_b1,238,bright,far,none,canonical,bench_b2
+test_0066,reagent bottle,bottle_dark_b1,64,bright,far,none,canonical,bench_b2
+test_0066,reagent bottle,bottle_clear_b1,95,bright,far,none,canonical,bench_b2
+test_0067,microscope,microscope_b1,540,dim,far,none,canonical,bench_b2
+test_0067,microscope,microscope_b2,162,dim,far,none,canonical,bench_b2
+test_0067,desk lamp,lamp_b,291,dim,far,none,canonical,bench_b2
+test_0067,first aid kit,medical_box_b,592,dim,far,none,canonical,bench_b2
+test_0067,toolbox,toolbox_b,3024,dim,far,none,canonical,bench_b2
+test_0067,spray bottle,spray_bottle_b,795,dim,far,none,canonical,bench_b2
+test_0067,reagent bottle,bottle_clear_d,447,dim,far,none,canonical,bench_b2
+test_0067,reagent bottle,bottle_dark_e,352,dim,far,none,canonical,bench_b2
+test_0067,plastic bottle,bleach_bottle_b,695,dim,far,none,canonical,bench_b2
+test_0067,beaker,beaker_b1,238,dim,far,none,canonical,bench_b2
+test_0067,reagent bottle,bottle_dark_b1,64,dim,far,none,canonical,bench_b2
+test_0067,reagent bottle,bottle_clear_b1,95,dim,far,none,canonical,bench_b2
+test_0068,microscope,microscope_b1,540,dark,far,none,canonical,bench_b2
+test_0068,microscope,microscope_b2,162,dark,far,none,canonical,bench_b2
+test_0068,desk lamp,lamp_b,291,dark,far,none,canonical,bench_b2
+test_0068,first aid kit,medical_box_b,592,dark,far,none,canonical,bench_b2
+test_0068,toolbox,toolbox_b,3024,dark,far,none,canonical,bench_b2
+test_0068,spray bottle,spray_bottle_b,795,dark,far,none,canonical,bench_b2
+test_0068,reagent bottle,bottle_clear_d,447,dark,far,none,canonical,bench_b2
+test_0068,reagent bottle,bottle_dark_e,352,dark,far,none,canonical,bench_b2
+test_0068,plastic bottle,bleach_bottle_b,695,dark,far,none,canonical,bench_b2
+test_0068,beaker,beaker_b1,238,dark,far,none,canonical,bench_b2
+test_0068,reagent bottle,bottle_dark_b1,64,dark,far,none,canonical,bench_b2
+test_0068,reagent bottle,bottle_clear_b1,95,dark,far,none,canonical,bench_b2
+test_0069,microscope,microscope_b1,540,bright,far,box,canonical,bench_b2
+test_0069,microscope,microscope_b2,162,bright,far,box,canonical,bench_b2
+test_0069,desk lamp,lamp_b,291,bright,far,box,canonical,bench_b2
+test_0069,first aid kit,medical_box_b,592,bright,far,box,canonical,bench_b2
+test_0069,toolbox,toolbox_b,3024,bright,far,box,canonical,bench_b2
+test_0069,spray bottle,spray_bottle_b,366,bright,far,box,canonical,bench_b2
+test_0069,reagent bottle,bottle_clear_d,145,bright,far,box,canonical,bench_b2
+test_0069,reagent bottle,bottle_dark_e,352,bright,far,box,canonical,bench_b2
+test_0069,plastic bottle,bleach_bottle_b,695,bright,far,box,canonical,bench_b2
+test_0069,beaker,beaker_b1,238,bright,far,box,canonical,bench_b2
+test_0069,reagent bottle,bottle_dark_b1,64,bright,far,box,canonical,bench_b2
+test_0069,reagent bottle,bottle_clear_b1,95,bright,far,box,canonical,bench_b2
+test_0070,microscope,microscope_b1,540,dim,far,box,canonical,bench_b2
+test_0070,microscope,microscope_b2,162,dim,far,box,canonical,bench_b2
+test_0070,desk lamp,lamp_b,291,dim,far,box,canonical,bench_b2
+test_0070,first aid kit,medical_box_b,592,dim,far,box,canonical,bench_b2
+test_0070,toolbox,toolbox_b,3024,dim,far,box,canonical,bench_b2
+test_0070,spray bottle,spray_bottle_b,366,dim,far,box,canonical,bench_b2
+test_0070,reagent bottle,bottle_clear_d,145,dim,far,box,canonical,bench_b2
+test_0070,reagent bottle,bottle_dark_e,352,dim,far,box,canonical,bench_b2
+test_0070,plastic bottle,bleach_bottle_b,695,dim,far,box,canonical,bench_b2
+test_0070,beaker,beaker_b1,238,dim,far,box,canonical,bench_b2
+test_0070,reagent bottle,bottle_dark_b1,64,dim,far,box,canonical,bench_b2
+test_0070,reagent bottle,bottle_clear_b1,95,dim,far,box,canonical,bench_b2
+test_0071,microscope,microscope_b1,540,dark,far,box,canonical,bench_b2
+test_0071,microscope,microscope_b2,162,dark,far,box,canonical,bench_b2
+test_0071,desk lamp,lamp_b,291,dark,far,box,canonical,bench_b2
+test_0071,first aid kit,medical_box_b,592,dark,far,box,canonical,bench_b2
+test_0071,toolbox,toolbox_b,3024,dark,far,box,canonical,bench_b2
+test_0071,spray bottle,spray_bottle_b,366,dark,far,box,canonical,bench_b2
+test_0071,reagent bottle,bottle_clear_d,145,dark,far,box,canonical,bench_b2
+test_0071,reagent bottle,bottle_dark_e,352,dark,far,box,canonical,bench_b2
+test_0071,plastic bottle,bleach_bottle_b,695,dark,far,box,canonical,bench_b2
+test_0071,beaker,beaker_b1,238,dark,far,box,canonical,bench_b2
+test_0071,reagent bottle,bottle_dark_b1,64,dark,far,box,canonical,bench_b2
+test_0071,reagent bottle,bottle_clear_b1,95,dark,far,box,canonical,bench_b2
+test_0072,beaker,hood_beaker,2133,bright,near,none,canonical,fume_hood_a
+test_0072,reagent bottle,hood_bottle_clear,1565,bright,near,none,canonical,fume_hood_a
+test_0072,test tube rack,hood_tube_rack,5476,bright,near,none,canonical,fume_hood_a
+test_0073,beaker,hood_beaker,2133,dim,near,none,canonical,fume_hood_a
+test_0073,reagent bottle,hood_bottle_clear,1565,dim,near,none,canonical,fume_hood_a
+test_0073,test tube rack,hood_tube_rack,5476,dim,near,none,canonical,fume_hood_a
+test_0074,beaker,hood_beaker,2133,dark,near,none,canonical,fume_hood_a
+test_0074,reagent bottle,hood_bottle_clear,1565,dark,near,none,canonical,fume_hood_a
+test_0074,test tube rack,hood_tube_rack,5476,dark,near,none,canonical,fume_hood_a
+test_0075,beaker,hood_beaker,2100,bright,near,box,canonical,fume_hood_a
+test_0075,test tube rack,hood_tube_rack,5344,bright,near,box,canonical,fume_hood_a
+test_0076,beaker,hood_beaker,2100,dim,near,box,canonical,fume_hood_a
+test_0076,test tube rack,hood_tube_rack,5344,dim,near,box,canonical,fume_hood_a
+test_0077,beaker,hood_beaker,2100,dark,near,box,canonical,fume_hood_a
+test_0077,test tube rack,hood_tube_rack,5344,dark,near,box,canonical,fume_hood_a
+test_0078,beaker,hood_beaker,920,bright,mid,none,canonical,fume_hood_a
+test_0078,reagent bottle,hood_bottle_clear,723,bright,mid,none,canonical,fume_hood_a
+test_0078,test tube rack,hood_tube_rack,1732,bright,mid,none,canonical,fume_hood_a
+test_0079,beaker,hood_beaker,920,dim,mid,none,canonical,fume_hood_a
+test_0079,reagent bottle,hood_bottle_clear,723,dim,mid,none,canonical,fume_hood_a
+test_0079,test tube rack,hood_tube_rack,1732,dim,mid,none,canonical,fume_hood_a
+test_0080,beaker,hood_beaker,920,dark,mid,none,canonical,fume_hood_a
+test_0080,reagent bottle,hood_bottle_clear,723,dark,mid,none,canonical,fume_hood_a
+test_0080,test tube rack,hood_tube_rack,1732,dark,mid,none,canonical,fume_hood_a
+test_0081,beaker,hood_beaker,920,bright,mid,box,canonical,fume_hood_a
+test_0081,test tube rack,hood_tube_rack,1732,bright,mid,box,canonical,fume_hood_a
+test_0082,beaker,hood_beaker,920,dim,mid,box,canonical,fume_hood_a
+test_0082,test tube rack,hood_tube_rack,1732,dim,mid,box,canonical,fume_hood_a
+test_0083,beaker,hood_beaker,920,dark,mid,box,canonical,fume_hood_a
+test_0083,test tube rack,hood_tube_rack,1732,dark,mid,box,canonical,fume_hood_a
+test_0084,beaker,hood_beaker,434,bright,far,none,canonical,fume_hood_a
+test_0084,reagent bottle,hood_bottle_clear,358,bright,far,none,canonical,fume_hood_a
+test_0084,test tube rack,hood_tube_rack,661,bright,far,none,canonical,fume_hood_a
+test_0085,beaker,hood_beaker,434,dim,far,none,canonical,fume_hood_a
+test_0085,reagent bottle,hood_bottle_clear,358,dim,far,none,canonical,fume_hood_a
+test_0085,test tube rack,hood_tube_rack,661,dim,far,none,canonical,fume_hood_a
+test_0086,beaker,hood_beaker,434,dark,far,none,canonical,fume_hood_a
+test_0086,reagent bottle,hood_bottle_clear,358,dark,far,none,canonical,fume_hood_a
+test_0086,test tube rack,hood_tube_rack,661,dark,far,none,canonical,fume_hood_a
+test_0087,beaker,hood_beaker,434,bright,far,box,canonical,fume_hood_a
+test_0087,test tube rack,hood_tube_rack,661,bright,far,box,canonical,fume_hood_a
+test_0088,beaker,hood_beaker,434,dim,far,box,canonical,fume_hood_a
+test_0088,test tube rack,hood_tube_rack,661,dim,far,box,canonical,fume_hood_a
+test_0089,beaker,hood_beaker,434,dark,far,box,canonical,fume_hood_a
+test_0089,test tube rack,hood_tube_rack,661,dark,far,box,canonical,fume_hood_a
+test_0090,reagent bottle,bottle_dark_a,2281,bright,near,none,seed101,bench_a1
+test_0090,reagent bottle,bottle_dark_d,1905,bright,near,none,seed101,bench_a1
+test_0090,reagent bottle,bottle_clear_b,681,bright,near,none,seed101,bench_a1
+test_0090,beaker,beaker_large,331,bright,near,none,seed101,bench_a1
+test_0090,beaker,beaker_med,6321,bright,near,none,seed101,bench_a1
+test_0090,test tube rack,test_tube_rack,7763,bright,near,none,seed101,bench_a1
+test_0090,bunsen burner,bunsen_burner,2187,bright,near,none,seed101,bench_a1
+test_0090,plastic bottle,bleach_bottle_a,2553,bright,near,none,seed101,bench_a1
+test_0091,reagent bottle,bottle_dark_a,2281,dim,near,none,seed101,bench_a1
+test_0091,reagent bottle,bottle_dark_d,1905,dim,near,none,seed101,bench_a1
+test_0091,reagent bottle,bottle_clear_b,681,dim,near,none,seed101,bench_a1
+test_0091,beaker,beaker_large,331,dim,near,none,seed101,bench_a1
+test_0091,beaker,beaker_med,6321,dim,near,none,seed101,bench_a1
+test_0091,test tube rack,test_tube_rack,7763,dim,near,none,seed101,bench_a1
+test_0091,bunsen burner,bunsen_burner,2187,dim,near,none,seed101,bench_a1
+test_0091,plastic bottle,bleach_bottle_a,2553,dim,near,none,seed101,bench_a1
+test_0092,reagent bottle,bottle_dark_a,2281,dark,near,none,seed101,bench_a1
+test_0092,reagent bottle,bottle_dark_d,1905,dark,near,none,seed101,bench_a1
+test_0092,reagent bottle,bottle_clear_b,681,dark,near,none,seed101,bench_a1
+test_0092,beaker,beaker_large,331,dark,near,none,seed101,bench_a1
+test_0092,beaker,beaker_med,6321,dark,near,none,seed101,bench_a1
+test_0092,test tube rack,test_tube_rack,7763,dark,near,none,seed101,bench_a1
+test_0092,bunsen burner,bunsen_burner,2187,dark,near,none,seed101,bench_a1
+test_0092,plastic bottle,bleach_bottle_a,2553,dark,near,none,seed101,bench_a1
+test_0093,reagent bottle,bottle_clear_b,681,bright,near,box,seed101,bench_a1
+test_0093,beaker,beaker_large,331,bright,near,box,seed101,bench_a1
+test_0093,beaker,beaker_med,6321,bright,near,box,seed101,bench_a1
+test_0093,test tube rack,test_tube_rack,7763,bright,near,box,seed101,bench_a1
+test_0093,bunsen burner,bunsen_burner,2187,bright,near,box,seed101,bench_a1
+test_0093,plastic bottle,bleach_bottle_a,2553,bright,near,box,seed101,bench_a1
+test_0094,reagent bottle,bottle_clear_b,681,dim,near,box,seed101,bench_a1
+test_0094,beaker,beaker_large,331,dim,near,box,seed101,bench_a1
+test_0094,beaker,beaker_med,6321,dim,near,box,seed101,bench_a1
+test_0094,test tube rack,test_tube_rack,7763,dim,near,box,seed101,bench_a1
+test_0094,bunsen burner,bunsen_burner,2187,dim,near,box,seed101,bench_a1
+test_0094,plastic bottle,bleach_bottle_a,2553,dim,near,box,seed101,bench_a1
+test_0095,reagent bottle,bottle_clear_b,681,dark,near,box,seed101,bench_a1
+test_0095,beaker,beaker_large,331,dark,near,box,seed101,bench_a1
+test_0095,beaker,beaker_med,6321,dark,near,box,seed101,bench_a1
+test_0095,test tube rack,test_tube_rack,7763,dark,near,box,seed101,bench_a1
+test_0095,bunsen burner,bunsen_burner,2187,dark,near,box,seed101,bench_a1
+test_0095,plastic bottle,bleach_bottle_a,2553,dark,near,box,seed101,bench_a1
+test_0096,reagent bottle,bottle_dark_a,1020,bright,mid,none,seed101,bench_a1
+test_0096,reagent bottle,bottle_dark_d,914,bright,mid,none,seed101,bench_a1
+test_0096,reagent bottle,bottle_clear_c,1151,bright,mid,none,seed101,bench_a1
+test_0096,beaker,beaker_large,4675,bright,mid,none,seed101,bench_a1
+test_0096,beaker,beaker_med,2904,bright,mid,none,seed101,bench_a1
+test_0096,test tube rack,test_tube_rack,3013,bright,mid,none,seed101,bench_a1
+test_0096,bunsen burner,bunsen_burner,1010,bright,mid,none,seed101,bench_a1
+test_0096,plastic bottle,bleach_bottle_a,1266,bright,mid,none,seed101,bench_a1
+test_0097,reagent bottle,bottle_dark_a,1020,dim,mid,none,seed101,bench_a1
+test_0097,reagent bottle,bottle_dark_d,914,dim,mid,none,seed101,bench_a1
+test_0097,reagent bottle,bottle_clear_c,1151,dim,mid,none,seed101,bench_a1
+test_0097,beaker,beaker_large,4675,dim,mid,none,seed101,bench_a1
+test_0097,beaker,beaker_med,2904,dim,mid,none,seed101,bench_a1
+test_0097,test tube rack,test_tube_rack,3013,dim,mid,none,seed101,bench_a1
+test_0097,bunsen burner,bunsen_burner,1010,dim,mid,none,seed101,bench_a1
+test_0097,plastic bottle,bleach_bottle_a,1266,dim,mid,none,seed101,bench_a1
+test_0098,reagent bottle,bottle_dark_a,1020,dark,mid,none,seed101,bench_a1
+test_0098,reagent bottle,bottle_dark_d,914,dark,mid,none,seed101,bench_a1
+test_0098,reagent bottle,bottle_clear_c,1151,dark,mid,none,seed101,bench_a1
+test_0098,beaker,beaker_large,4675,dark,mid,none,seed101,bench_a1
+test_0098,beaker,beaker_med,2904,dark,mid,none,seed101,bench_a1
+test_0098,test tube rack,test_tube_rack,3013,dark,mid,none,seed101,bench_a1
+test_0098,bunsen burner,bunsen_burner,1010,dark,mid,none,seed101,bench_a1
+test_0098,plastic bottle,bleach_bottle_a,1266,dark,mid,none,seed101,bench_a1
+test_0099,reagent bottle,bottle_clear_c,1151,bright,mid,box,seed101,bench_a1
+test_0099,beaker,beaker_large,4675,bright,mid,box,seed101,bench_a1
+test_0099,beaker,beaker_med,2904,bright,mid,box,seed101,bench_a1
+test_0099,test tube rack,test_tube_rack,3013,bright,mid,box,seed101,bench_a1
+test_0099,bunsen burner,bunsen_burner,1010,bright,mid,box,seed101,bench_a1
+test_0099,plastic bottle,bleach_bottle_a,1266,bright,mid,box,seed101,bench_a1
+test_0100,reagent bottle,bottle_clear_c,1151,dim,mid,box,seed101,bench_a1
+test_0100,beaker,beaker_large,4675,dim,mid,box,seed101,bench_a1
+test_0100,beaker,beaker_med,2904,dim,mid,box,seed101,bench_a1
+test_0100,test tube rack,test_tube_rack,3013,dim,mid,box,seed101,bench_a1
+test_0100,bunsen burner,bunsen_burner,1010,dim,mid,box,seed101,bench_a1
+test_0100,plastic bottle,bleach_bottle_a,1266,dim,mid,box,seed101,bench_a1
+test_0101,reagent bottle,bottle_clear_c,1151,dark,mid,box,seed101,bench_a1
+test_0101,beaker,beaker_large,4675,dark,mid,box,seed101,bench_a1
+test_0101,beaker,beaker_med,2904,dark,mid,box,seed101,bench_a1
+test_0101,test tube rack,test_tube_rack,3013,dark,mid,box,seed101,bench_a1
+test_0101,bunsen burner,bunsen_burner,1010,dark,mid,box,seed101,bench_a1
+test_0101,plastic bottle,bleach_bottle_a,1266,dark,mid,box,seed101,bench_a1
+test_0102,reagent bottle,bottle_dark_a,442,bright,far,none,seed101,bench_a1
+test_0102,reagent bottle,bottle_dark_d,448,bright,far,none,seed101,bench_a1
+test_0102,reagent bottle,bottle_clear_c,514,bright,far,none,seed101,bench_a1
+test_0102,beaker,beaker_large,1853,bright,far,none,seed101,bench_a1
+test_0102,beaker,beaker_med,1296,bright,far,none,seed101,bench_a1
+test_0102,test tube rack,test_tube_rack,1161,bright,far,none,seed101,bench_a1
+test_0102,bunsen burner,bunsen_burner,454,bright,far,none,seed101,bench_a1
+test_0102,plastic bottle,bleach_bottle_a,664,bright,far,none,seed101,bench_a1
+test_0102,fire extinguisher,extinguisher_a,209,bright,far,none,seed101,bench_a1
+test_0103,reagent bottle,bottle_dark_a,442,dim,far,none,seed101,bench_a1
+test_0103,reagent bottle,bottle_dark_d,448,dim,far,none,seed101,bench_a1
+test_0103,reagent bottle,bottle_clear_c,514,dim,far,none,seed101,bench_a1
+test_0103,beaker,beaker_large,1853,dim,far,none,seed101,bench_a1
+test_0103,beaker,beaker_med,1296,dim,far,none,seed101,bench_a1
+test_0103,test tube rack,test_tube_rack,1161,dim,far,none,seed101,bench_a1
+test_0103,bunsen burner,bunsen_burner,454,dim,far,none,seed101,bench_a1
+test_0103,plastic bottle,bleach_bottle_a,664,dim,far,none,seed101,bench_a1
+test_0103,fire extinguisher,extinguisher_a,209,dim,far,none,seed101,bench_a1
+test_0104,reagent bottle,bottle_dark_a,442,dark,far,none,seed101,bench_a1
+test_0104,reagent bottle,bottle_dark_d,448,dark,far,none,seed101,bench_a1
+test_0104,reagent bottle,bottle_clear_c,514,dark,far,none,seed101,bench_a1
+test_0104,beaker,beaker_large,1853,dark,far,none,seed101,bench_a1
+test_0104,beaker,beaker_med,1296,dark,far,none,seed101,bench_a1
+test_0104,test tube rack,test_tube_rack,1161,dark,far,none,seed101,bench_a1
+test_0104,bunsen burner,bunsen_burner,454,dark,far,none,seed101,bench_a1
+test_0104,plastic bottle,bleach_bottle_a,664,dark,far,none,seed101,bench_a1
+test_0104,fire extinguisher,extinguisher_a,209,dark,far,none,seed101,bench_a1
+test_0105,reagent bottle,bottle_dark_d,67,bright,far,box,seed101,bench_a1
+test_0105,reagent bottle,bottle_clear_c,514,bright,far,box,seed101,bench_a1
+test_0105,beaker,beaker_large,1853,bright,far,box,seed101,bench_a1
+test_0105,beaker,beaker_med,1296,bright,far,box,seed101,bench_a1
+test_0105,test tube rack,test_tube_rack,1161,bright,far,box,seed101,bench_a1
+test_0105,bunsen burner,bunsen_burner,454,bright,far,box,seed101,bench_a1
+test_0105,plastic bottle,bleach_bottle_a,664,bright,far,box,seed101,bench_a1
+test_0105,fire extinguisher,extinguisher_a,209,bright,far,box,seed101,bench_a1
+test_0106,reagent bottle,bottle_dark_d,67,dim,far,box,seed101,bench_a1
+test_0106,reagent bottle,bottle_clear_c,514,dim,far,box,seed101,bench_a1
+test_0106,beaker,beaker_large,1853,dim,far,box,seed101,bench_a1
+test_0106,beaker,beaker_med,1296,dim,far,box,seed101,bench_a1
+test_0106,test tube rack,test_tube_rack,1161,dim,far,box,seed101,bench_a1
+test_0106,bunsen burner,bunsen_burner,454,dim,far,box,seed101,bench_a1
+test_0106,plastic bottle,bleach_bottle_a,664,dim,far,box,seed101,bench_a1
+test_0106,fire extinguisher,extinguisher_a,209,dim,far,box,seed101,bench_a1
+test_0107,reagent bottle,bottle_dark_d,67,dark,far,box,seed101,bench_a1
+test_0107,reagent bottle,bottle_clear_c,514,dark,far,box,seed101,bench_a1
+test_0107,beaker,beaker_large,1853,dark,far,box,seed101,bench_a1
+test_0107,beaker,beaker_med,1296,dark,far,box,seed101,bench_a1
+test_0107,test tube rack,test_tube_rack,1161,dark,far,box,seed101,bench_a1
+test_0107,bunsen burner,bunsen_burner,454,dark,far,box,seed101,bench_a1
+test_0107,plastic bottle,bleach_bottle_a,664,dark,far,box,seed101,bench_a1
+test_0107,fire extinguisher,extinguisher_a,209,dark,far,box,seed101,bench_a1
+test_0108,reagent bottle,bottle_dark_a,151,bright,near,none,seed101,bench_a2
+test_0108,reagent bottle,bottle_dark_d,76,bright,near,none,seed101,bench_a2
+test_0108,reagent bottle,bottle_clear_c,86,bright,near,none,seed101,bench_a2
+test_0108,beaker,beaker_large,142,bright,near,none,seed101,bench_a2
+test_0108,beaker,beaker_med,151,bright,near,none,seed101,bench_a2
+test_0108,test tube rack,test_tube_rack,145,bright,near,none,seed101,bench_a2
+test_0108,reagent bottle,bottle_dark_b,1549,bright,near,none,seed101,bench_a2
+test_0108,beaker,beaker_small,1286,bright,near,none,seed101,bench_a2
+test_0108,reagent bottle,bottle_clear_a,919,bright,near,none,seed101,bench_a2
+test_0108,reagent bottle,bottle_dark_c,3138,bright,near,none,seed101,bench_a2
+test_0108,plastic bottle,gallon_jug_a,458,bright,near,none,seed101,bench_a2
+test_0108,spray bottle,spray_bottle_a,2374,bright,near,none,seed101,bench_a2
+test_0108,fire extinguisher,extinguisher_a,2109,bright,near,none,seed101,bench_a2
+test_0109,reagent bottle,bottle_dark_a,151,dim,near,none,seed101,bench_a2
+test_0109,reagent bottle,bottle_dark_d,76,dim,near,none,seed101,bench_a2
+test_0109,reagent bottle,bottle_clear_c,86,dim,near,none,seed101,bench_a2
+test_0109,beaker,beaker_large,142,dim,near,none,seed101,bench_a2
+test_0109,beaker,beaker_med,151,dim,near,none,seed101,bench_a2
+test_0109,test tube rack,test_tube_rack,145,dim,near,none,seed101,bench_a2
+test_0109,reagent bottle,bottle_dark_b,1549,dim,near,none,seed101,bench_a2
+test_0109,beaker,beaker_small,1286,dim,near,none,seed101,bench_a2
+test_0109,reagent bottle,bottle_clear_a,919,dim,near,none,seed101,bench_a2
+test_0109,reagent bottle,bottle_dark_c,3138,dim,near,none,seed101,bench_a2
+test_0109,plastic bottle,gallon_jug_a,458,dim,near,none,seed101,bench_a2
+test_0109,spray bottle,spray_bottle_a,2374,dim,near,none,seed101,bench_a2
+test_0109,fire extinguisher,extinguisher_a,2109,dim,near,none,seed101,bench_a2
+test_0110,reagent bottle,bottle_dark_a,151,dark,near,none,seed101,bench_a2
+test_0110,reagent bottle,bottle_dark_d,76,dark,near,none,seed101,bench_a2
+test_0110,reagent bottle,bottle_clear_c,86,dark,near,none,seed101,bench_a2
+test_0110,beaker,beaker_large,142,dark,near,none,seed101,bench_a2
+test_0110,beaker,beaker_med,151,dark,near,none,seed101,bench_a2
+test_0110,test tube rack,test_tube_rack,145,dark,near,none,seed101,bench_a2
+test_0110,reagent bottle,bottle_dark_b,1549,dark,near,none,seed101,bench_a2
+test_0110,beaker,beaker_small,1286,dark,near,none,seed101,bench_a2
+test_0110,reagent bottle,bottle_clear_a,919,dark,near,none,seed101,bench_a2
+test_0110,reagent bottle,bottle_dark_c,3138,dark,near,none,seed101,bench_a2
+test_0110,plastic bottle,gallon_jug_a,458,dark,near,none,seed101,bench_a2
+test_0110,spray bottle,spray_bottle_a,2374,dark,near,none,seed101,bench_a2
+test_0110,fire extinguisher,extinguisher_a,2109,dark,near,none,seed101,bench_a2
+test_0111,reagent bottle,bottle_dark_a,151,bright,near,box,seed101,bench_a2
+test_0111,reagent bottle,bottle_dark_d,76,bright,near,box,seed101,bench_a2
+test_0111,reagent bottle,bottle_clear_c,86,bright,near,box,seed101,bench_a2
+test_0111,beaker,beaker_large,142,bright,near,box,seed101,bench_a2
+test_0111,beaker,beaker_med,151,bright,near,box,seed101,bench_a2
+test_0111,test tube rack,test_tube_rack,145,bright,near,box,seed101,bench_a2
+test_0111,reagent bottle,bottle_dark_b,1549,bright,near,box,seed101,bench_a2
+test_0111,beaker,beaker_small,1286,bright,near,box,seed101,bench_a2
+test_0111,reagent bottle,bottle_clear_a,919,bright,near,box,seed101,bench_a2
+test_0111,reagent bottle,bottle_dark_c,3138,bright,near,box,seed101,bench_a2
+test_0111,plastic bottle,gallon_jug_a,458,bright,near,box,seed101,bench_a2
+test_0111,spray bottle,spray_bottle_a,2374,bright,near,box,seed101,bench_a2
+test_0111,fire extinguisher,extinguisher_a,2109,bright,near,box,seed101,bench_a2
+test_0112,reagent bottle,bottle_dark_a,151,dim,near,box,seed101,bench_a2
+test_0112,reagent bottle,bottle_dark_d,76,dim,near,box,seed101,bench_a2
+test_0112,reagent bottle,bottle_clear_c,86,dim,near,box,seed101,bench_a2
+test_0112,beaker,beaker_large,142,dim,near,box,seed101,bench_a2
+test_0112,beaker,beaker_med,151,dim,near,box,seed101,bench_a2
+test_0112,test tube rack,test_tube_rack,145,dim,near,box,seed101,bench_a2
+test_0112,reagent bottle,bottle_dark_b,1549,dim,near,box,seed101,bench_a2
+test_0112,beaker,beaker_small,1286,dim,near,box,seed101,bench_a2
+test_0112,reagent bottle,bottle_clear_a,919,dim,near,box,seed101,bench_a2
+test_0112,reagent bottle,bottle_dark_c,3138,dim,near,box,seed101,bench_a2
+test_0112,plastic bottle,gallon_jug_a,458,dim,near,box,seed101,bench_a2
+test_0112,spray bottle,spray_bottle_a,2374,dim,near,box,seed101,bench_a2
+test_0112,fire extinguisher,extinguisher_a,2109,dim,near,box,seed101,bench_a2
+test_0113,reagent bottle,bottle_dark_a,151,dark,near,box,seed101,bench_a2
+test_0113,reagent bottle,bottle_dark_d,76,dark,near,box,seed101,bench_a2
+test_0113,reagent bottle,bottle_clear_c,86,dark,near,box,seed101,bench_a2
+test_0113,beaker,beaker_large,142,dark,near,box,seed101,bench_a2
+test_0113,beaker,beaker_med,151,dark,near,box,seed101,bench_a2
+test_0113,test tube rack,test_tube_rack,145,dark,near,box,seed101,bench_a2
+test_0113,reagent bottle,bottle_dark_b,1549,dark,near,box,seed101,bench_a2
+test_0113,beaker,beaker_small,1286,dark,near,box,seed101,bench_a2
+test_0113,reagent bottle,bottle_clear_a,919,dark,near,box,seed101,bench_a2
+test_0113,reagent bottle,bottle_dark_c,3138,dark,near,box,seed101,bench_a2
+test_0113,plastic bottle,gallon_jug_a,458,dark,near,box,seed101,bench_a2
+test_0113,spray bottle,spray_bottle_a,2374,dark,near,box,seed101,bench_a2
+test_0113,fire extinguisher,extinguisher_a,2109,dark,near,box,seed101,bench_a2
+test_0114,reagent bottle,bottle_dark_a,103,bright,mid,none,seed101,bench_a2
+test_0114,reagent bottle,bottle_dark_d,124,bright,mid,none,seed101,bench_a2
+test_0114,reagent bottle,bottle_clear_c,135,bright,mid,none,seed101,bench_a2
+test_0114,beaker,beaker_large,446,bright,mid,none,seed101,bench_a2
+test_0114,beaker,beaker_med,334,bright,mid,none,seed101,bench_a2
+test_0114,test tube rack,test_tube_rack,243,bright,mid,none,seed101,bench_a2
+test_0114,bunsen burner,bunsen_burner,87,bright,mid,none,seed101,bench_a2
+test_0114,plastic bottle,bleach_bottle_a,206,bright,mid,none,seed101,bench_a2
+test_0114,reagent bottle,bottle_dark_b,677,bright,mid,none,seed101,bench_a2
+test_0114,beaker,beaker_small,638,bright,mid,none,seed101,bench_a2
+test_0114,reagent bottle,bottle_clear_a,461,bright,mid,none,seed101,bench_a2
+test_0114,reagent bottle,bottle_dark_c,1297,bright,mid,none,seed101,bench_a2
+test_0114,plastic bottle,gallon_jug_a,3778,bright,mid,none,seed101,bench_a2
+test_0114,spray bottle,spray_bottle_a,1152,bright,mid,none,seed101,bench_a2
+test_0114,fire extinguisher,extinguisher_a,1376,bright,mid,none,seed101,bench_a2
+test_0115,reagent bottle,bottle_dark_a,103,dim,mid,none,seed101,bench_a2
+test_0115,reagent bottle,bottle_dark_d,124,dim,mid,none,seed101,bench_a2
+test_0115,reagent bottle,bottle_clear_c,135,dim,mid,none,seed101,bench_a2
+test_0115,beaker,beaker_large,446,dim,mid,none,seed101,bench_a2
+test_0115,beaker,beaker_med,334,dim,mid,none,seed101,bench_a2
+test_0115,test tube rack,test_tube_rack,243,dim,mid,none,seed101,bench_a2
+test_0115,bunsen burner,bunsen_burner,87,dim,mid,none,seed101,bench_a2
+test_0115,plastic bottle,bleach_bottle_a,206,dim,mid,none,seed101,bench_a2
+test_0115,reagent bottle,bottle_dark_b,677,dim,mid,none,seed101,bench_a2
+test_0115,beaker,beaker_small,638,dim,mid,none,seed101,bench_a2
+test_0115,reagent bottle,bottle_clear_a,461,dim,mid,none,seed101,bench_a2
+test_0115,reagent bottle,bottle_dark_c,1297,dim,mid,none,seed101,bench_a2
+test_0115,plastic bottle,gallon_jug_a,3778,dim,mid,none,seed101,bench_a2
+test_0115,spray bottle,spray_bottle_a,1152,dim,mid,none,seed101,bench_a2
+test_0115,fire extinguisher,extinguisher_a,1376,dim,mid,none,seed101,bench_a2
+test_0116,reagent bottle,bottle_dark_a,103,dark,mid,none,seed101,bench_a2
+test_0116,reagent bottle,bottle_dark_d,124,dark,mid,none,seed101,bench_a2
+test_0116,reagent bottle,bottle_clear_c,135,dark,mid,none,seed101,bench_a2
+test_0116,beaker,beaker_large,446,dark,mid,none,seed101,bench_a2
+test_0116,beaker,beaker_med,334,dark,mid,none,seed101,bench_a2
+test_0116,test tube rack,test_tube_rack,243,dark,mid,none,seed101,bench_a2
+test_0116,bunsen burner,bunsen_burner,87,dark,mid,none,seed101,bench_a2
+test_0116,plastic bottle,bleach_bottle_a,206,dark,mid,none,seed101,bench_a2
+test_0116,reagent bottle,bottle_dark_b,677,dark,mid,none,seed101,bench_a2
+test_0116,beaker,beaker_small,638,dark,mid,none,seed101,bench_a2
+test_0116,reagent bottle,bottle_clear_a,461,dark,mid,none,seed101,bench_a2
+test_0116,reagent bottle,bottle_dark_c,1297,dark,mid,none,seed101,bench_a2
+test_0116,plastic bottle,gallon_jug_a,3778,dark,mid,none,seed101,bench_a2
+test_0116,spray bottle,spray_bottle_a,1152,dark,mid,none,seed101,bench_a2
+test_0116,fire extinguisher,extinguisher_a,1376,dark,mid,none,seed101,bench_a2
+test_0117,reagent bottle,bottle_dark_a,103,bright,mid,box,seed101,bench_a2
+test_0117,reagent bottle,bottle_dark_d,124,bright,mid,box,seed101,bench_a2
+test_0117,reagent bottle,bottle_clear_c,135,bright,mid,box,seed101,bench_a2
+test_0117,beaker,beaker_large,446,bright,mid,box,seed101,bench_a2
+test_0117,beaker,beaker_med,334,bright,mid,box,seed101,bench_a2
+test_0117,test tube rack,test_tube_rack,243,bright,mid,box,seed101,bench_a2
+test_0117,bunsen burner,bunsen_burner,87,bright,mid,box,seed101,bench_a2
+test_0117,plastic bottle,bleach_bottle_a,206,bright,mid,box,seed101,bench_a2
+test_0117,reagent bottle,bottle_dark_b,677,bright,mid,box,seed101,bench_a2
+test_0117,beaker,beaker_small,638,bright,mid,box,seed101,bench_a2
+test_0117,reagent bottle,bottle_clear_a,461,bright,mid,box,seed101,bench_a2
+test_0117,reagent bottle,bottle_dark_c,1297,bright,mid,box,seed101,bench_a2
+test_0117,plastic bottle,gallon_jug_a,3778,bright,mid,box,seed101,bench_a2
+test_0117,spray bottle,spray_bottle_a,1152,bright,mid,box,seed101,bench_a2
+test_0117,fire extinguisher,extinguisher_a,1376,bright,mid,box,seed101,bench_a2
+test_0118,reagent bottle,bottle_dark_a,103,dim,mid,box,seed101,bench_a2
+test_0118,reagent bottle,bottle_dark_d,124,dim,mid,box,seed101,bench_a2
+test_0118,reagent bottle,bottle_clear_c,135,dim,mid,box,seed101,bench_a2
+test_0118,beaker,beaker_large,446,dim,mid,box,seed101,bench_a2
+test_0118,beaker,beaker_med,334,dim,mid,box,seed101,bench_a2
+test_0118,test tube rack,test_tube_rack,243,dim,mid,box,seed101,bench_a2
+test_0118,bunsen burner,bunsen_burner,87,dim,mid,box,seed101,bench_a2
+test_0118,plastic bottle,bleach_bottle_a,206,dim,mid,box,seed101,bench_a2
+test_0118,reagent bottle,bottle_dark_b,677,dim,mid,box,seed101,bench_a2
+test_0118,beaker,beaker_small,638,dim,mid,box,seed101,bench_a2
+test_0118,reagent bottle,bottle_clear_a,461,dim,mid,box,seed101,bench_a2
+test_0118,reagent bottle,bottle_dark_c,1297,dim,mid,box,seed101,bench_a2
+test_0118,plastic bottle,gallon_jug_a,3778,dim,mid,box,seed101,bench_a2
+test_0118,spray bottle,spray_bottle_a,1152,dim,mid,box,seed101,bench_a2
+test_0118,fire extinguisher,extinguisher_a,1376,dim,mid,box,seed101,bench_a2
+test_0119,reagent bottle,bottle_dark_a,103,dark,mid,box,seed101,bench_a2
+test_0119,reagent bottle,bottle_dark_d,124,dark,mid,box,seed101,bench_a2
+test_0119,reagent bottle,bottle_clear_c,135,dark,mid,box,seed101,bench_a2
+test_0119,beaker,beaker_large,446,dark,mid,box,seed101,bench_a2
+test_0119,beaker,beaker_med,334,dark,mid,box,seed101,bench_a2
+test_0119,test tube rack,test_tube_rack,243,dark,mid,box,seed101,bench_a2
+test_0119,bunsen burner,bunsen_burner,87,dark,mid,box,seed101,bench_a2
+test_0119,plastic bottle,bleach_bottle_a,206,dark,mid,box,seed101,bench_a2
+test_0119,reagent bottle,bottle_dark_b,677,dark,mid,box,seed101,bench_a2
+test_0119,beaker,beaker_small,638,dark,mid,box,seed101,bench_a2
+test_0119,reagent bottle,bottle_clear_a,461,dark,mid,box,seed101,bench_a2
+test_0119,reagent bottle,bottle_dark_c,1297,dark,mid,box,seed101,bench_a2
+test_0119,plastic bottle,gallon_jug_a,3778,dark,mid,box,seed101,bench_a2
+test_0119,spray bottle,spray_bottle_a,1152,dark,mid,box,seed101,bench_a2
+test_0119,fire extinguisher,extinguisher_a,1376,dark,mid,box,seed101,bench_a2
+test_0120,reagent bottle,bottle_dark_a,72,bright,far,none,seed101,bench_a2
+test_0120,reagent bottle,bottle_dark_d,86,bright,far,none,seed101,bench_a2
+test_0120,reagent bottle,bottle_clear_c,92,bright,far,none,seed101,bench_a2
+test_0120,beaker,beaker_large,292,bright,far,none,seed101,bench_a2
+test_0120,beaker,beaker_med,227,bright,far,none,seed101,bench_a2
+test_0120,test tube rack,test_tube_rack,156,bright,far,none,seed101,bench_a2
+test_0120,plastic bottle,bleach_bottle_a,141,bright,far,none,seed101,bench_a2
+test_0120,reagent bottle,bottle_dark_b,224,bright,far,none,seed101,bench_a2
+test_0120,beaker,beaker_small,335,bright,far,none,seed101,bench_a2
+test_0120,reagent bottle,bottle_clear_a,237,bright,far,none,seed101,bench_a2
+test_0120,reagent bottle,bottle_dark_c,567,bright,far,none,seed101,bench_a2
+test_0120,plastic bottle,gallon_jug_a,1748,bright,far,none,seed101,bench_a2
+test_0120,spray bottle,spray_bottle_a,590,bright,far,none,seed101,bench_a2
+test_0120,fire extinguisher,extinguisher_a,976,bright,far,none,seed101,bench_a2
+test_0121,reagent bottle,bottle_dark_a,72,dim,far,none,seed101,bench_a2
+test_0121,reagent bottle,bottle_dark_d,86,dim,far,none,seed101,bench_a2
+test_0121,reagent bottle,bottle_clear_c,92,dim,far,none,seed101,bench_a2
+test_0121,beaker,beaker_large,292,dim,far,none,seed101,bench_a2
+test_0121,beaker,beaker_med,227,dim,far,none,seed101,bench_a2
+test_0121,test tube rack,test_tube_rack,156,dim,far,none,seed101,bench_a2
+test_0121,plastic bottle,bleach_bottle_a,141,dim,far,none,seed101,bench_a2
+test_0121,reagent bottle,bottle_dark_b,224,dim,far,none,seed101,bench_a2
+test_0121,beaker,beaker_small,335,dim,far,none,seed101,bench_a2
+test_0121,reagent bottle,bottle_clear_a,237,dim,far,none,seed101,bench_a2
+test_0121,reagent bottle,bottle_dark_c,567,dim,far,none,seed101,bench_a2
+test_0121,plastic bottle,gallon_jug_a,1748,dim,far,none,seed101,bench_a2
+test_0121,spray bottle,spray_bottle_a,590,dim,far,none,seed101,bench_a2
+test_0121,fire extinguisher,extinguisher_a,976,dim,far,none,seed101,bench_a2
+test_0122,reagent bottle,bottle_dark_a,72,dark,far,none,seed101,bench_a2
+test_0122,reagent bottle,bottle_dark_d,86,dark,far,none,seed101,bench_a2
+test_0122,reagent bottle,bottle_clear_c,92,dark,far,none,seed101,bench_a2
+test_0122,beaker,beaker_large,292,dark,far,none,seed101,bench_a2
+test_0122,beaker,beaker_med,227,dark,far,none,seed101,bench_a2
+test_0122,test tube rack,test_tube_rack,156,dark,far,none,seed101,bench_a2
+test_0122,plastic bottle,bleach_bottle_a,141,dark,far,none,seed101,bench_a2
+test_0122,reagent bottle,bottle_dark_b,224,dark,far,none,seed101,bench_a2
+test_0122,beaker,beaker_small,335,dark,far,none,seed101,bench_a2
+test_0122,reagent bottle,bottle_clear_a,237,dark,far,none,seed101,bench_a2
+test_0122,reagent bottle,bottle_dark_c,567,dark,far,none,seed101,bench_a2
+test_0122,plastic bottle,gallon_jug_a,1748,dark,far,none,seed101,bench_a2
+test_0122,spray bottle,spray_bottle_a,590,dark,far,none,seed101,bench_a2
+test_0122,fire extinguisher,extinguisher_a,976,dark,far,none,seed101,bench_a2
+test_0123,reagent bottle,bottle_dark_a,72,bright,far,box,seed101,bench_a2
+test_0123,reagent bottle,bottle_dark_d,86,bright,far,box,seed101,bench_a2
+test_0123,reagent bottle,bottle_clear_c,92,bright,far,box,seed101,bench_a2
+test_0123,beaker,beaker_large,292,bright,far,box,seed101,bench_a2
+test_0123,beaker,beaker_med,227,bright,far,box,seed101,bench_a2
+test_0123,test tube rack,test_tube_rack,156,bright,far,box,seed101,bench_a2
+test_0123,plastic bottle,bleach_bottle_a,141,bright,far,box,seed101,bench_a2
+test_0123,reagent bottle,bottle_dark_b,224,bright,far,box,seed101,bench_a2
+test_0123,beaker,beaker_small,335,bright,far,box,seed101,bench_a2
+test_0123,reagent bottle,bottle_clear_a,237,bright,far,box,seed101,bench_a2
+test_0123,reagent bottle,bottle_dark_c,567,bright,far,box,seed101,bench_a2
+test_0123,plastic bottle,gallon_jug_a,1748,bright,far,box,seed101,bench_a2
+test_0123,spray bottle,spray_bottle_a,590,bright,far,box,seed101,bench_a2
+test_0123,fire extinguisher,extinguisher_a,976,bright,far,box,seed101,bench_a2
+test_0124,reagent bottle,bottle_dark_a,72,dim,far,box,seed101,bench_a2
+test_0124,reagent bottle,bottle_dark_d,86,dim,far,box,seed101,bench_a2
+test_0124,reagent bottle,bottle_clear_c,92,dim,far,box,seed101,bench_a2
+test_0124,beaker,beaker_large,292,dim,far,box,seed101,bench_a2
+test_0124,beaker,beaker_med,227,dim,far,box,seed101,bench_a2
+test_0124,test tube rack,test_tube_rack,156,dim,far,box,seed101,bench_a2
+test_0124,plastic bottle,bleach_bottle_a,141,dim,far,box,seed101,bench_a2
+test_0124,reagent bottle,bottle_dark_b,224,dim,far,box,seed101,bench_a2
+test_0124,beaker,beaker_small,335,dim,far,box,seed101,bench_a2
+test_0124,reagent bottle,bottle_clear_a,237,dim,far,box,seed101,bench_a2
+test_0124,reagent bottle,bottle_dark_c,567,dim,far,box,seed101,bench_a2
+test_0124,plastic bottle,gallon_jug_a,1748,dim,far,box,seed101,bench_a2
+test_0124,spray bottle,spray_bottle_a,590,dim,far,box,seed101,bench_a2
+test_0124,fire extinguisher,extinguisher_a,976,dim,far,box,seed101,bench_a2
+test_0125,reagent bottle,bottle_dark_a,72,dark,far,box,seed101,bench_a2
+test_0125,reagent bottle,bottle_dark_d,86,dark,far,box,seed101,bench_a2
+test_0125,reagent bottle,bottle_clear_c,92,dark,far,box,seed101,bench_a2
+test_0125,beaker,beaker_large,292,dark,far,box,seed101,bench_a2
+test_0125,beaker,beaker_med,227,dark,far,box,seed101,bench_a2
+test_0125,test tube rack,test_tube_rack,156,dark,far,box,seed101,bench_a2
+test_0125,plastic bottle,bleach_bottle_a,141,dark,far,box,seed101,bench_a2
+test_0125,reagent bottle,bottle_dark_b,224,dark,far,box,seed101,bench_a2
+test_0125,beaker,beaker_small,335,dark,far,box,seed101,bench_a2
+test_0125,reagent bottle,bottle_clear_a,237,dark,far,box,seed101,bench_a2
+test_0125,reagent bottle,bottle_dark_c,567,dark,far,box,seed101,bench_a2
+test_0125,plastic bottle,gallon_jug_a,1748,dark,far,box,seed101,bench_a2
+test_0125,spray bottle,spray_bottle_a,590,dark,far,box,seed101,bench_a2
+test_0125,fire extinguisher,extinguisher_a,976,dark,far,box,seed101,bench_a2
+test_0126,microscope,microscope_b1,14990,bright,near,none,seed101,bench_b1
+test_0126,microscope,microscope_b2,4160,bright,near,none,seed101,bench_b1
+test_0126,desk lamp,lamp_b,2163,bright,near,none,seed101,bench_b1
+test_0126,first aid kit,medical_box_b,19400,bright,near,none,seed101,bench_b1
+test_0126,beaker,beaker_b1,2226,bright,near,none,seed101,bench_b1
+test_0126,reagent bottle,bottle_dark_b1,662,bright,near,none,seed101,bench_b1
+test_0127,microscope,microscope_b1,14990,dim,near,none,seed101,bench_b1
+test_0127,microscope,microscope_b2,4160,dim,near,none,seed101,bench_b1
+test_0127,desk lamp,lamp_b,2163,dim,near,none,seed101,bench_b1
+test_0127,first aid kit,medical_box_b,19400,dim,near,none,seed101,bench_b1
+test_0127,beaker,beaker_b1,2226,dim,near,none,seed101,bench_b1
+test_0127,reagent bottle,bottle_dark_b1,662,dim,near,none,seed101,bench_b1
+test_0128,microscope,microscope_b1,14990,dark,near,none,seed101,bench_b1
+test_0128,microscope,microscope_b2,4160,dark,near,none,seed101,bench_b1
+test_0128,desk lamp,lamp_b,2163,dark,near,none,seed101,bench_b1
+test_0128,first aid kit,medical_box_b,19400,dark,near,none,seed101,bench_b1
+test_0128,beaker,beaker_b1,2226,dark,near,none,seed101,bench_b1
+test_0128,reagent bottle,bottle_dark_b1,662,dark,near,none,seed101,bench_b1
+test_0129,microscope,microscope_b1,14990,bright,near,box,seed101,bench_b1
+test_0129,microscope,microscope_b2,1770,bright,near,box,seed101,bench_b1
+test_0129,desk lamp,lamp_b,2163,bright,near,box,seed101,bench_b1
+test_0129,first aid kit,medical_box_b,19169,bright,near,box,seed101,bench_b1
+test_0129,beaker,beaker_b1,2226,bright,near,box,seed101,bench_b1
+test_0129,reagent bottle,bottle_dark_b1,662,bright,near,box,seed101,bench_b1
+test_0130,microscope,microscope_b1,14990,dim,near,box,seed101,bench_b1
+test_0130,microscope,microscope_b2,1770,dim,near,box,seed101,bench_b1
+test_0130,desk lamp,lamp_b,2163,dim,near,box,seed101,bench_b1
+test_0130,first aid kit,medical_box_b,19169,dim,near,box,seed101,bench_b1
+test_0130,beaker,beaker_b1,2226,dim,near,box,seed101,bench_b1
+test_0130,reagent bottle,bottle_dark_b1,662,dim,near,box,seed101,bench_b1
+test_0131,microscope,microscope_b1,14990,dark,near,box,seed101,bench_b1
+test_0131,microscope,microscope_b2,1770,dark,near,box,seed101,bench_b1
+test_0131,desk lamp,lamp_b,2163,dark,near,box,seed101,bench_b1
+test_0131,first aid kit,medical_box_b,19169,dark,near,box,seed101,bench_b1
+test_0131,beaker,beaker_b1,2226,dark,near,box,seed101,bench_b1
+test_0131,reagent bottle,bottle_dark_b1,662,dark,near,box,seed101,bench_b1
+test_0132,microscope,microscope_b1,6479,bright,mid,none,seed101,bench_b1
+test_0132,microscope,microscope_b2,1793,bright,mid,none,seed101,bench_b1
+test_0132,desk lamp,lamp_b,3349,bright,mid,none,seed101,bench_b1
+test_0132,first aid kit,medical_box_b,7943,bright,mid,none,seed101,bench_b1
+test_0132,beaker,beaker_b1,835,bright,mid,none,seed101,bench_b1
+test_0132,reagent bottle,bottle_dark_b1,286,bright,mid,none,seed101,bench_b1
+test_0132,reagent bottle,bottle_clear_b1,1292,bright,mid,none,seed101,bench_b1
+test_0133,microscope,microscope_b1,6479,dim,mid,none,seed101,bench_b1
+test_0133,microscope,microscope_b2,1793,dim,mid,none,seed101,bench_b1
+test_0133,desk lamp,lamp_b,3349,dim,mid,none,seed101,bench_b1
+test_0133,first aid kit,medical_box_b,7943,dim,mid,none,seed101,bench_b1
+test_0133,beaker,beaker_b1,835,dim,mid,none,seed101,bench_b1
+test_0133,reagent bottle,bottle_dark_b1,286,dim,mid,none,seed101,bench_b1
+test_0133,reagent bottle,bottle_clear_b1,1292,dim,mid,none,seed101,bench_b1
+test_0134,microscope,microscope_b1,6479,dark,mid,none,seed101,bench_b1
+test_0134,microscope,microscope_b2,1793,dark,mid,none,seed101,bench_b1
+test_0134,desk lamp,lamp_b,3349,dark,mid,none,seed101,bench_b1
+test_0134,first aid kit,medical_box_b,7943,dark,mid,none,seed101,bench_b1
+test_0134,beaker,beaker_b1,835,dark,mid,none,seed101,bench_b1
+test_0134,reagent bottle,bottle_dark_b1,286,dark,mid,none,seed101,bench_b1
+test_0134,reagent bottle,bottle_clear_b1,1292,dark,mid,none,seed101,bench_b1
+test_0135,microscope,microscope_b1,6479,bright,mid,box,seed101,bench_b1
+test_0135,microscope,microscope_b2,620,bright,mid,box,seed101,bench_b1
+test_0135,desk lamp,lamp_b,3349,bright,mid,box,seed101,bench_b1
+test_0135,first aid kit,medical_box_b,7918,bright,mid,box,seed101,bench_b1
+test_0135,beaker,beaker_b1,835,bright,mid,box,seed101,bench_b1
+test_0135,reagent bottle,bottle_dark_b1,286,bright,mid,box,seed101,bench_b1
+test_0135,reagent bottle,bottle_clear_b1,1292,bright,mid,box,seed101,bench_b1
+test_0136,microscope,microscope_b1,6479,dim,mid,box,seed101,bench_b1
+test_0136,microscope,microscope_b2,620,dim,mid,box,seed101,bench_b1
+test_0136,desk lamp,lamp_b,3349,dim,mid,box,seed101,bench_b1
+test_0136,first aid kit,medical_box_b,7918,dim,mid,box,seed101,bench_b1
+test_0136,beaker,beaker_b1,835,dim,mid,box,seed101,bench_b1
+test_0136,reagent bottle,bottle_dark_b1,286,dim,mid,box,seed101,bench_b1
+test_0136,reagent bottle,bottle_clear_b1,1292,dim,mid,box,seed101,bench_b1
+test_0137,microscope,microscope_b1,6479,dark,mid,box,seed101,bench_b1
+test_0137,microscope,microscope_b2,620,dark,mid,box,seed101,bench_b1
+test_0137,desk lamp,lamp_b,3349,dark,mid,box,seed101,bench_b1
+test_0137,first aid kit,medical_box_b,7918,dark,mid,box,seed101,bench_b1
+test_0137,beaker,beaker_b1,835,dark,mid,box,seed101,bench_b1
+test_0137,reagent bottle,bottle_dark_b1,286,dark,mid,box,seed101,bench_b1
+test_0137,reagent bottle,bottle_clear_b1,1292,dark,mid,box,seed101,bench_b1
+test_0138,microscope,microscope_b1,3044,bright,far,none,seed101,bench_b1
+test_0138,microscope,microscope_b2,852,bright,far,none,seed101,bench_b1
+test_0138,desk lamp,lamp_b,1651,bright,far,none,seed101,bench_b1
+test_0138,first aid kit,medical_box_b,3464,bright,far,none,seed101,bench_b1
+test_0138,beaker,beaker_b1,388,bright,far,none,seed101,bench_b1
+test_0138,reagent bottle,bottle_dark_b1,131,bright,far,none,seed101,bench_b1
+test_0138,reagent bottle,bottle_clear_b1,562,bright,far,none,seed101,bench_b1
+test_0139,microscope,microscope_b1,3044,dim,far,none,seed101,bench_b1
+test_0139,microscope,microscope_b2,852,dim,far,none,seed101,bench_b1
+test_0139,desk lamp,lamp_b,1651,dim,far,none,seed101,bench_b1
+test_0139,first aid kit,medical_box_b,3464,dim,far,none,seed101,bench_b1
+test_0139,beaker,beaker_b1,388,dim,far,none,seed101,bench_b1
+test_0139,reagent bottle,bottle_dark_b1,131,dim,far,none,seed101,bench_b1
+test_0139,reagent bottle,bottle_clear_b1,562,dim,far,none,seed101,bench_b1
+test_0140,microscope,microscope_b1,3044,dark,far,none,seed101,bench_b1
+test_0140,microscope,microscope_b2,852,dark,far,none,seed101,bench_b1
+test_0140,desk lamp,lamp_b,1651,dark,far,none,seed101,bench_b1
+test_0140,first aid kit,medical_box_b,3464,dark,far,none,seed101,bench_b1
+test_0140,beaker,beaker_b1,388,dark,far,none,seed101,bench_b1
+test_0140,reagent bottle,bottle_dark_b1,131,dark,far,none,seed101,bench_b1
+test_0140,reagent bottle,bottle_clear_b1,562,dark,far,none,seed101,bench_b1
+test_0141,microscope,microscope_b1,3044,bright,far,box,seed101,bench_b1
+test_0141,microscope,microscope_b2,257,bright,far,box,seed101,bench_b1
+test_0141,desk lamp,lamp_b,1651,bright,far,box,seed101,bench_b1
+test_0141,first aid kit,medical_box_b,3464,bright,far,box,seed101,bench_b1
+test_0141,beaker,beaker_b1,388,bright,far,box,seed101,bench_b1
+test_0141,reagent bottle,bottle_dark_b1,131,bright,far,box,seed101,bench_b1
+test_0141,reagent bottle,bottle_clear_b1,562,bright,far,box,seed101,bench_b1
+test_0142,microscope,microscope_b1,3044,dim,far,box,seed101,bench_b1
+test_0142,microscope,microscope_b2,257,dim,far,box,seed101,bench_b1
+test_0142,desk lamp,lamp_b,1651,dim,far,box,seed101,bench_b1
+test_0142,first aid kit,medical_box_b,3464,dim,far,box,seed101,bench_b1
+test_0142,beaker,beaker_b1,388,dim,far,box,seed101,bench_b1
+test_0142,reagent bottle,bottle_dark_b1,131,dim,far,box,seed101,bench_b1
+test_0142,reagent bottle,bottle_clear_b1,562,dim,far,box,seed101,bench_b1
+test_0143,microscope,microscope_b1,3044,dark,far,box,seed101,bench_b1
+test_0143,microscope,microscope_b2,257,dark,far,box,seed101,bench_b1
+test_0143,desk lamp,lamp_b,1651,dark,far,box,seed101,bench_b1
+test_0143,first aid kit,medical_box_b,3464,dark,far,box,seed101,bench_b1
+test_0143,beaker,beaker_b1,388,dark,far,box,seed101,bench_b1
+test_0143,reagent bottle,bottle_dark_b1,131,dark,far,box,seed101,bench_b1
+test_0143,reagent bottle,bottle_clear_b1,562,dark,far,box,seed101,bench_b1
+test_0144,microscope,microscope_b1,267,bright,near,none,seed101,bench_b2
+test_0144,microscope,microscope_b2,67,bright,near,none,seed101,bench_b2
+test_0144,first aid kit,medical_box_b,446,bright,near,none,seed101,bench_b2
+test_0144,toolbox,toolbox_b,18229,bright,near,none,seed101,bench_b2
+test_0144,spray bottle,spray_bottle_b,1935,bright,near,none,seed101,bench_b2
+test_0144,reagent bottle,bottle_clear_d,1077,bright,near,none,seed101,bench_b2
+test_0144,reagent bottle,bottle_dark_e,1800,bright,near,none,seed101,bench_b2
+test_0144,plastic bottle,bleach_bottle_b,3297,bright,near,none,seed101,bench_b2
+test_0144,reagent bottle,bottle_clear_b1,111,bright,near,none,seed101,bench_b2
+test_0145,microscope,microscope_b1,267,dim,near,none,seed101,bench_b2
+test_0145,microscope,microscope_b2,67,dim,near,none,seed101,bench_b2
+test_0145,first aid kit,medical_box_b,446,dim,near,none,seed101,bench_b2
+test_0145,toolbox,toolbox_b,18229,dim,near,none,seed101,bench_b2
+test_0145,spray bottle,spray_bottle_b,1935,dim,near,none,seed101,bench_b2
+test_0145,reagent bottle,bottle_clear_d,1077,dim,near,none,seed101,bench_b2
+test_0145,reagent bottle,bottle_dark_e,1800,dim,near,none,seed101,bench_b2
+test_0145,plastic bottle,bleach_bottle_b,3297,dim,near,none,seed101,bench_b2
+test_0145,reagent bottle,bottle_clear_b1,111,dim,near,none,seed101,bench_b2
+test_0146,microscope,microscope_b1,267,dark,near,none,seed101,bench_b2
+test_0146,microscope,microscope_b2,67,dark,near,none,seed101,bench_b2
+test_0146,first aid kit,medical_box_b,446,dark,near,none,seed101,bench_b2
+test_0146,toolbox,toolbox_b,18229,dark,near,none,seed101,bench_b2
+test_0146,spray bottle,spray_bottle_b,1935,dark,near,none,seed101,bench_b2
+test_0146,reagent bottle,bottle_clear_d,1077,dark,near,none,seed101,bench_b2
+test_0146,reagent bottle,bottle_dark_e,1800,dark,near,none,seed101,bench_b2
+test_0146,plastic bottle,bleach_bottle_b,3297,dark,near,none,seed101,bench_b2
+test_0146,reagent bottle,bottle_clear_b1,111,dark,near,none,seed101,bench_b2
+test_0147,microscope,microscope_b1,267,bright,near,box,seed101,bench_b2
+test_0147,microscope,microscope_b2,67,bright,near,box,seed101,bench_b2
+test_0147,first aid kit,medical_box_b,446,bright,near,box,seed101,bench_b2
+test_0147,toolbox,toolbox_b,18229,bright,near,box,seed101,bench_b2
+test_0147,spray bottle,spray_bottle_b,1935,bright,near,box,seed101,bench_b2
+test_0147,reagent bottle,bottle_clear_d,1055,bright,near,box,seed101,bench_b2
+test_0147,plastic bottle,bleach_bottle_b,483,bright,near,box,seed101,bench_b2
+test_0147,reagent bottle,bottle_clear_b1,111,bright,near,box,seed101,bench_b2
+test_0148,microscope,microscope_b1,267,dim,near,box,seed101,bench_b2
+test_0148,microscope,microscope_b2,67,dim,near,box,seed101,bench_b2
+test_0148,first aid kit,medical_box_b,446,dim,near,box,seed101,bench_b2
+test_0148,toolbox,toolbox_b,18229,dim,near,box,seed101,bench_b2
+test_0148,spray bottle,spray_bottle_b,1935,dim,near,box,seed101,bench_b2
+test_0148,reagent bottle,bottle_clear_d,1055,dim,near,box,seed101,bench_b2
+test_0148,plastic bottle,bleach_bottle_b,483,dim,near,box,seed101,bench_b2
+test_0148,reagent bottle,bottle_clear_b1,111,dim,near,box,seed101,bench_b2
+test_0149,microscope,microscope_b1,267,dark,near,box,seed101,bench_b2
+test_0149,microscope,microscope_b2,67,dark,near,box,seed101,bench_b2
+test_0149,first aid kit,medical_box_b,446,dark,near,box,seed101,bench_b2
+test_0149,toolbox,toolbox_b,18229,dark,near,box,seed101,bench_b2
+test_0149,spray bottle,spray_bottle_b,1935,dark,near,box,seed101,bench_b2
+test_0149,reagent bottle,bottle_clear_d,1055,dark,near,box,seed101,bench_b2
+test_0149,plastic bottle,bleach_bottle_b,483,dark,near,box,seed101,bench_b2
+test_0149,reagent bottle,bottle_clear_b1,111,dark,near,box,seed101,bench_b2
+test_0150,microscope,microscope_b1,808,bright,mid,none,seed101,bench_b2
+test_0150,microscope,microscope_b2,258,bright,mid,none,seed101,bench_b2
+test_0150,desk lamp,lamp_b,454,bright,mid,none,seed101,bench_b2
+test_0150,first aid kit,medical_box_b,779,bright,mid,none,seed101,bench_b2
+test_0150,toolbox,toolbox_b,8743,bright,mid,none,seed101,bench_b2
+test_0150,spray bottle,spray_bottle_b,975,bright,mid,none,seed101,bench_b2
+test_0150,reagent bottle,bottle_clear_d,565,bright,mid,none,seed101,bench_b2
+test_0150,reagent bottle,bottle_dark_e,864,bright,mid,none,seed101,bench_b2
+test_0150,plastic bottle,bleach_bottle_b,1591,bright,mid,none,seed101,bench_b2
+test_0150,beaker,beaker_b1,127,bright,mid,none,seed101,bench_b2
+test_0150,reagent bottle,bottle_clear_b1,136,bright,mid,none,seed101,bench_b2
+test_0151,microscope,microscope_b1,808,dim,mid,none,seed101,bench_b2
+test_0151,microscope,microscope_b2,258,dim,mid,none,seed101,bench_b2
+test_0151,desk lamp,lamp_b,454,dim,mid,none,seed101,bench_b2
+test_0151,first aid kit,medical_box_b,779,dim,mid,none,seed101,bench_b2
+test_0151,toolbox,toolbox_b,8743,dim,mid,none,seed101,bench_b2
+test_0151,spray bottle,spray_bottle_b,975,dim,mid,none,seed101,bench_b2
+test_0151,reagent bottle,bottle_clear_d,565,dim,mid,none,seed101,bench_b2
+test_0151,reagent bottle,bottle_dark_e,864,dim,mid,none,seed101,bench_b2
+test_0151,plastic bottle,bleach_bottle_b,1591,dim,mid,none,seed101,bench_b2
+test_0151,beaker,beaker_b1,127,dim,mid,none,seed101,bench_b2
+test_0151,reagent bottle,bottle_clear_b1,136,dim,mid,none,seed101,bench_b2
+test_0152,microscope,microscope_b1,808,dark,mid,none,seed101,bench_b2
+test_0152,microscope,microscope_b2,258,dark,mid,none,seed101,bench_b2
+test_0152,desk lamp,lamp_b,454,dark,mid,none,seed101,bench_b2
+test_0152,first aid kit,medical_box_b,779,dark,mid,none,seed101,bench_b2
+test_0152,toolbox,toolbox_b,8743,dark,mid,none,seed101,bench_b2
+test_0152,spray bottle,spray_bottle_b,975,dark,mid,none,seed101,bench_b2
+test_0152,reagent bottle,bottle_clear_d,565,dark,mid,none,seed101,bench_b2
+test_0152,reagent bottle,bottle_dark_e,864,dark,mid,none,seed101,bench_b2
+test_0152,plastic bottle,bleach_bottle_b,1591,dark,mid,none,seed101,bench_b2
+test_0152,beaker,beaker_b1,127,dark,mid,none,seed101,bench_b2
+test_0152,reagent bottle,bottle_clear_b1,136,dark,mid,none,seed101,bench_b2
+test_0153,microscope,microscope_b1,808,bright,mid,box,seed101,bench_b2
+test_0153,microscope,microscope_b2,258,bright,mid,box,seed101,bench_b2
+test_0153,desk lamp,lamp_b,454,bright,mid,box,seed101,bench_b2
+test_0153,first aid kit,medical_box_b,779,bright,mid,box,seed101,bench_b2
+test_0153,toolbox,toolbox_b,8743,bright,mid,box,seed101,bench_b2
+test_0153,spray bottle,spray_bottle_b,975,bright,mid,box,seed101,bench_b2
+test_0153,reagent bottle,bottle_clear_d,202,bright,mid,box,seed101,bench_b2
+test_0153,plastic bottle,bleach_bottle_b,165,bright,mid,box,seed101,bench_b2
+test_0153,beaker,beaker_b1,127,bright,mid,box,seed101,bench_b2
+test_0153,reagent bottle,bottle_clear_b1,136,bright,mid,box,seed101,bench_b2
+test_0154,microscope,microscope_b1,808,dim,mid,box,seed101,bench_b2
+test_0154,microscope,microscope_b2,258,dim,mid,box,seed101,bench_b2
+test_0154,desk lamp,lamp_b,454,dim,mid,box,seed101,bench_b2
+test_0154,first aid kit,medical_box_b,779,dim,mid,box,seed101,bench_b2
+test_0154,toolbox,toolbox_b,8743,dim,mid,box,seed101,bench_b2
+test_0154,spray bottle,spray_bottle_b,975,dim,mid,box,seed101,bench_b2
+test_0154,reagent bottle,bottle_clear_d,202,dim,mid,box,seed101,bench_b2
+test_0154,plastic bottle,bleach_bottle_b,165,dim,mid,box,seed101,bench_b2
+test_0154,beaker,beaker_b1,127,dim,mid,box,seed101,bench_b2
+test_0154,reagent bottle,bottle_clear_b1,136,dim,mid,box,seed101,bench_b2
+test_0155,microscope,microscope_b1,808,dark,mid,box,seed101,bench_b2
+test_0155,microscope,microscope_b2,258,dark,mid,box,seed101,bench_b2
+test_0155,desk lamp,lamp_b,454,dark,mid,box,seed101,bench_b2
+test_0155,first aid kit,medical_box_b,779,dark,mid,box,seed101,bench_b2
+test_0155,toolbox,toolbox_b,8743,dark,mid,box,seed101,bench_b2
+test_0155,spray bottle,spray_bottle_b,975,dark,mid,box,seed101,bench_b2
+test_0155,reagent bottle,bottle_clear_d,202,dark,mid,box,seed101,bench_b2
+test_0155,plastic bottle,bleach_bottle_b,165,dark,mid,box,seed101,bench_b2
+test_0155,beaker,beaker_b1,127,dark,mid,box,seed101,bench_b2
+test_0155,reagent bottle,bottle_clear_b1,136,dark,mid,box,seed101,bench_b2
+test_0156,microscope,microscope_b1,540,bright,far,none,seed101,bench_b2
+test_0156,microscope,microscope_b2,162,bright,far,none,seed101,bench_b2
+test_0156,desk lamp,lamp_b,298,bright,far,none,seed101,bench_b2
+test_0156,first aid kit,medical_box_b,524,bright,far,none,seed101,bench_b2
+test_0156,toolbox,toolbox_b,4173,bright,far,none,seed101,bench_b2
+test_0156,spray bottle,spray_bottle_b,531,bright,far,none,seed101,bench_b2
+test_0156,reagent bottle,bottle_clear_d,306,bright,far,none,seed101,bench_b2
+test_0156,reagent bottle,bottle_dark_e,412,bright,far,none,seed101,bench_b2
+test_0156,plastic bottle,bleach_bottle_b,786,bright,far,none,seed101,bench_b2
+test_0156,beaker,beaker_b1,86,bright,far,none,seed101,bench_b2
+test_0156,reagent bottle,bottle_clear_b1,91,bright,far,none,seed101,bench_b2
+test_0157,microscope,microscope_b1,540,dim,far,none,seed101,bench_b2
+test_0157,microscope,microscope_b2,162,dim,far,none,seed101,bench_b2
+test_0157,desk lamp,lamp_b,298,dim,far,none,seed101,bench_b2
+test_0157,first aid kit,medical_box_b,524,dim,far,none,seed101,bench_b2
+test_0157,toolbox,toolbox_b,4173,dim,far,none,seed101,bench_b2
+test_0157,spray bottle,spray_bottle_b,531,dim,far,none,seed101,bench_b2
+test_0157,reagent bottle,bottle_clear_d,306,dim,far,none,seed101,bench_b2
+test_0157,reagent bottle,bottle_dark_e,412,dim,far,none,seed101,bench_b2
+test_0157,plastic bottle,bleach_bottle_b,786,dim,far,none,seed101,bench_b2
+test_0157,beaker,beaker_b1,86,dim,far,none,seed101,bench_b2
+test_0157,reagent bottle,bottle_clear_b1,91,dim,far,none,seed101,bench_b2
+test_0158,microscope,microscope_b1,540,dark,far,none,seed101,bench_b2
+test_0158,microscope,microscope_b2,162,dark,far,none,seed101,bench_b2
+test_0158,desk lamp,lamp_b,298,dark,far,none,seed101,bench_b2
+test_0158,first aid kit,medical_box_b,524,dark,far,none,seed101,bench_b2
+test_0158,toolbox,toolbox_b,4173,dark,far,none,seed101,bench_b2
+test_0158,spray bottle,spray_bottle_b,531,dark,far,none,seed101,bench_b2
+test_0158,reagent bottle,bottle_clear_d,306,dark,far,none,seed101,bench_b2
+test_0158,reagent bottle,bottle_dark_e,412,dark,far,none,seed101,bench_b2
+test_0158,plastic bottle,bleach_bottle_b,786,dark,far,none,seed101,bench_b2
+test_0158,beaker,beaker_b1,86,dark,far,none,seed101,bench_b2
+test_0158,reagent bottle,bottle_clear_b1,91,dark,far,none,seed101,bench_b2
+test_0159,microscope,microscope_b1,540,bright,far,box,seed101,bench_b2
+test_0159,microscope,microscope_b2,162,bright,far,box,seed101,bench_b2
+test_0159,desk lamp,lamp_b,298,bright,far,box,seed101,bench_b2
+test_0159,first aid kit,medical_box_b,524,bright,far,box,seed101,bench_b2
+test_0159,toolbox,toolbox_b,4173,bright,far,box,seed101,bench_b2
+test_0159,spray bottle,spray_bottle_b,527,bright,far,box,seed101,bench_b2
+test_0159,plastic bottle,bleach_bottle_b,71,bright,far,box,seed101,bench_b2
+test_0159,beaker,beaker_b1,86,bright,far,box,seed101,bench_b2
+test_0159,reagent bottle,bottle_clear_b1,91,bright,far,box,seed101,bench_b2
+test_0160,microscope,microscope_b1,540,dim,far,box,seed101,bench_b2
+test_0160,microscope,microscope_b2,162,dim,far,box,seed101,bench_b2
+test_0160,desk lamp,lamp_b,298,dim,far,box,seed101,bench_b2
+test_0160,first aid kit,medical_box_b,524,dim,far,box,seed101,bench_b2
+test_0160,toolbox,toolbox_b,4173,dim,far,box,seed101,bench_b2
+test_0160,spray bottle,spray_bottle_b,527,dim,far,box,seed101,bench_b2
+test_0160,plastic bottle,bleach_bottle_b,71,dim,far,box,seed101,bench_b2
+test_0160,beaker,beaker_b1,86,dim,far,box,seed101,bench_b2
+test_0160,reagent bottle,bottle_clear_b1,91,dim,far,box,seed101,bench_b2
+test_0161,microscope,microscope_b1,540,dark,far,box,seed101,bench_b2
+test_0161,microscope,microscope_b2,162,dark,far,box,seed101,bench_b2
+test_0161,desk lamp,lamp_b,298,dark,far,box,seed101,bench_b2
+test_0161,first aid kit,medical_box_b,524,dark,far,box,seed101,bench_b2
+test_0161,toolbox,toolbox_b,4173,dark,far,box,seed101,bench_b2
+test_0161,spray bottle,spray_bottle_b,527,dark,far,box,seed101,bench_b2
+test_0161,plastic bottle,bleach_bottle_b,71,dark,far,box,seed101,bench_b2
+test_0161,beaker,beaker_b1,86,dark,far,box,seed101,bench_b2
+test_0161,reagent bottle,bottle_clear_b1,91,dark,far,box,seed101,bench_b2
+test_0162,beaker,hood_beaker,2794,bright,near,none,seed101,fume_hood_a
+test_0162,reagent bottle,hood_bottle_clear,2460,bright,near,none,seed101,fume_hood_a
+test_0162,test tube rack,hood_tube_rack,5320,bright,near,none,seed101,fume_hood_a
+test_0163,beaker,hood_beaker,2794,dim,near,none,seed101,fume_hood_a
+test_0163,reagent bottle,hood_bottle_clear,2460,dim,near,none,seed101,fume_hood_a
+test_0163,test tube rack,hood_tube_rack,5320,dim,near,none,seed101,fume_hood_a
+test_0164,beaker,hood_beaker,2794,dark,near,none,seed101,fume_hood_a
+test_0164,reagent bottle,hood_bottle_clear,2460,dark,near,none,seed101,fume_hood_a
+test_0164,test tube rack,hood_tube_rack,5320,dark,near,none,seed101,fume_hood_a
+test_0165,beaker,hood_beaker,2794,bright,near,box,seed101,fume_hood_a
+test_0165,reagent bottle,hood_bottle_clear,2460,bright,near,box,seed101,fume_hood_a
+test_0165,test tube rack,hood_tube_rack,4539,bright,near,box,seed101,fume_hood_a
+test_0166,beaker,hood_beaker,2794,dim,near,box,seed101,fume_hood_a
+test_0166,reagent bottle,hood_bottle_clear,2460,dim,near,box,seed101,fume_hood_a
+test_0166,test tube rack,hood_tube_rack,4539,dim,near,box,seed101,fume_hood_a
+test_0167,beaker,hood_beaker,2794,dark,near,box,seed101,fume_hood_a
+test_0167,reagent bottle,hood_bottle_clear,2460,dark,near,box,seed101,fume_hood_a
+test_0167,test tube rack,hood_tube_rack,4539,dark,near,box,seed101,fume_hood_a
+test_0168,beaker,hood_beaker,1120,bright,mid,none,seed101,fume_hood_a
+test_0168,reagent bottle,hood_bottle_clear,992,bright,mid,none,seed101,fume_hood_a
+test_0168,test tube rack,hood_tube_rack,1802,bright,mid,none,seed101,fume_hood_a
+test_0169,beaker,hood_beaker,1120,dim,mid,none,seed101,fume_hood_a
+test_0169,reagent bottle,hood_bottle_clear,992,dim,mid,none,seed101,fume_hood_a
+test_0169,test tube rack,hood_tube_rack,1802,dim,mid,none,seed101,fume_hood_a
+test_0170,beaker,hood_beaker,1120,dark,mid,none,seed101,fume_hood_a
+test_0170,reagent bottle,hood_bottle_clear,992,dark,mid,none,seed101,fume_hood_a
+test_0170,test tube rack,hood_tube_rack,1802,dark,mid,none,seed101,fume_hood_a
+test_0171,beaker,hood_beaker,1120,bright,mid,box,seed101,fume_hood_a
+test_0171,reagent bottle,hood_bottle_clear,992,bright,mid,box,seed101,fume_hood_a
+test_0171,test tube rack,hood_tube_rack,1549,bright,mid,box,seed101,fume_hood_a
+test_0172,beaker,hood_beaker,1120,dim,mid,box,seed101,fume_hood_a
+test_0172,reagent bottle,hood_bottle_clear,992,dim,mid,box,seed101,fume_hood_a
+test_0172,test tube rack,hood_tube_rack,1549,dim,mid,box,seed101,fume_hood_a
+test_0173,beaker,hood_beaker,1120,dark,mid,box,seed101,fume_hood_a
+test_0173,reagent bottle,hood_bottle_clear,992,dark,mid,box,seed101,fume_hood_a
+test_0173,test tube rack,hood_tube_rack,1549,dark,mid,box,seed101,fume_hood_a
+test_0174,beaker,hood_beaker,500,bright,far,none,seed101,fume_hood_a
+test_0174,reagent bottle,hood_bottle_clear,456,bright,far,none,seed101,fume_hood_a
+test_0174,test tube rack,hood_tube_rack,730,bright,far,none,seed101,fume_hood_a
+test_0175,beaker,hood_beaker,500,dim,far,none,seed101,fume_hood_a
+test_0175,reagent bottle,hood_bottle_clear,456,dim,far,none,seed101,fume_hood_a
+test_0175,test tube rack,hood_tube_rack,730,dim,far,none,seed101,fume_hood_a
+test_0176,beaker,hood_beaker,500,dark,far,none,seed101,fume_hood_a
+test_0176,reagent bottle,hood_bottle_clear,456,dark,far,none,seed101,fume_hood_a
+test_0176,test tube rack,hood_tube_rack,730,dark,far,none,seed101,fume_hood_a
+test_0177,beaker,hood_beaker,500,bright,far,box,seed101,fume_hood_a
+test_0177,reagent bottle,hood_bottle_clear,456,bright,far,box,seed101,fume_hood_a
+test_0177,test tube rack,hood_tube_rack,637,bright,far,box,seed101,fume_hood_a
+test_0178,beaker,hood_beaker,500,dim,far,box,seed101,fume_hood_a
+test_0178,reagent bottle,hood_bottle_clear,456,dim,far,box,seed101,fume_hood_a
+test_0178,test tube rack,hood_tube_rack,637,dim,far,box,seed101,fume_hood_a
+test_0179,beaker,hood_beaker,500,dark,far,box,seed101,fume_hood_a
+test_0179,reagent bottle,hood_bottle_clear,456,dark,far,box,seed101,fume_hood_a
+test_0179,test tube rack,hood_tube_rack,637,dark,far,box,seed101,fume_hood_a
+test_0180,reagent bottle,bottle_dark_a,873,bright,near,none,seed202,bench_a1
+test_0180,reagent bottle,bottle_dark_d,2027,bright,near,none,seed202,bench_a1
+test_0180,reagent bottle,bottle_clear_c,1710,bright,near,none,seed202,bench_a1
+test_0180,reagent bottle,bottle_clear_b,1388,bright,near,none,seed202,bench_a1
+test_0180,beaker,beaker_large,3738,bright,near,none,seed202,bench_a1
+test_0180,beaker,beaker_med,8027,bright,near,none,seed202,bench_a1
+test_0180,test tube rack,test_tube_rack,289,bright,near,none,seed202,bench_a1
+test_0180,bunsen burner,bunsen_burner,1805,bright,near,none,seed202,bench_a1
+test_0180,plastic bottle,bleach_bottle_a,5439,bright,near,none,seed202,bench_a1
+test_0181,reagent bottle,bottle_dark_a,873,dim,near,none,seed202,bench_a1
+test_0181,reagent bottle,bottle_dark_d,2027,dim,near,none,seed202,bench_a1
+test_0181,reagent bottle,bottle_clear_c,1710,dim,near,none,seed202,bench_a1
+test_0181,reagent bottle,bottle_clear_b,1388,dim,near,none,seed202,bench_a1
+test_0181,beaker,beaker_large,3738,dim,near,none,seed202,bench_a1
+test_0181,beaker,beaker_med,8027,dim,near,none,seed202,bench_a1
+test_0181,test tube rack,test_tube_rack,289,dim,near,none,seed202,bench_a1
+test_0181,bunsen burner,bunsen_burner,1805,dim,near,none,seed202,bench_a1
+test_0181,plastic bottle,bleach_bottle_a,5439,dim,near,none,seed202,bench_a1
+test_0182,reagent bottle,bottle_dark_a,873,dark,near,none,seed202,bench_a1
+test_0182,reagent bottle,bottle_dark_d,2027,dark,near,none,seed202,bench_a1
+test_0182,reagent bottle,bottle_clear_c,1710,dark,near,none,seed202,bench_a1
+test_0182,reagent bottle,bottle_clear_b,1388,dark,near,none,seed202,bench_a1
+test_0182,beaker,beaker_large,3738,dark,near,none,seed202,bench_a1
+test_0182,beaker,beaker_med,8027,dark,near,none,seed202,bench_a1
+test_0182,test tube rack,test_tube_rack,289,dark,near,none,seed202,bench_a1
+test_0182,bunsen burner,bunsen_burner,1805,dark,near,none,seed202,bench_a1
+test_0182,plastic bottle,bleach_bottle_a,5439,dark,near,none,seed202,bench_a1
+test_0183,reagent bottle,bottle_dark_a,617,bright,near,box,seed202,bench_a1
+test_0183,reagent bottle,bottle_dark_d,2027,bright,near,box,seed202,bench_a1
+test_0183,reagent bottle,bottle_clear_b,1388,bright,near,box,seed202,bench_a1
+test_0183,beaker,beaker_large,3738,bright,near,box,seed202,bench_a1
+test_0183,beaker,beaker_med,3619,bright,near,box,seed202,bench_a1
+test_0183,test tube rack,test_tube_rack,289,bright,near,box,seed202,bench_a1
+test_0183,bunsen burner,bunsen_burner,1805,bright,near,box,seed202,bench_a1
+test_0183,plastic bottle,bleach_bottle_a,1337,bright,near,box,seed202,bench_a1
+test_0184,reagent bottle,bottle_dark_a,617,dim,near,box,seed202,bench_a1
+test_0184,reagent bottle,bottle_dark_d,2027,dim,near,box,seed202,bench_a1
+test_0184,reagent bottle,bottle_clear_b,1388,dim,near,box,seed202,bench_a1
+test_0184,beaker,beaker_large,3738,dim,near,box,seed202,bench_a1
+test_0184,beaker,beaker_med,3619,dim,near,box,seed202,bench_a1
+test_0184,test tube rack,test_tube_rack,289,dim,near,box,seed202,bench_a1
+test_0184,bunsen burner,bunsen_burner,1805,dim,near,box,seed202,bench_a1
+test_0184,plastic bottle,bleach_bottle_a,1337,dim,near,box,seed202,bench_a1
+test_0185,reagent bottle,bottle_dark_a,617,dark,near,box,seed202,bench_a1
+test_0185,reagent bottle,bottle_dark_d,2027,dark,near,box,seed202,bench_a1
+test_0185,reagent bottle,bottle_clear_b,1388,dark,near,box,seed202,bench_a1
+test_0185,beaker,beaker_large,3738,dark,near,box,seed202,bench_a1
+test_0185,beaker,beaker_med,3619,dark,near,box,seed202,bench_a1
+test_0185,test tube rack,test_tube_rack,289,dark,near,box,seed202,bench_a1
+test_0185,bunsen burner,bunsen_burner,1805,dark,near,box,seed202,bench_a1
+test_0185,plastic bottle,bleach_bottle_a,1337,dark,near,box,seed202,bench_a1
+test_0186,reagent bottle,bottle_dark_a,450,bright,mid,none,seed202,bench_a1
+test_0186,reagent bottle,bottle_dark_d,892,bright,mid,none,seed202,bench_a1
+test_0186,reagent bottle,bottle_clear_c,604,bright,mid,none,seed202,bench_a1
+test_0186,reagent bottle,bottle_clear_b,630,bright,mid,none,seed202,bench_a1
+test_0186,beaker,beaker_large,3128,bright,mid,none,seed202,bench_a1
+test_0186,beaker,beaker_med,3361,bright,mid,none,seed202,bench_a1
+test_0186,test tube rack,test_tube_rack,3713,bright,mid,none,seed202,bench_a1
+test_0186,bunsen burner,bunsen_burner,835,bright,mid,none,seed202,bench_a1
+test_0186,plastic bottle,bleach_bottle_a,2472,bright,mid,none,seed202,bench_a1
+test_0187,reagent bottle,bottle_dark_a,450,dim,mid,none,seed202,bench_a1
+test_0187,reagent bottle,bottle_dark_d,892,dim,mid,none,seed202,bench_a1
+test_0187,reagent bottle,bottle_clear_c,604,dim,mid,none,seed202,bench_a1
+test_0187,reagent bottle,bottle_clear_b,630,dim,mid,none,seed202,bench_a1
+test_0187,beaker,beaker_large,3128,dim,mid,none,seed202,bench_a1
+test_0187,beaker,beaker_med,3361,dim,mid,none,seed202,bench_a1
+test_0187,test tube rack,test_tube_rack,3713,dim,mid,none,seed202,bench_a1
+test_0187,bunsen burner,bunsen_burner,835,dim,mid,none,seed202,bench_a1
+test_0187,plastic bottle,bleach_bottle_a,2472,dim,mid,none,seed202,bench_a1
+test_0188,reagent bottle,bottle_dark_a,450,dark,mid,none,seed202,bench_a1
+test_0188,reagent bottle,bottle_dark_d,892,dark,mid,none,seed202,bench_a1
+test_0188,reagent bottle,bottle_clear_c,604,dark,mid,none,seed202,bench_a1
+test_0188,reagent bottle,bottle_clear_b,630,dark,mid,none,seed202,bench_a1
+test_0188,beaker,beaker_large,3128,dark,mid,none,seed202,bench_a1
+test_0188,beaker,beaker_med,3361,dark,mid,none,seed202,bench_a1
+test_0188,test tube rack,test_tube_rack,3713,dark,mid,none,seed202,bench_a1
+test_0188,bunsen burner,bunsen_burner,835,dark,mid,none,seed202,bench_a1
+test_0188,plastic bottle,bleach_bottle_a,2472,dark,mid,none,seed202,bench_a1
+test_0189,reagent bottle,bottle_dark_d,892,bright,mid,box,seed202,bench_a1
+test_0189,reagent bottle,bottle_clear_b,630,bright,mid,box,seed202,bench_a1
+test_0189,beaker,beaker_large,3128,bright,mid,box,seed202,bench_a1
+test_0189,beaker,beaker_med,1905,bright,mid,box,seed202,bench_a1
+test_0189,test tube rack,test_tube_rack,3713,bright,mid,box,seed202,bench_a1
+test_0189,bunsen burner,bunsen_burner,835,bright,mid,box,seed202,bench_a1
+test_0189,plastic bottle,bleach_bottle_a,445,bright,mid,box,seed202,bench_a1
+test_0190,reagent bottle,bottle_dark_d,892,dim,mid,box,seed202,bench_a1
+test_0190,reagent bottle,bottle_clear_b,630,dim,mid,box,seed202,bench_a1
+test_0190,beaker,beaker_large,3128,dim,mid,box,seed202,bench_a1
+test_0190,beaker,beaker_med,1905,dim,mid,box,seed202,bench_a1
+test_0190,test tube rack,test_tube_rack,3713,dim,mid,box,seed202,bench_a1
+test_0190,bunsen burner,bunsen_burner,835,dim,mid,box,seed202,bench_a1
+test_0190,plastic bottle,bleach_bottle_a,445,dim,mid,box,seed202,bench_a1
+test_0191,reagent bottle,bottle_dark_d,892,dark,mid,box,seed202,bench_a1
+test_0191,reagent bottle,bottle_clear_b,630,dark,mid,box,seed202,bench_a1
+test_0191,beaker,beaker_large,3128,dark,mid,box,seed202,bench_a1
+test_0191,beaker,beaker_med,1905,dark,mid,box,seed202,bench_a1
+test_0191,test tube rack,test_tube_rack,3713,dark,mid,box,seed202,bench_a1
+test_0191,bunsen burner,bunsen_burner,835,dark,mid,box,seed202,bench_a1
+test_0191,plastic bottle,bleach_bottle_a,445,dark,mid,box,seed202,bench_a1
+test_0192,reagent bottle,bottle_dark_a,244,bright,far,none,seed202,bench_a1
+test_0192,reagent bottle,bottle_dark_d,409,bright,far,none,seed202,bench_a1
+test_0192,reagent bottle,bottle_clear_c,235,bright,far,none,seed202,bench_a1
+test_0192,reagent bottle,bottle_clear_b,310,bright,far,none,seed202,bench_a1
+test_0192,beaker,beaker_large,1404,bright,far,none,seed202,bench_a1
+test_0192,beaker,beaker_med,1474,bright,far,none,seed202,bench_a1
+test_0192,test tube rack,test_tube_rack,1388,bright,far,none,seed202,bench_a1
+test_0192,bunsen burner,bunsen_burner,416,bright,far,none,seed202,bench_a1
+test_0192,plastic bottle,bleach_bottle_a,1123,bright,far,none,seed202,bench_a1
+test_0192,fire extinguisher,extinguisher_a,209,bright,far,none,seed202,bench_a1
+test_0193,reagent bottle,bottle_dark_a,244,dim,far,none,seed202,bench_a1
+test_0193,reagent bottle,bottle_dark_d,409,dim,far,none,seed202,bench_a1
+test_0193,reagent bottle,bottle_clear_c,235,dim,far,none,seed202,bench_a1
+test_0193,reagent bottle,bottle_clear_b,310,dim,far,none,seed202,bench_a1
+test_0193,beaker,beaker_large,1404,dim,far,none,seed202,bench_a1
+test_0193,beaker,beaker_med,1474,dim,far,none,seed202,bench_a1
+test_0193,test tube rack,test_tube_rack,1388,dim,far,none,seed202,bench_a1
+test_0193,bunsen burner,bunsen_burner,416,dim,far,none,seed202,bench_a1
+test_0193,plastic bottle,bleach_bottle_a,1123,dim,far,none,seed202,bench_a1
+test_0193,fire extinguisher,extinguisher_a,209,dim,far,none,seed202,bench_a1
+test_0194,reagent bottle,bottle_dark_a,244,dark,far,none,seed202,bench_a1
+test_0194,reagent bottle,bottle_dark_d,409,dark,far,none,seed202,bench_a1
+test_0194,reagent bottle,bottle_clear_c,235,dark,far,none,seed202,bench_a1
+test_0194,reagent bottle,bottle_clear_b,310,dark,far,none,seed202,bench_a1
+test_0194,beaker,beaker_large,1404,dark,far,none,seed202,bench_a1
+test_0194,beaker,beaker_med,1474,dark,far,none,seed202,bench_a1
+test_0194,test tube rack,test_tube_rack,1388,dark,far,none,seed202,bench_a1
+test_0194,bunsen burner,bunsen_burner,416,dark,far,none,seed202,bench_a1
+test_0194,plastic bottle,bleach_bottle_a,1123,dark,far,none,seed202,bench_a1
+test_0194,fire extinguisher,extinguisher_a,209,dark,far,none,seed202,bench_a1
+test_0195,reagent bottle,bottle_dark_d,409,bright,far,box,seed202,bench_a1
+test_0195,reagent bottle,bottle_clear_b,310,bright,far,box,seed202,bench_a1
+test_0195,beaker,beaker_large,1404,bright,far,box,seed202,bench_a1
+test_0195,beaker,beaker_med,896,bright,far,box,seed202,bench_a1
+test_0195,test tube rack,test_tube_rack,1388,bright,far,box,seed202,bench_a1
+test_0195,bunsen burner,bunsen_burner,416,bright,far,box,seed202,bench_a1
+test_0195,plastic bottle,bleach_bottle_a,174,bright,far,box,seed202,bench_a1
+test_0195,fire extinguisher,extinguisher_a,209,bright,far,box,seed202,bench_a1
+test_0196,reagent bottle,bottle_dark_d,409,dim,far,box,seed202,bench_a1
+test_0196,reagent bottle,bottle_clear_b,310,dim,far,box,seed202,bench_a1
+test_0196,beaker,beaker_large,1404,dim,far,box,seed202,bench_a1
+test_0196,beaker,beaker_med,896,dim,far,box,seed202,bench_a1
+test_0196,test tube rack,test_tube_rack,1388,dim,far,box,seed202,bench_a1
+test_0196,bunsen burner,bunsen_burner,416,dim,far,box,seed202,bench_a1
+test_0196,plastic bottle,bleach_bottle_a,174,dim,far,box,seed202,bench_a1
+test_0196,fire extinguisher,extinguisher_a,209,dim,far,box,seed202,bench_a1
+test_0197,reagent bottle,bottle_dark_d,409,dark,far,box,seed202,bench_a1
+test_0197,reagent bottle,bottle_clear_b,310,dark,far,box,seed202,bench_a1
+test_0197,beaker,beaker_large,1404,dark,far,box,seed202,bench_a1
+test_0197,beaker,beaker_med,896,dark,far,box,seed202,bench_a1
+test_0197,test tube rack,test_tube_rack,1388,dark,far,box,seed202,bench_a1
+test_0197,bunsen burner,bunsen_burner,416,dark,far,box,seed202,bench_a1
+test_0197,plastic bottle,bleach_bottle_a,174,dark,far,box,seed202,bench_a1
+test_0197,fire extinguisher,extinguisher_a,209,dark,far,box,seed202,bench_a1
+test_0198,beaker,beaker_med,242,bright,near,none,seed202,bench_a2
+test_0198,test tube rack,test_tube_rack,174,bright,near,none,seed202,bench_a2
+test_0198,plastic bottle,bleach_bottle_a,165,bright,near,none,seed202,bench_a2
+test_0198,reagent bottle,bottle_dark_b,1286,bright,near,none,seed202,bench_a2
+test_0198,beaker,beaker_small,1835,bright,near,none,seed202,bench_a2
+test_0198,reagent bottle,bottle_clear_a,1213,bright,near,none,seed202,bench_a2
+test_0198,reagent bottle,bottle_dark_c,2706,bright,near,none,seed202,bench_a2
+test_0198,plastic bottle,gallon_jug_a,9655,bright,near,none,seed202,bench_a2
+test_0198,spray bottle,spray_bottle_a,2976,bright,near,none,seed202,bench_a2
+test_0198,fire extinguisher,extinguisher_a,2109,bright,near,none,seed202,bench_a2
+test_0199,beaker,beaker_med,242,dim,near,none,seed202,bench_a2
+test_0199,test tube rack,test_tube_rack,174,dim,near,none,seed202,bench_a2
+test_0199,plastic bottle,bleach_bottle_a,165,dim,near,none,seed202,bench_a2
+test_0199,reagent bottle,bottle_dark_b,1286,dim,near,none,seed202,bench_a2
+test_0199,beaker,beaker_small,1835,dim,near,none,seed202,bench_a2
+test_0199,reagent bottle,bottle_clear_a,1213,dim,near,none,seed202,bench_a2
+test_0199,reagent bottle,bottle_dark_c,2706,dim,near,none,seed202,bench_a2
+test_0199,plastic bottle,gallon_jug_a,9655,dim,near,none,seed202,bench_a2
+test_0199,spray bottle,spray_bottle_a,2976,dim,near,none,seed202,bench_a2
+test_0199,fire extinguisher,extinguisher_a,2109,dim,near,none,seed202,bench_a2
+test_0200,beaker,beaker_med,242,dark,near,none,seed202,bench_a2
+test_0200,test tube rack,test_tube_rack,174,dark,near,none,seed202,bench_a2
+test_0200,plastic bottle,bleach_bottle_a,165,dark,near,none,seed202,bench_a2
+test_0200,reagent bottle,bottle_dark_b,1286,dark,near,none,seed202,bench_a2
+test_0200,beaker,beaker_small,1835,dark,near,none,seed202,bench_a2
+test_0200,reagent bottle,bottle_clear_a,1213,dark,near,none,seed202,bench_a2
+test_0200,reagent bottle,bottle_dark_c,2706,dark,near,none,seed202,bench_a2
+test_0200,plastic bottle,gallon_jug_a,9655,dark,near,none,seed202,bench_a2
+test_0200,spray bottle,spray_bottle_a,2976,dark,near,none,seed202,bench_a2
+test_0200,fire extinguisher,extinguisher_a,2109,dark,near,none,seed202,bench_a2
+test_0201,beaker,beaker_med,242,bright,near,box,seed202,bench_a2
+test_0201,test tube rack,test_tube_rack,174,bright,near,box,seed202,bench_a2
+test_0201,plastic bottle,bleach_bottle_a,165,bright,near,box,seed202,bench_a2
+test_0201,reagent bottle,bottle_dark_b,1286,bright,near,box,seed202,bench_a2
+test_0201,beaker,beaker_small,1835,bright,near,box,seed202,bench_a2
+test_0201,reagent bottle,bottle_clear_a,1213,bright,near,box,seed202,bench_a2
+test_0201,reagent bottle,bottle_dark_c,2706,bright,near,box,seed202,bench_a2
+test_0201,plastic bottle,gallon_jug_a,9655,bright,near,box,seed202,bench_a2
+test_0201,spray bottle,spray_bottle_a,2976,bright,near,box,seed202,bench_a2
+test_0201,fire extinguisher,extinguisher_a,2109,bright,near,box,seed202,bench_a2
+test_0202,beaker,beaker_med,242,dim,near,box,seed202,bench_a2
+test_0202,test tube rack,test_tube_rack,174,dim,near,box,seed202,bench_a2
+test_0202,plastic bottle,bleach_bottle_a,165,dim,near,box,seed202,bench_a2
+test_0202,reagent bottle,bottle_dark_b,1286,dim,near,box,seed202,bench_a2
+test_0202,beaker,beaker_small,1835,dim,near,box,seed202,bench_a2
+test_0202,reagent bottle,bottle_clear_a,1213,dim,near,box,seed202,bench_a2
+test_0202,reagent bottle,bottle_dark_c,2706,dim,near,box,seed202,bench_a2
+test_0202,plastic bottle,gallon_jug_a,9655,dim,near,box,seed202,bench_a2
+test_0202,spray bottle,spray_bottle_a,2976,dim,near,box,seed202,bench_a2
+test_0202,fire extinguisher,extinguisher_a,2109,dim,near,box,seed202,bench_a2
+test_0203,beaker,beaker_med,242,dark,near,box,seed202,bench_a2
+test_0203,test tube rack,test_tube_rack,174,dark,near,box,seed202,bench_a2
+test_0203,plastic bottle,bleach_bottle_a,165,dark,near,box,seed202,bench_a2
+test_0203,reagent bottle,bottle_dark_b,1286,dark,near,box,seed202,bench_a2
+test_0203,beaker,beaker_small,1835,dark,near,box,seed202,bench_a2
+test_0203,reagent bottle,bottle_clear_a,1213,dark,near,box,seed202,bench_a2
+test_0203,reagent bottle,bottle_dark_c,2706,dark,near,box,seed202,bench_a2
+test_0203,plastic bottle,gallon_jug_a,9655,dark,near,box,seed202,bench_a2
+test_0203,spray bottle,spray_bottle_a,2976,dark,near,box,seed202,bench_a2
+test_0203,fire extinguisher,extinguisher_a,2109,dark,near,box,seed202,bench_a2
+test_0204,reagent bottle,bottle_dark_a,77,bright,mid,none,seed202,bench_a2
+test_0204,reagent bottle,bottle_dark_d,110,bright,mid,none,seed202,bench_a2
+test_0204,reagent bottle,bottle_clear_c,73,bright,mid,none,seed202,bench_a2
+test_0204,reagent bottle,bottle_clear_b,84,bright,mid,none,seed202,bench_a2
+test_0204,beaker,beaker_large,334,bright,mid,none,seed202,bench_a2
+test_0204,beaker,beaker_med,344,bright,mid,none,seed202,bench_a2
+test_0204,test tube rack,test_tube_rack,250,bright,mid,none,seed202,bench_a2
+test_0204,bunsen burner,bunsen_burner,114,bright,mid,none,seed202,bench_a2
+test_0204,plastic bottle,bleach_bottle_a,276,bright,mid,none,seed202,bench_a2
+test_0204,reagent bottle,bottle_dark_b,604,bright,mid,none,seed202,bench_a2
+test_0204,beaker,beaker_small,446,bright,mid,none,seed202,bench_a2
+test_0204,reagent bottle,bottle_clear_a,697,bright,mid,none,seed202,bench_a2
+test_0204,reagent bottle,bottle_dark_c,1165,bright,mid,none,seed202,bench_a2
+test_0204,plastic bottle,gallon_jug_a,3620,bright,mid,none,seed202,bench_a2
+test_0204,spray bottle,spray_bottle_a,1220,bright,mid,none,seed202,bench_a2
+test_0204,fire extinguisher,extinguisher_a,1376,bright,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_dark_a,77,dim,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_dark_d,110,dim,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_clear_c,73,dim,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_clear_b,84,dim,mid,none,seed202,bench_a2
+test_0205,beaker,beaker_large,334,dim,mid,none,seed202,bench_a2
+test_0205,beaker,beaker_med,344,dim,mid,none,seed202,bench_a2
+test_0205,test tube rack,test_tube_rack,250,dim,mid,none,seed202,bench_a2
+test_0205,bunsen burner,bunsen_burner,114,dim,mid,none,seed202,bench_a2
+test_0205,plastic bottle,bleach_bottle_a,276,dim,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_dark_b,604,dim,mid,none,seed202,bench_a2
+test_0205,beaker,beaker_small,446,dim,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_clear_a,697,dim,mid,none,seed202,bench_a2
+test_0205,reagent bottle,bottle_dark_c,1165,dim,mid,none,seed202,bench_a2
+test_0205,plastic bottle,gallon_jug_a,3620,dim,mid,none,seed202,bench_a2
+test_0205,spray bottle,spray_bottle_a,1220,dim,mid,none,seed202,bench_a2
+test_0205,fire extinguisher,extinguisher_a,1376,dim,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_dark_a,77,dark,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_dark_d,110,dark,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_clear_c,73,dark,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_clear_b,84,dark,mid,none,seed202,bench_a2
+test_0206,beaker,beaker_large,334,dark,mid,none,seed202,bench_a2
+test_0206,beaker,beaker_med,344,dark,mid,none,seed202,bench_a2
+test_0206,test tube rack,test_tube_rack,250,dark,mid,none,seed202,bench_a2
+test_0206,bunsen burner,bunsen_burner,114,dark,mid,none,seed202,bench_a2
+test_0206,plastic bottle,bleach_bottle_a,276,dark,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_dark_b,604,dark,mid,none,seed202,bench_a2
+test_0206,beaker,beaker_small,446,dark,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_clear_a,697,dark,mid,none,seed202,bench_a2
+test_0206,reagent bottle,bottle_dark_c,1165,dark,mid,none,seed202,bench_a2
+test_0206,plastic bottle,gallon_jug_a,3620,dark,mid,none,seed202,bench_a2
+test_0206,spray bottle,spray_bottle_a,1220,dark,mid,none,seed202,bench_a2
+test_0206,fire extinguisher,extinguisher_a,1376,dark,mid,none,seed202,bench_a2
+test_0207,reagent bottle,bottle_dark_a,77,bright,mid,box,seed202,bench_a2
+test_0207,reagent bottle,bottle_dark_d,110,bright,mid,box,seed202,bench_a2
+test_0207,reagent bottle,bottle_clear_c,73,bright,mid,box,seed202,bench_a2
+test_0207,reagent bottle,bottle_clear_b,84,bright,mid,box,seed202,bench_a2
+test_0207,beaker,beaker_large,334,bright,mid,box,seed202,bench_a2
+test_0207,beaker,beaker_med,344,bright,mid,box,seed202,bench_a2
+test_0207,test tube rack,test_tube_rack,250,bright,mid,box,seed202,bench_a2
+test_0207,bunsen burner,bunsen_burner,114,bright,mid,box,seed202,bench_a2
+test_0207,plastic bottle,bleach_bottle_a,276,bright,mid,box,seed202,bench_a2
+test_0207,reagent bottle,bottle_dark_b,604,bright,mid,box,seed202,bench_a2
+test_0207,beaker,beaker_small,446,bright,mid,box,seed202,bench_a2
+test_0207,reagent bottle,bottle_clear_a,697,bright,mid,box,seed202,bench_a2
+test_0207,reagent bottle,bottle_dark_c,1165,bright,mid,box,seed202,bench_a2
+test_0207,plastic bottle,gallon_jug_a,3620,bright,mid,box,seed202,bench_a2
+test_0207,spray bottle,spray_bottle_a,1220,bright,mid,box,seed202,bench_a2
+test_0207,fire extinguisher,extinguisher_a,1376,bright,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_dark_a,77,dim,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_dark_d,110,dim,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_clear_c,73,dim,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_clear_b,84,dim,mid,box,seed202,bench_a2
+test_0208,beaker,beaker_large,334,dim,mid,box,seed202,bench_a2
+test_0208,beaker,beaker_med,344,dim,mid,box,seed202,bench_a2
+test_0208,test tube rack,test_tube_rack,250,dim,mid,box,seed202,bench_a2
+test_0208,bunsen burner,bunsen_burner,114,dim,mid,box,seed202,bench_a2
+test_0208,plastic bottle,bleach_bottle_a,276,dim,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_dark_b,604,dim,mid,box,seed202,bench_a2
+test_0208,beaker,beaker_small,446,dim,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_clear_a,697,dim,mid,box,seed202,bench_a2
+test_0208,reagent bottle,bottle_dark_c,1165,dim,mid,box,seed202,bench_a2
+test_0208,plastic bottle,gallon_jug_a,3620,dim,mid,box,seed202,bench_a2
+test_0208,spray bottle,spray_bottle_a,1220,dim,mid,box,seed202,bench_a2
+test_0208,fire extinguisher,extinguisher_a,1376,dim,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_dark_a,77,dark,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_dark_d,110,dark,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_clear_c,73,dark,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_clear_b,84,dark,mid,box,seed202,bench_a2
+test_0209,beaker,beaker_large,334,dark,mid,box,seed202,bench_a2
+test_0209,beaker,beaker_med,344,dark,mid,box,seed202,bench_a2
+test_0209,test tube rack,test_tube_rack,250,dark,mid,box,seed202,bench_a2
+test_0209,bunsen burner,bunsen_burner,114,dark,mid,box,seed202,bench_a2
+test_0209,plastic bottle,bleach_bottle_a,276,dark,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_dark_b,604,dark,mid,box,seed202,bench_a2
+test_0209,beaker,beaker_small,446,dark,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_clear_a,697,dark,mid,box,seed202,bench_a2
+test_0209,reagent bottle,bottle_dark_c,1165,dark,mid,box,seed202,bench_a2
+test_0209,plastic bottle,gallon_jug_a,3620,dark,mid,box,seed202,bench_a2
+test_0209,spray bottle,spray_bottle_a,1220,dark,mid,box,seed202,bench_a2
+test_0209,fire extinguisher,extinguisher_a,1376,dark,mid,box,seed202,bench_a2
+test_0210,reagent bottle,bottle_dark_d,76,bright,far,none,seed202,bench_a2
+test_0210,reagent bottle,bottle_clear_b,61,bright,far,none,seed202,bench_a2
+test_0210,beaker,beaker_large,218,bright,far,none,seed202,bench_a2
+test_0210,beaker,beaker_med,232,bright,far,none,seed202,bench_a2
+test_0210,test tube rack,test_tube_rack,161,bright,far,none,seed202,bench_a2
+test_0210,bunsen burner,bunsen_burner,68,bright,far,none,seed202,bench_a2
+test_0210,plastic bottle,bleach_bottle_a,178,bright,far,none,seed202,bench_a2
+test_0210,reagent bottle,bottle_dark_b,295,bright,far,none,seed202,bench_a2
+test_0210,beaker,beaker_small,223,bright,far,none,seed202,bench_a2
+test_0210,reagent bottle,bottle_clear_a,328,bright,far,none,seed202,bench_a2
+test_0210,reagent bottle,bottle_dark_c,525,bright,far,none,seed202,bench_a2
+test_0210,plastic bottle,gallon_jug_a,1527,bright,far,none,seed202,bench_a2
+test_0210,spray bottle,spray_bottle_a,419,bright,far,none,seed202,bench_a2
+test_0210,fire extinguisher,extinguisher_a,976,bright,far,none,seed202,bench_a2
+test_0211,reagent bottle,bottle_dark_d,76,dim,far,none,seed202,bench_a2
+test_0211,reagent bottle,bottle_clear_b,61,dim,far,none,seed202,bench_a2
+test_0211,beaker,beaker_large,218,dim,far,none,seed202,bench_a2
+test_0211,beaker,beaker_med,232,dim,far,none,seed202,bench_a2
+test_0211,test tube rack,test_tube_rack,161,dim,far,none,seed202,bench_a2
+test_0211,bunsen burner,bunsen_burner,68,dim,far,none,seed202,bench_a2
+test_0211,plastic bottle,bleach_bottle_a,178,dim,far,none,seed202,bench_a2
+test_0211,reagent bottle,bottle_dark_b,295,dim,far,none,seed202,bench_a2
+test_0211,beaker,beaker_small,223,dim,far,none,seed202,bench_a2
+test_0211,reagent bottle,bottle_clear_a,328,dim,far,none,seed202,bench_a2
+test_0211,reagent bottle,bottle_dark_c,525,dim,far,none,seed202,bench_a2
+test_0211,plastic bottle,gallon_jug_a,1527,dim,far,none,seed202,bench_a2
+test_0211,spray bottle,spray_bottle_a,419,dim,far,none,seed202,bench_a2
+test_0211,fire extinguisher,extinguisher_a,976,dim,far,none,seed202,bench_a2
+test_0212,reagent bottle,bottle_dark_d,76,dark,far,none,seed202,bench_a2
+test_0212,reagent bottle,bottle_clear_b,61,dark,far,none,seed202,bench_a2
+test_0212,beaker,beaker_large,218,dark,far,none,seed202,bench_a2
+test_0212,beaker,beaker_med,232,dark,far,none,seed202,bench_a2
+test_0212,test tube rack,test_tube_rack,161,dark,far,none,seed202,bench_a2
+test_0212,bunsen burner,bunsen_burner,68,dark,far,none,seed202,bench_a2
+test_0212,plastic bottle,bleach_bottle_a,178,dark,far,none,seed202,bench_a2
+test_0212,reagent bottle,bottle_dark_b,295,dark,far,none,seed202,bench_a2
+test_0212,beaker,beaker_small,223,dark,far,none,seed202,bench_a2
+test_0212,reagent bottle,bottle_clear_a,328,dark,far,none,seed202,bench_a2
+test_0212,reagent bottle,bottle_dark_c,525,dark,far,none,seed202,bench_a2
+test_0212,plastic bottle,gallon_jug_a,1527,dark,far,none,seed202,bench_a2
+test_0212,spray bottle,spray_bottle_a,419,dark,far,none,seed202,bench_a2
+test_0212,fire extinguisher,extinguisher_a,976,dark,far,none,seed202,bench_a2
+test_0213,reagent bottle,bottle_dark_d,76,bright,far,box,seed202,bench_a2
+test_0213,reagent bottle,bottle_clear_b,61,bright,far,box,seed202,bench_a2
+test_0213,beaker,beaker_large,218,bright,far,box,seed202,bench_a2
+test_0213,beaker,beaker_med,232,bright,far,box,seed202,bench_a2
+test_0213,test tube rack,test_tube_rack,161,bright,far,box,seed202,bench_a2
+test_0213,bunsen burner,bunsen_burner,68,bright,far,box,seed202,bench_a2
+test_0213,plastic bottle,bleach_bottle_a,178,bright,far,box,seed202,bench_a2
+test_0213,reagent bottle,bottle_dark_b,295,bright,far,box,seed202,bench_a2
+test_0213,beaker,beaker_small,223,bright,far,box,seed202,bench_a2
+test_0213,reagent bottle,bottle_clear_a,328,bright,far,box,seed202,bench_a2
+test_0213,reagent bottle,bottle_dark_c,525,bright,far,box,seed202,bench_a2
+test_0213,plastic bottle,gallon_jug_a,1527,bright,far,box,seed202,bench_a2
+test_0213,spray bottle,spray_bottle_a,419,bright,far,box,seed202,bench_a2
+test_0213,fire extinguisher,extinguisher_a,976,bright,far,box,seed202,bench_a2
+test_0214,reagent bottle,bottle_dark_d,76,dim,far,box,seed202,bench_a2
+test_0214,reagent bottle,bottle_clear_b,61,dim,far,box,seed202,bench_a2
+test_0214,beaker,beaker_large,218,dim,far,box,seed202,bench_a2
+test_0214,beaker,beaker_med,232,dim,far,box,seed202,bench_a2
+test_0214,test tube rack,test_tube_rack,161,dim,far,box,seed202,bench_a2
+test_0214,bunsen burner,bunsen_burner,68,dim,far,box,seed202,bench_a2
+test_0214,plastic bottle,bleach_bottle_a,178,dim,far,box,seed202,bench_a2
+test_0214,reagent bottle,bottle_dark_b,295,dim,far,box,seed202,bench_a2
+test_0214,beaker,beaker_small,223,dim,far,box,seed202,bench_a2
+test_0214,reagent bottle,bottle_clear_a,328,dim,far,box,seed202,bench_a2
+test_0214,reagent bottle,bottle_dark_c,525,dim,far,box,seed202,bench_a2
+test_0214,plastic bottle,gallon_jug_a,1527,dim,far,box,seed202,bench_a2
+test_0214,spray bottle,spray_bottle_a,419,dim,far,box,seed202,bench_a2
+test_0214,fire extinguisher,extinguisher_a,976,dim,far,box,seed202,bench_a2
+test_0215,reagent bottle,bottle_dark_d,76,dark,far,box,seed202,bench_a2
+test_0215,reagent bottle,bottle_clear_b,61,dark,far,box,seed202,bench_a2
+test_0215,beaker,beaker_large,218,dark,far,box,seed202,bench_a2
+test_0215,beaker,beaker_med,232,dark,far,box,seed202,bench_a2
+test_0215,test tube rack,test_tube_rack,161,dark,far,box,seed202,bench_a2
+test_0215,bunsen burner,bunsen_burner,68,dark,far,box,seed202,bench_a2
+test_0215,plastic bottle,bleach_bottle_a,178,dark,far,box,seed202,bench_a2
+test_0215,reagent bottle,bottle_dark_b,295,dark,far,box,seed202,bench_a2
+test_0215,beaker,beaker_small,223,dark,far,box,seed202,bench_a2
+test_0215,reagent bottle,bottle_clear_a,328,dark,far,box,seed202,bench_a2
+test_0215,reagent bottle,bottle_dark_c,525,dark,far,box,seed202,bench_a2
+test_0215,plastic bottle,gallon_jug_a,1527,dark,far,box,seed202,bench_a2
+test_0215,spray bottle,spray_bottle_a,419,dark,far,box,seed202,bench_a2
+test_0215,fire extinguisher,extinguisher_a,976,dark,far,box,seed202,bench_a2
+test_0216,microscope,microscope_b1,14990,bright,near,none,seed202,bench_b1
+test_0216,microscope,microscope_b2,4160,bright,near,none,seed202,bench_b1
+test_0216,desk lamp,lamp_b,2141,bright,near,none,seed202,bench_b1
+test_0216,first aid kit,medical_box_b,20170,bright,near,none,seed202,bench_b1
+test_0216,beaker,beaker_b1,3430,bright,near,none,seed202,bench_b1
+test_0216,reagent bottle,bottle_dark_b1,207,bright,near,none,seed202,bench_b1
+test_0217,microscope,microscope_b1,14990,dim,near,none,seed202,bench_b1
+test_0217,microscope,microscope_b2,4160,dim,near,none,seed202,bench_b1
+test_0217,desk lamp,lamp_b,2141,dim,near,none,seed202,bench_b1
+test_0217,first aid kit,medical_box_b,20170,dim,near,none,seed202,bench_b1
+test_0217,beaker,beaker_b1,3430,dim,near,none,seed202,bench_b1
+test_0217,reagent bottle,bottle_dark_b1,207,dim,near,none,seed202,bench_b1
+test_0218,microscope,microscope_b1,14990,dark,near,none,seed202,bench_b1
+test_0218,microscope,microscope_b2,4160,dark,near,none,seed202,bench_b1
+test_0218,desk lamp,lamp_b,2141,dark,near,none,seed202,bench_b1
+test_0218,first aid kit,medical_box_b,20170,dark,near,none,seed202,bench_b1
+test_0218,beaker,beaker_b1,3430,dark,near,none,seed202,bench_b1
+test_0218,reagent bottle,bottle_dark_b1,207,dark,near,none,seed202,bench_b1
+test_0219,microscope,microscope_b1,14990,bright,near,box,seed202,bench_b1
+test_0219,microscope,microscope_b2,1770,bright,near,box,seed202,bench_b1
+test_0219,desk lamp,lamp_b,2141,bright,near,box,seed202,bench_b1
+test_0219,first aid kit,medical_box_b,19846,bright,near,box,seed202,bench_b1
+test_0219,beaker,beaker_b1,2469,bright,near,box,seed202,bench_b1
+test_0219,reagent bottle,bottle_dark_b1,207,bright,near,box,seed202,bench_b1
+test_0220,microscope,microscope_b1,14990,dim,near,box,seed202,bench_b1
+test_0220,microscope,microscope_b2,1770,dim,near,box,seed202,bench_b1
+test_0220,desk lamp,lamp_b,2141,dim,near,box,seed202,bench_b1
+test_0220,first aid kit,medical_box_b,19846,dim,near,box,seed202,bench_b1
+test_0220,beaker,beaker_b1,2469,dim,near,box,seed202,bench_b1
+test_0220,reagent bottle,bottle_dark_b1,207,dim,near,box,seed202,bench_b1
+test_0221,microscope,microscope_b1,14990,dark,near,box,seed202,bench_b1
+test_0221,microscope,microscope_b2,1770,dark,near,box,seed202,bench_b1
+test_0221,desk lamp,lamp_b,2141,dark,near,box,seed202,bench_b1
+test_0221,first aid kit,medical_box_b,19846,dark,near,box,seed202,bench_b1
+test_0221,beaker,beaker_b1,2469,dark,near,box,seed202,bench_b1
+test_0221,reagent bottle,bottle_dark_b1,207,dark,near,box,seed202,bench_b1
+test_0222,microscope,microscope_b1,6479,bright,mid,none,seed202,bench_b1
+test_0222,microscope,microscope_b2,1793,bright,mid,none,seed202,bench_b1
+test_0222,desk lamp,lamp_b,3350,bright,mid,none,seed202,bench_b1
+test_0222,first aid kit,medical_box_b,8084,bright,mid,none,seed202,bench_b1
+test_0222,beaker,beaker_b1,1650,bright,mid,none,seed202,bench_b1
+test_0222,reagent bottle,bottle_clear_b1,1020,bright,mid,none,seed202,bench_b1
+test_0223,microscope,microscope_b1,6479,dim,mid,none,seed202,bench_b1
+test_0223,microscope,microscope_b2,1793,dim,mid,none,seed202,bench_b1
+test_0223,desk lamp,lamp_b,3350,dim,mid,none,seed202,bench_b1
+test_0223,first aid kit,medical_box_b,8084,dim,mid,none,seed202,bench_b1
+test_0223,beaker,beaker_b1,1650,dim,mid,none,seed202,bench_b1
+test_0223,reagent bottle,bottle_clear_b1,1020,dim,mid,none,seed202,bench_b1
+test_0224,microscope,microscope_b1,6479,dark,mid,none,seed202,bench_b1
+test_0224,microscope,microscope_b2,1793,dark,mid,none,seed202,bench_b1
+test_0224,desk lamp,lamp_b,3350,dark,mid,none,seed202,bench_b1
+test_0224,first aid kit,medical_box_b,8084,dark,mid,none,seed202,bench_b1
+test_0224,beaker,beaker_b1,1650,dark,mid,none,seed202,bench_b1
+test_0224,reagent bottle,bottle_clear_b1,1020,dark,mid,none,seed202,bench_b1
+test_0225,microscope,microscope_b1,6479,bright,mid,box,seed202,bench_b1
+test_0225,microscope,microscope_b2,620,bright,mid,box,seed202,bench_b1
+test_0225,desk lamp,lamp_b,3350,bright,mid,box,seed202,bench_b1
+test_0225,first aid kit,medical_box_b,8031,bright,mid,box,seed202,bench_b1
+test_0225,beaker,beaker_b1,661,bright,mid,box,seed202,bench_b1
+test_0225,reagent bottle,bottle_clear_b1,1020,bright,mid,box,seed202,bench_b1
+test_0226,microscope,microscope_b1,6479,dim,mid,box,seed202,bench_b1
+test_0226,microscope,microscope_b2,620,dim,mid,box,seed202,bench_b1
+test_0226,desk lamp,lamp_b,3350,dim,mid,box,seed202,bench_b1
+test_0226,first aid kit,medical_box_b,8031,dim,mid,box,seed202,bench_b1
+test_0226,beaker,beaker_b1,661,dim,mid,box,seed202,bench_b1
+test_0226,reagent bottle,bottle_clear_b1,1020,dim,mid,box,seed202,bench_b1
+test_0227,microscope,microscope_b1,6479,dark,mid,box,seed202,bench_b1
+test_0227,microscope,microscope_b2,620,dark,mid,box,seed202,bench_b1
+test_0227,desk lamp,lamp_b,3350,dark,mid,box,seed202,bench_b1
+test_0227,first aid kit,medical_box_b,8031,dark,mid,box,seed202,bench_b1
+test_0227,beaker,beaker_b1,661,dark,mid,box,seed202,bench_b1
+test_0227,reagent bottle,bottle_clear_b1,1020,dark,mid,box,seed202,bench_b1
+test_0228,microscope,microscope_b1,3044,bright,far,none,seed202,bench_b1
+test_0228,microscope,microscope_b2,852,bright,far,none,seed202,bench_b1
+test_0228,desk lamp,lamp_b,1674,bright,far,none,seed202,bench_b1
+test_0228,first aid kit,medical_box_b,3466,bright,far,none,seed202,bench_b1
+test_0228,beaker,beaker_b1,840,bright,far,none,seed202,bench_b1
+test_0228,reagent bottle,bottle_clear_b1,472,bright,far,none,seed202,bench_b1
+test_0229,microscope,microscope_b1,3044,dim,far,none,seed202,bench_b1
+test_0229,microscope,microscope_b2,852,dim,far,none,seed202,bench_b1
+test_0229,desk lamp,lamp_b,1674,dim,far,none,seed202,bench_b1
+test_0229,first aid kit,medical_box_b,3466,dim,far,none,seed202,bench_b1
+test_0229,beaker,beaker_b1,840,dim,far,none,seed202,bench_b1
+test_0229,reagent bottle,bottle_clear_b1,472,dim,far,none,seed202,bench_b1
+test_0230,microscope,microscope_b1,3044,dark,far,none,seed202,bench_b1
+test_0230,microscope,microscope_b2,852,dark,far,none,seed202,bench_b1
+test_0230,desk lamp,lamp_b,1674,dark,far,none,seed202,bench_b1
+test_0230,first aid kit,medical_box_b,3466,dark,far,none,seed202,bench_b1
+test_0230,beaker,beaker_b1,840,dark,far,none,seed202,bench_b1
+test_0230,reagent bottle,bottle_clear_b1,472,dark,far,none,seed202,bench_b1
+test_0231,microscope,microscope_b1,3044,bright,far,box,seed202,bench_b1
+test_0231,microscope,microscope_b2,257,bright,far,box,seed202,bench_b1
+test_0231,desk lamp,lamp_b,1674,bright,far,box,seed202,bench_b1
+test_0231,first aid kit,medical_box_b,3466,bright,far,box,seed202,bench_b1
+test_0231,beaker,beaker_b1,156,bright,far,box,seed202,bench_b1
+test_0231,reagent bottle,bottle_clear_b1,472,bright,far,box,seed202,bench_b1
+test_0232,microscope,microscope_b1,3044,dim,far,box,seed202,bench_b1
+test_0232,microscope,microscope_b2,257,dim,far,box,seed202,bench_b1
+test_0232,desk lamp,lamp_b,1674,dim,far,box,seed202,bench_b1
+test_0232,first aid kit,medical_box_b,3466,dim,far,box,seed202,bench_b1
+test_0232,beaker,beaker_b1,156,dim,far,box,seed202,bench_b1
+test_0232,reagent bottle,bottle_clear_b1,472,dim,far,box,seed202,bench_b1
+test_0233,microscope,microscope_b1,3044,dark,far,box,seed202,bench_b1
+test_0233,microscope,microscope_b2,257,dark,far,box,seed202,bench_b1
+test_0233,desk lamp,lamp_b,1674,dark,far,box,seed202,bench_b1
+test_0233,first aid kit,medical_box_b,3466,dark,far,box,seed202,bench_b1
+test_0233,beaker,beaker_b1,156,dark,far,box,seed202,bench_b1
+test_0233,reagent bottle,bottle_clear_b1,472,dark,far,box,seed202,bench_b1
+test_0234,microscope,microscope_b1,267,bright,near,none,seed202,bench_b2
+test_0234,microscope,microscope_b2,67,bright,near,none,seed202,bench_b2
+test_0234,first aid kit,medical_box_b,423,bright,near,none,seed202,bench_b2
+test_0234,toolbox,toolbox_b,23014,bright,near,none,seed202,bench_b2
+test_0234,spray bottle,spray_bottle_b,5034,bright,near,none,seed202,bench_b2
+test_0234,reagent bottle,bottle_clear_d,1920,bright,near,none,seed202,bench_b2
+test_0234,plastic bottle,bleach_bottle_b,4400,bright,near,none,seed202,bench_b2
+test_0235,microscope,microscope_b1,267,dim,near,none,seed202,bench_b2
+test_0235,microscope,microscope_b2,67,dim,near,none,seed202,bench_b2
+test_0235,first aid kit,medical_box_b,423,dim,near,none,seed202,bench_b2
+test_0235,toolbox,toolbox_b,23014,dim,near,none,seed202,bench_b2
+test_0235,spray bottle,spray_bottle_b,5034,dim,near,none,seed202,bench_b2
+test_0235,reagent bottle,bottle_clear_d,1920,dim,near,none,seed202,bench_b2
+test_0235,plastic bottle,bleach_bottle_b,4400,dim,near,none,seed202,bench_b2
+test_0236,microscope,microscope_b1,267,dark,near,none,seed202,bench_b2
+test_0236,microscope,microscope_b2,67,dark,near,none,seed202,bench_b2
+test_0236,first aid kit,medical_box_b,423,dark,near,none,seed202,bench_b2
+test_0236,toolbox,toolbox_b,23014,dark,near,none,seed202,bench_b2
+test_0236,spray bottle,spray_bottle_b,5034,dark,near,none,seed202,bench_b2
+test_0236,reagent bottle,bottle_clear_d,1920,dark,near,none,seed202,bench_b2
+test_0236,plastic bottle,bleach_bottle_b,4400,dark,near,none,seed202,bench_b2
+test_0237,microscope,microscope_b1,267,bright,near,box,seed202,bench_b2
+test_0237,microscope,microscope_b2,67,bright,near,box,seed202,bench_b2
+test_0237,first aid kit,medical_box_b,423,bright,near,box,seed202,bench_b2
+test_0237,toolbox,toolbox_b,10851,bright,near,box,seed202,bench_b2
+test_0237,spray bottle,spray_bottle_b,5034,bright,near,box,seed202,bench_b2
+test_0237,reagent bottle,bottle_clear_d,562,bright,near,box,seed202,bench_b2
+test_0237,plastic bottle,bleach_bottle_b,4400,bright,near,box,seed202,bench_b2
+test_0238,microscope,microscope_b1,267,dim,near,box,seed202,bench_b2
+test_0238,microscope,microscope_b2,67,dim,near,box,seed202,bench_b2
+test_0238,first aid kit,medical_box_b,423,dim,near,box,seed202,bench_b2
+test_0238,toolbox,toolbox_b,10851,dim,near,box,seed202,bench_b2
+test_0238,spray bottle,spray_bottle_b,5034,dim,near,box,seed202,bench_b2
+test_0238,reagent bottle,bottle_clear_d,562,dim,near,box,seed202,bench_b2
+test_0238,plastic bottle,bleach_bottle_b,4400,dim,near,box,seed202,bench_b2
+test_0239,microscope,microscope_b1,267,dark,near,box,seed202,bench_b2
+test_0239,microscope,microscope_b2,67,dark,near,box,seed202,bench_b2
+test_0239,first aid kit,medical_box_b,423,dark,near,box,seed202,bench_b2
+test_0239,toolbox,toolbox_b,10851,dark,near,box,seed202,bench_b2
+test_0239,spray bottle,spray_bottle_b,5034,dark,near,box,seed202,bench_b2
+test_0239,reagent bottle,bottle_clear_d,562,dark,near,box,seed202,bench_b2
+test_0239,plastic bottle,bleach_bottle_b,4400,dark,near,box,seed202,bench_b2
+test_0240,microscope,microscope_b1,808,bright,mid,none,seed202,bench_b2
+test_0240,microscope,microscope_b2,258,bright,mid,none,seed202,bench_b2
+test_0240,desk lamp,lamp_b,454,bright,mid,none,seed202,bench_b2
+test_0240,first aid kit,medical_box_b,795,bright,mid,none,seed202,bench_b2
+test_0240,toolbox,toolbox_b,8813,bright,mid,none,seed202,bench_b2
+test_0240,spray bottle,spray_bottle_b,2041,bright,mid,none,seed202,bench_b2
+test_0240,reagent bottle,bottle_clear_d,921,bright,mid,none,seed202,bench_b2
+test_0240,reagent bottle,bottle_dark_e,1050,bright,mid,none,seed202,bench_b2
+test_0240,plastic bottle,bleach_bottle_b,1037,bright,mid,none,seed202,bench_b2
+test_0240,beaker,beaker_b1,277,bright,mid,none,seed202,bench_b2
+test_0240,reagent bottle,bottle_clear_b1,130,bright,mid,none,seed202,bench_b2
+test_0241,microscope,microscope_b1,808,dim,mid,none,seed202,bench_b2
+test_0241,microscope,microscope_b2,258,dim,mid,none,seed202,bench_b2
+test_0241,desk lamp,lamp_b,454,dim,mid,none,seed202,bench_b2
+test_0241,first aid kit,medical_box_b,795,dim,mid,none,seed202,bench_b2
+test_0241,toolbox,toolbox_b,8813,dim,mid,none,seed202,bench_b2
+test_0241,spray bottle,spray_bottle_b,2041,dim,mid,none,seed202,bench_b2
+test_0241,reagent bottle,bottle_clear_d,921,dim,mid,none,seed202,bench_b2
+test_0241,reagent bottle,bottle_dark_e,1050,dim,mid,none,seed202,bench_b2
+test_0241,plastic bottle,bleach_bottle_b,1037,dim,mid,none,seed202,bench_b2
+test_0241,beaker,beaker_b1,277,dim,mid,none,seed202,bench_b2
+test_0241,reagent bottle,bottle_clear_b1,130,dim,mid,none,seed202,bench_b2
+test_0242,microscope,microscope_b1,808,dark,mid,none,seed202,bench_b2
+test_0242,microscope,microscope_b2,258,dark,mid,none,seed202,bench_b2
+test_0242,desk lamp,lamp_b,454,dark,mid,none,seed202,bench_b2
+test_0242,first aid kit,medical_box_b,795,dark,mid,none,seed202,bench_b2
+test_0242,toolbox,toolbox_b,8813,dark,mid,none,seed202,bench_b2
+test_0242,spray bottle,spray_bottle_b,2041,dark,mid,none,seed202,bench_b2
+test_0242,reagent bottle,bottle_clear_d,921,dark,mid,none,seed202,bench_b2
+test_0242,reagent bottle,bottle_dark_e,1050,dark,mid,none,seed202,bench_b2
+test_0242,plastic bottle,bleach_bottle_b,1037,dark,mid,none,seed202,bench_b2
+test_0242,beaker,beaker_b1,277,dark,mid,none,seed202,bench_b2
+test_0242,reagent bottle,bottle_clear_b1,130,dark,mid,none,seed202,bench_b2
+test_0243,microscope,microscope_b1,808,bright,mid,box,seed202,bench_b2
+test_0243,microscope,microscope_b2,258,bright,mid,box,seed202,bench_b2
+test_0243,desk lamp,lamp_b,454,bright,mid,box,seed202,bench_b2
+test_0243,first aid kit,medical_box_b,795,bright,mid,box,seed202,bench_b2
+test_0243,toolbox,toolbox_b,3474,bright,mid,box,seed202,bench_b2
+test_0243,spray bottle,spray_bottle_b,2041,bright,mid,box,seed202,bench_b2
+test_0243,reagent bottle,bottle_clear_d,494,bright,mid,box,seed202,bench_b2
+test_0243,reagent bottle,bottle_dark_e,1050,bright,mid,box,seed202,bench_b2
+test_0243,plastic bottle,bleach_bottle_b,1037,bright,mid,box,seed202,bench_b2
+test_0243,beaker,beaker_b1,277,bright,mid,box,seed202,bench_b2
+test_0243,reagent bottle,bottle_clear_b1,130,bright,mid,box,seed202,bench_b2
+test_0244,microscope,microscope_b1,808,dim,mid,box,seed202,bench_b2
+test_0244,microscope,microscope_b2,258,dim,mid,box,seed202,bench_b2
+test_0244,desk lamp,lamp_b,454,dim,mid,box,seed202,bench_b2
+test_0244,first aid kit,medical_box_b,795,dim,mid,box,seed202,bench_b2
+test_0244,toolbox,toolbox_b,3474,dim,mid,box,seed202,bench_b2
+test_0244,spray bottle,spray_bottle_b,2041,dim,mid,box,seed202,bench_b2
+test_0244,reagent bottle,bottle_clear_d,494,dim,mid,box,seed202,bench_b2
+test_0244,reagent bottle,bottle_dark_e,1050,dim,mid,box,seed202,bench_b2
+test_0244,plastic bottle,bleach_bottle_b,1037,dim,mid,box,seed202,bench_b2
+test_0244,beaker,beaker_b1,277,dim,mid,box,seed202,bench_b2
+test_0244,reagent bottle,bottle_clear_b1,130,dim,mid,box,seed202,bench_b2
+test_0245,microscope,microscope_b1,808,dark,mid,box,seed202,bench_b2
+test_0245,microscope,microscope_b2,258,dark,mid,box,seed202,bench_b2
+test_0245,desk lamp,lamp_b,454,dark,mid,box,seed202,bench_b2
+test_0245,first aid kit,medical_box_b,795,dark,mid,box,seed202,bench_b2
+test_0245,toolbox,toolbox_b,3474,dark,mid,box,seed202,bench_b2
+test_0245,spray bottle,spray_bottle_b,2041,dark,mid,box,seed202,bench_b2
+test_0245,reagent bottle,bottle_clear_d,494,dark,mid,box,seed202,bench_b2
+test_0245,reagent bottle,bottle_dark_e,1050,dark,mid,box,seed202,bench_b2
+test_0245,plastic bottle,bleach_bottle_b,1037,dark,mid,box,seed202,bench_b2
+test_0245,beaker,beaker_b1,277,dark,mid,box,seed202,bench_b2
+test_0245,reagent bottle,bottle_clear_b1,130,dark,mid,box,seed202,bench_b2
+test_0246,microscope,microscope_b1,540,bright,far,none,seed202,bench_b2
+test_0246,microscope,microscope_b2,162,bright,far,none,seed202,bench_b2
+test_0246,desk lamp,lamp_b,298,bright,far,none,seed202,bench_b2
+test_0246,first aid kit,medical_box_b,529,bright,far,none,seed202,bench_b2
+test_0246,toolbox,toolbox_b,3741,bright,far,none,seed202,bench_b2
+test_0246,spray bottle,spray_bottle_b,908,bright,far,none,seed202,bench_b2
+test_0246,reagent bottle,bottle_clear_d,449,bright,far,none,seed202,bench_b2
+test_0246,reagent bottle,bottle_dark_e,460,bright,far,none,seed202,bench_b2
+test_0246,plastic bottle,bleach_bottle_b,184,bright,far,none,seed202,bench_b2
+test_0246,beaker,beaker_b1,190,bright,far,none,seed202,bench_b2
+test_0246,reagent bottle,bottle_clear_b1,87,bright,far,none,seed202,bench_b2
+test_0247,microscope,microscope_b1,540,dim,far,none,seed202,bench_b2
+test_0247,microscope,microscope_b2,162,dim,far,none,seed202,bench_b2
+test_0247,desk lamp,lamp_b,298,dim,far,none,seed202,bench_b2
+test_0247,first aid kit,medical_box_b,529,dim,far,none,seed202,bench_b2
+test_0247,toolbox,toolbox_b,3741,dim,far,none,seed202,bench_b2
+test_0247,spray bottle,spray_bottle_b,908,dim,far,none,seed202,bench_b2
+test_0247,reagent bottle,bottle_clear_d,449,dim,far,none,seed202,bench_b2
+test_0247,reagent bottle,bottle_dark_e,460,dim,far,none,seed202,bench_b2
+test_0247,plastic bottle,bleach_bottle_b,184,dim,far,none,seed202,bench_b2
+test_0247,beaker,beaker_b1,190,dim,far,none,seed202,bench_b2
+test_0247,reagent bottle,bottle_clear_b1,87,dim,far,none,seed202,bench_b2
+test_0248,microscope,microscope_b1,540,dark,far,none,seed202,bench_b2
+test_0248,microscope,microscope_b2,162,dark,far,none,seed202,bench_b2
+test_0248,desk lamp,lamp_b,298,dark,far,none,seed202,bench_b2
+test_0248,first aid kit,medical_box_b,529,dark,far,none,seed202,bench_b2
+test_0248,toolbox,toolbox_b,3741,dark,far,none,seed202,bench_b2
+test_0248,spray bottle,spray_bottle_b,908,dark,far,none,seed202,bench_b2
+test_0248,reagent bottle,bottle_clear_d,449,dark,far,none,seed202,bench_b2
+test_0248,reagent bottle,bottle_dark_e,460,dark,far,none,seed202,bench_b2
+test_0248,plastic bottle,bleach_bottle_b,184,dark,far,none,seed202,bench_b2
+test_0248,beaker,beaker_b1,190,dark,far,none,seed202,bench_b2
+test_0248,reagent bottle,bottle_clear_b1,87,dark,far,none,seed202,bench_b2
+test_0249,microscope,microscope_b1,540,bright,far,box,seed202,bench_b2
+test_0249,microscope,microscope_b2,162,bright,far,box,seed202,bench_b2
+test_0249,desk lamp,lamp_b,298,bright,far,box,seed202,bench_b2
+test_0249,first aid kit,medical_box_b,529,bright,far,box,seed202,bench_b2
+test_0249,toolbox,toolbox_b,1414,bright,far,box,seed202,bench_b2
+test_0249,spray bottle,spray_bottle_b,908,bright,far,box,seed202,bench_b2
+test_0249,reagent bottle,bottle_clear_d,346,bright,far,box,seed202,bench_b2
+test_0249,reagent bottle,bottle_dark_e,460,bright,far,box,seed202,bench_b2
+test_0249,plastic bottle,bleach_bottle_b,184,bright,far,box,seed202,bench_b2
+test_0249,beaker,beaker_b1,190,bright,far,box,seed202,bench_b2
+test_0249,reagent bottle,bottle_clear_b1,87,bright,far,box,seed202,bench_b2
+test_0250,microscope,microscope_b1,540,dim,far,box,seed202,bench_b2
+test_0250,microscope,microscope_b2,162,dim,far,box,seed202,bench_b2
+test_0250,desk lamp,lamp_b,298,dim,far,box,seed202,bench_b2
+test_0250,first aid kit,medical_box_b,529,dim,far,box,seed202,bench_b2
+test_0250,toolbox,toolbox_b,1414,dim,far,box,seed202,bench_b2
+test_0250,spray bottle,spray_bottle_b,908,dim,far,box,seed202,bench_b2
+test_0250,reagent bottle,bottle_clear_d,346,dim,far,box,seed202,bench_b2
+test_0250,reagent bottle,bottle_dark_e,460,dim,far,box,seed202,bench_b2
+test_0250,plastic bottle,bleach_bottle_b,184,dim,far,box,seed202,bench_b2
+test_0250,beaker,beaker_b1,190,dim,far,box,seed202,bench_b2
+test_0250,reagent bottle,bottle_clear_b1,87,dim,far,box,seed202,bench_b2
+test_0251,microscope,microscope_b1,540,dark,far,box,seed202,bench_b2
+test_0251,microscope,microscope_b2,162,dark,far,box,seed202,bench_b2
+test_0251,desk lamp,lamp_b,298,dark,far,box,seed202,bench_b2
+test_0251,first aid kit,medical_box_b,529,dark,far,box,seed202,bench_b2
+test_0251,toolbox,toolbox_b,1414,dark,far,box,seed202,bench_b2
+test_0251,spray bottle,spray_bottle_b,908,dark,far,box,seed202,bench_b2
+test_0251,reagent bottle,bottle_clear_d,346,dark,far,box,seed202,bench_b2
+test_0251,reagent bottle,bottle_dark_e,460,dark,far,box,seed202,bench_b2
+test_0251,plastic bottle,bleach_bottle_b,184,dark,far,box,seed202,bench_b2
+test_0251,beaker,beaker_b1,190,dark,far,box,seed202,bench_b2
+test_0251,reagent bottle,bottle_clear_b1,87,dark,far,box,seed202,bench_b2
+test_0252,beaker,hood_beaker,3388,bright,near,none,seed202,fume_hood_a
+test_0252,reagent bottle,hood_bottle_clear,2570,bright,near,none,seed202,fume_hood_a
+test_0252,test tube rack,hood_tube_rack,4931,bright,near,none,seed202,fume_hood_a
+test_0253,beaker,hood_beaker,3388,dim,near,none,seed202,fume_hood_a
+test_0253,reagent bottle,hood_bottle_clear,2570,dim,near,none,seed202,fume_hood_a
+test_0253,test tube rack,hood_tube_rack,4931,dim,near,none,seed202,fume_hood_a
+test_0254,beaker,hood_beaker,3388,dark,near,none,seed202,fume_hood_a
+test_0254,reagent bottle,hood_bottle_clear,2570,dark,near,none,seed202,fume_hood_a
+test_0254,test tube rack,hood_tube_rack,4931,dark,near,none,seed202,fume_hood_a
+test_0255,beaker,hood_beaker,3388,bright,near,box,seed202,fume_hood_a
+test_0255,reagent bottle,hood_bottle_clear,2570,bright,near,box,seed202,fume_hood_a
+test_0255,test tube rack,hood_tube_rack,1436,bright,near,box,seed202,fume_hood_a
+test_0256,beaker,hood_beaker,3388,dim,near,box,seed202,fume_hood_a
+test_0256,reagent bottle,hood_bottle_clear,2570,dim,near,box,seed202,fume_hood_a
+test_0256,test tube rack,hood_tube_rack,1436,dim,near,box,seed202,fume_hood_a
+test_0257,beaker,hood_beaker,3388,dark,near,box,seed202,fume_hood_a
+test_0257,reagent bottle,hood_bottle_clear,2570,dark,near,box,seed202,fume_hood_a
+test_0257,test tube rack,hood_tube_rack,1436,dark,near,box,seed202,fume_hood_a
+test_0258,beaker,hood_beaker,1282,bright,mid,none,seed202,fume_hood_a
+test_0258,reagent bottle,hood_bottle_clear,1028,bright,mid,none,seed202,fume_hood_a
+test_0258,test tube rack,hood_tube_rack,1704,bright,mid,none,seed202,fume_hood_a
+test_0259,beaker,hood_beaker,1282,dim,mid,none,seed202,fume_hood_a
+test_0259,reagent bottle,hood_bottle_clear,1028,dim,mid,none,seed202,fume_hood_a
+test_0259,test tube rack,hood_tube_rack,1704,dim,mid,none,seed202,fume_hood_a
+test_0260,beaker,hood_beaker,1282,dark,mid,none,seed202,fume_hood_a
+test_0260,reagent bottle,hood_bottle_clear,1028,dark,mid,none,seed202,fume_hood_a
+test_0260,test tube rack,hood_tube_rack,1704,dark,mid,none,seed202,fume_hood_a
+test_0261,beaker,hood_beaker,1282,bright,mid,box,seed202,fume_hood_a
+test_0261,reagent bottle,hood_bottle_clear,1028,bright,mid,box,seed202,fume_hood_a
+test_0261,test tube rack,hood_tube_rack,693,bright,mid,box,seed202,fume_hood_a
+test_0262,beaker,hood_beaker,1282,dim,mid,box,seed202,fume_hood_a
+test_0262,reagent bottle,hood_bottle_clear,1028,dim,mid,box,seed202,fume_hood_a
+test_0262,test tube rack,hood_tube_rack,693,dim,mid,box,seed202,fume_hood_a
+test_0263,beaker,hood_beaker,1282,dark,mid,box,seed202,fume_hood_a
+test_0263,reagent bottle,hood_bottle_clear,1028,dark,mid,box,seed202,fume_hood_a
+test_0263,test tube rack,hood_tube_rack,693,dark,mid,box,seed202,fume_hood_a
+test_0264,beaker,hood_beaker,547,bright,far,none,seed202,fume_hood_a
+test_0264,reagent bottle,hood_bottle_clear,455,bright,far,none,seed202,fume_hood_a
+test_0264,test tube rack,hood_tube_rack,701,bright,far,none,seed202,fume_hood_a
+test_0265,beaker,hood_beaker,547,dim,far,none,seed202,fume_hood_a
+test_0265,reagent bottle,hood_bottle_clear,455,dim,far,none,seed202,fume_hood_a
+test_0265,test tube rack,hood_tube_rack,701,dim,far,none,seed202,fume_hood_a
+test_0266,beaker,hood_beaker,547,dark,far,none,seed202,fume_hood_a
+test_0266,reagent bottle,hood_bottle_clear,455,dark,far,none,seed202,fume_hood_a
+test_0266,test tube rack,hood_tube_rack,701,dark,far,none,seed202,fume_hood_a
+test_0267,beaker,hood_beaker,547,bright,far,box,seed202,fume_hood_a
+test_0267,reagent bottle,hood_bottle_clear,455,bright,far,box,seed202,fume_hood_a
+test_0267,test tube rack,hood_tube_rack,328,bright,far,box,seed202,fume_hood_a
+test_0268,beaker,hood_beaker,547,dim,far,box,seed202,fume_hood_a
+test_0268,reagent bottle,hood_bottle_clear,455,dim,far,box,seed202,fume_hood_a
+test_0268,test tube rack,hood_tube_rack,328,dim,far,box,seed202,fume_hood_a
+test_0269,beaker,hood_beaker,547,dark,far,box,seed202,fume_hood_a
+test_0269,reagent bottle,hood_bottle_clear,455,dark,far,box,seed202,fume_hood_a
+test_0269,test tube rack,hood_tube_rack,328,dark,far,box,seed202,fume_hood_a

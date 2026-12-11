@@ -1,0 +1,45 @@
+{
+ "id": "sofa_02",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/sofa_02",
+ "bbox_min": [
+  -0.903316,
+  -0.340053,
+  0.000206
+ ],
+ "bbox_max": [
+  0.903851,
+  0.477698,
+  0.709695
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "sofa_02_Seat",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "sofa_02",
+   "faces": 384
+  },
+  {
+   "name": "part_1",
+   "node": "sofa_02_Base",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "sofa_02",
+   "faces": 2344
+  }
+ ]
+}

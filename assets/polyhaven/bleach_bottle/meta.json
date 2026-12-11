@@ -1,0 +1,31 @@
+{
+ "id": "bleach_bottle",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/bleach_bottle",
+ "bbox_min": [
+  -0.044196,
+  -0.030605,
+  0.0
+ ],
+ "bbox_max": [
+  0.044196,
+  0.030605,
+  0.293739
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "bleach_bottle",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "bleach_bottle",
+   "faces": 4052
+  }
+ ]
+}

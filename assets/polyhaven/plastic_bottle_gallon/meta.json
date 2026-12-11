@@ -1,0 +1,31 @@
+{
+ "id": "plastic_bottle_gallon",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/plastic_bottle_gallon",
+ "bbox_min": [
+  -0.08785,
+  -0.061307,
+  -0.000125
+ ],
+ "bbox_max": [
+  0.07843,
+  0.065044,
+  0.274368
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "plastic_bottle_gallon",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "plastic_bottle_gallon",
+   "faces": 13728
+  }
+ ]
+}

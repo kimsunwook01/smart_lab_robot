@@ -1,0 +1,45 @@
+{
+ "id": "power_box_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/power_box_01",
+ "bbox_min": [
+  -0.286317,
+  -0.351504,
+  -0.251571
+ ],
+ "bbox_max": [
+  0.175007,
+  0.047481,
+  0.251571
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "power_box_01_box",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "power_box_01",
+   "faces": 19856
+  },
+  {
+   "name": "part_1",
+   "node": "power_box_01_door",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "power_box_01",
+   "faces": 1416
+  }
+ ]
+}

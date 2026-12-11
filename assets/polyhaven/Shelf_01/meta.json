@@ -1,0 +1,31 @@
+{
+ "id": "Shelf_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/Shelf_01",
+ "bbox_min": [
+  -0.501722,
+  -0.256979,
+  0.0
+ ],
+ "bbox_max": [
+  0.501722,
+  0.0,
+  2.08031
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "Shelf_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "shelf_01",
+   "faces": 182
+  }
+ ]
+}

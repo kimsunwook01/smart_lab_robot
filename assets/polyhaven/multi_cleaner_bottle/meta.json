@@ -1,0 +1,45 @@
+{
+ "id": "multi_cleaner_bottle",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/multi_cleaner_bottle",
+ "bbox_min": [
+  -0.044236,
+  -0.044886,
+  -0.0
+ ],
+ "bbox_max": [
+  0.044236,
+  0.044865,
+  0.228563
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "multi_cleaner_bottle_sticker",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "multi_cleaner_bottle",
+   "faces": 1380
+  },
+  {
+   "name": "part_1",
+   "node": "multi_cleaner_bottle",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "multi_cleaner_bottle",
+   "faces": 5412
+  }
+ ]
+}

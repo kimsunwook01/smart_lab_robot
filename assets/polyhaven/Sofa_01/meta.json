@@ -1,0 +1,31 @@
+{
+ "id": "Sofa_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/Sofa_01",
+ "bbox_min": [
+  -0.778112,
+  -0.296811,
+  -0.000587
+ ],
+ "bbox_max": [
+  0.793356,
+  0.361204,
+  0.795928
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "Sofa_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "sofa_01",
+   "faces": 4101
+  }
+ ]
+}

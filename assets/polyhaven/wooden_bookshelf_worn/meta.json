@@ -1,0 +1,31 @@
+{
+ "id": "wooden_bookshelf_worn",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+ "bbox_min": [
+  -0.686976,
+  -0.290651,
+  0.0
+ ],
+ "bbox_max": [
+  0.686976,
+  0.290651,
+  2.063442
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "wooden_bookshelf_worn",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "wooden_bookshelf_worn",
+   "faces": 10106
+  }
+ ]
+}

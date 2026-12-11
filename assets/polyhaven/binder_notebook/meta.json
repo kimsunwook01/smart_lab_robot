@@ -1,0 +1,45 @@
+{
+ "id": "binder_notebook",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/binder_notebook",
+ "bbox_min": [
+  -0.156812,
+  -0.100344,
+  -0.002095
+ ],
+ "bbox_max": [
+  0.427217,
+  0.099614,
+  0.023195
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "binder_notebook_closed",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "binder_notebook",
+   "faces": 9056
+  },
+  {
+   "name": "part_1",
+   "node": "binder_notebook",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "binder_notebook",
+   "faces": 9021
+  }
+ ]
+}

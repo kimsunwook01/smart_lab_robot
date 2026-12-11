@@ -1,0 +1,31 @@
+{
+ "id": "side_table_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/side_table_01",
+ "bbox_min": [
+  -0.275,
+  -0.225,
+  -0.002356
+ ],
+ "bbox_max": [
+  0.275,
+  0.225,
+  0.548306
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "side_table_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "side_table_01",
+   "faces": 2756
+  }
+ ]
+}

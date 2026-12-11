@@ -1,0 +1,59 @@
+{
+ "id": "wooden_crate_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/wooden_crate_01",
+ "bbox_min": [
+  -0.412636,
+  -0.212814,
+  -0.007933
+ ],
+ "bbox_max": [
+  0.412636,
+  0.19614,
+  0.341685
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "wooden_crate_01_latch",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "wooden_crate_01",
+   "faces": 376
+  },
+  {
+   "name": "part_1",
+   "node": "wooden_crate_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "wooden_crate_01",
+   "faces": 5508
+  },
+  {
+   "name": "part_2",
+   "node": "wooden_crate_01_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "wooden_crate_01",
+   "faces": 692
+  }
+ ]
+}

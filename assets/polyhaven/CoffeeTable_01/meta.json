@@ -1,0 +1,31 @@
+{
+ "id": "CoffeeTable_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/CoffeeTable_01",
+ "bbox_min": [
+  -0.770003,
+  -0.486423,
+  0.001926
+ ],
+ "bbox_max": [
+  0.770008,
+  0.486424,
+  0.525163
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "CoffeeTable_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "coffeetable_01",
+   "faces": 10404
+  }
+ ]
+}

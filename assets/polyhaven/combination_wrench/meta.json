@@ -1,0 +1,31 @@
+{
+ "id": "combination_wrench",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/combination_wrench",
+ "bbox_min": [
+  -0.028493,
+  -0.161433,
+  -0.005943
+ ],
+ "bbox_max": [
+  0.028088,
+  0.175551,
+  0.01557
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "combination_wrench",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "combination_wrench",
+   "faces": 1986
+  }
+ ]
+}

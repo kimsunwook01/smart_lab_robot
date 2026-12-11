@@ -1,0 +1,31 @@
+{
+ "id": "cardboard_box_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/cardboard_box_01",
+ "bbox_min": [
+  -0.192506,
+  -0.290787,
+  -0.006756
+ ],
+ "bbox_max": [
+  0.194518,
+  0.225084,
+  0.335044
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "cardboard_box_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "cardboard_box_01",
+   "faces": 16952
+  }
+ ]
+}

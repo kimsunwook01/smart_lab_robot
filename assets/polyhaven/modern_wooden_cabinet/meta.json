@@ -1,0 +1,59 @@
+{
+ "id": "modern_wooden_cabinet",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/modern_wooden_cabinet",
+ "bbox_min": [
+  -1.22,
+  -0.25,
+  1.7e-05
+ ],
+ "bbox_max": [
+  1.22,
+  0.27,
+  0.680159
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "modern_wooden_cabinet_door_r",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "modern_wooden_cabinet",
+   "faces": 3288
+  },
+  {
+   "name": "part_1",
+   "node": "modern_wooden_cabinet_door_l",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "modern_wooden_cabinet",
+   "faces": 3288
+  },
+  {
+   "name": "part_2",
+   "node": "modern_wooden_cabinet_body",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "modern_wooden_cabinet",
+   "faces": 18400
+  }
+ ]
+}

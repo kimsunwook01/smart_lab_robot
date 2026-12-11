@@ -1,0 +1,87 @@
+{
+ "id": "medical_box",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/medical_box",
+ "bbox_min": [
+  -0.262741,
+  -0.177917,
+  -0.0
+ ],
+ "bbox_max": [
+  0.262741,
+  0.172252,
+  0.097512
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "medical_box_handle",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "medical_box",
+   "faces": 216
+  },
+  {
+   "name": "part_1",
+   "node": "medical_box",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "medical_box",
+   "faces": 1290
+  },
+  {
+   "name": "part_2",
+   "node": "medical_box_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "medical_box",
+   "faces": 940
+  },
+  {
+   "name": "part_3",
+   "node": "medical_box_latch_rings",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "medical_box",
+   "faces": 432
+  },
+  {
+   "name": "part_4",
+   "node": "medical_box_latch",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "medical_box",
+   "faces": 840
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "metal_trash_can",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/metal_trash_can",
+ "bbox_min": [
+  -0.952688,
+  -0.278145,
+  6.2e-05
+ ],
+ "bbox_max": [
+  0.825322,
+  0.278145,
+  0.906231
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "metal_trash_can_rust_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can_rust",
+   "faces": 1708
+  },
+  {
+   "name": "part_1",
+   "node": "metal_trash_can_rust_handle_right",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can_rust",
+   "faces": 448
+  },
+  {
+   "name": "part_2",
+   "node": "metal_trash_can_rust_handle_left",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can_rust",
+   "faces": 448
+  },
+  {
+   "name": "part_3",
+   "node": "metal_trash_can_rust",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can_rust",
+   "faces": 4928
+  },
+  {
+   "name": "part_4",
+   "node": "metal_trash_can_handle_right",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can",
+   "faces": 416
+  },
+  {
+   "name": "part_5",
+   "node": "metal_trash_can",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can",
+   "faces": 4048
+  },
+  {
+   "name": "part_6",
+   "node": "metal_trash_can_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can",
+   "faces": 1548
+  },
+  {
+   "name": "part_7",
+   "node": "metal_trash_can_handle_left",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_trash_can",
+   "faces": 416
+  }
+ ]
+}

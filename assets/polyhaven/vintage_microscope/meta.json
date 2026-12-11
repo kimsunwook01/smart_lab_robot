@@ -1,0 +1,143 @@
+{
+ "id": "vintage_microscope",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/vintage_microscope",
+ "bbox_min": [
+  -0.054772,
+  -0.098252,
+  -0.0
+ ],
+ "bbox_max": [
+  0.052027,
+  0.083623,
+  0.399553
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "vintage_microscope_revolver",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 4144
+  },
+  {
+   "name": "part_1",
+   "node": "vintage_microscope_adjustment",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 3408
+  },
+  {
+   "name": "part_2",
+   "node": "vintage_microscope_eye_piece",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 3092
+  },
+  {
+   "name": "part_3",
+   "node": "vintage_microscope_mirror_base_91b027",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 320
+  },
+  {
+   "name": "part_4",
+   "node": "vintage_microscope_mirror_base_4ee6af",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "vintage_microscope_glass",
+   "faces": 320
+  },
+  {
+   "name": "part_5",
+   "node": "vintage_microscope_base",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 1122
+  },
+  {
+   "name": "part_6",
+   "node": "vintage_microscope_rack_mount_support",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 6621
+  },
+  {
+   "name": "part_7",
+   "node": "vintage_microscope_condenser",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 1036
+  },
+  {
+   "name": "part_8",
+   "node": "vintage_microscope_mirror_arm",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "vintage_microscope",
+   "faces": 568
+  }
+ ]
+}

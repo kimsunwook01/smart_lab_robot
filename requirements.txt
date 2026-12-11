@@ -1,0 +1,49 @@
+# smart_lab_robot — tested environment (Python 3.10.12, Ubuntu 22.04, RTX 5090 / sm_120 -> CUDA 12.8 PyTorch build).
+# This is the exact package set the project was developed and executed with (a superset: the course packages
+# lerobot/libero/robosuite are installed in the shared "Robot_Vision" venv but are not imported by this project).
+# Install: python -m pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Deep learning (lerobot 0.4.3 requires torch<2.8)
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+transformers==4.57.6
+huggingface-hub==0.35.3
+onnxruntime==1.23.2
+
+# Week10 VLA
+lerobot[smolvla,libero]==0.4.3
+hf-libero==0.1.5
+robosuite==1.4.0
+
+# Simulation / viewer
+mujoco==3.5.0
+mujoco-python-viewer==0.1.4
+glfw==2.11.0
+
+# Scientific / vision (lerobot requires opencv-python-headless<4.13)
+numpy==2.2.6
+scipy==1.15.3
+opencv-python-headless==4.12.0.88
+opencv-python==4.12.0.88  # pulled in by robosuite/libero; keep same version as headless so cv2 is consistent
+pillow==12.3.0
+matplotlib==3.10.9
+imageio==2.38.0
+imageio-ffmpeg==0.8.0
+pyyaml==6.0.3
+tqdm==4.70.1
+
+# Jupyter
+notebook==7.6.4
+ipykernel==7.3.0
+ipython==8.39.0
+ipywidgets==8.1.9
+
+# Vision models / tools added for this project
+ultralytics==8.4.231
+clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40
+ftfy==6.3.1
+trimesh==5.2.3
+ipympl==0.10.0
+nbclient==0.11.0
+pandas==2.3.3

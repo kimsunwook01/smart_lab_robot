@@ -1,0 +1,31 @@
+{
+ "id": "WetFloorSign_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/WetFloorSign_01",
+ "bbox_min": [
+  -0.150027,
+  -0.16525,
+  0.002169
+ ],
+ "bbox_max": [
+  0.150027,
+  0.193259,
+  0.631713
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "WetFloorSign_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "wetfloorsign_01",
+   "faces": 228
+  }
+ ]
+}

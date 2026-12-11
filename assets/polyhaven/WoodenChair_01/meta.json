@@ -1,0 +1,31 @@
+{
+ "id": "WoodenChair_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/WoodenChair_01",
+ "bbox_min": [
+  -0.344086,
+  -0.291313,
+  -0.001367
+ ],
+ "bbox_max": [
+  0.344086,
+  0.367149,
+  2.272148
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "WoodenChair_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "woodenchair_01",
+   "faces": 19992
+  }
+ ]
+}

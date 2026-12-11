@@ -1,0 +1,31 @@
+{
+ "id": "ceramic_vase_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/ceramic_vase_01",
+ "bbox_min": [
+  -0.101817,
+  -0.101818,
+  0.001209
+ ],
+ "bbox_max": [
+  0.101817,
+  0.101818,
+  0.401477
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "ceramic_vase_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "ceramic_vase_01",
+   "faces": 10296
+  }
+ ]
+}

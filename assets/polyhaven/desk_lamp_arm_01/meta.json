@@ -1,0 +1,45 @@
+{
+ "id": "desk_lamp_arm_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+ "bbox_min": [
+  -0.118473,
+  -0.317235,
+  -0.087994
+ ],
+ "bbox_max": [
+  0.083256,
+  0.296638,
+  0.804617
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "desk_lamp_arm_01_e36cad",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "desk_lamp_arm_01",
+   "faces": 22598
+  },
+  {
+   "name": "part_1",
+   "node": "desk_lamp_arm_01_a62d73",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "desk_lamp_arm_01_light",
+   "faces": 1504
+  }
+ ]
+}

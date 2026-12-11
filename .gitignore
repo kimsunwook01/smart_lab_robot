@@ -1,0 +1,19 @@
+# ---- course material / planning documents (not published)
+로봇비전_과제안내문.pdf
+PROJECT_PLAN.md
+figures/
+
+# ---- large or re-downloadable / re-generatable files (GitHub: 100 MB per file limit)
+weights/*
+!weights/yoloe_lab_best.pt
+assets/polyhaven_src/
+datasets/lab_seg/
+datasets/vla_demos/data/
+datasets/vla_demos/images/
+runs/yoloe_lab/weights/
+runs/smolvla_rby1/checkpoints/
+
+# ---- Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

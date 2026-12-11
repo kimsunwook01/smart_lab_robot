@@ -1,0 +1,117 @@
+{
+    "codebase_version": "v3.0",
+    "robot_type": "rby1a",
+    "total_episodes": 50,
+    "total_frames": 6659,
+    "total_tasks": 1,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 200,
+    "fps": 10,
+    "splits": {
+        "train": "0:50"
+    },
+    "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": null,
+    "features": {
+        "observation.images.head": {
+            "dtype": "image",
+            "shape": [
+                240,
+                320,
+                3
+            ],
+            "names": [
+                "height",
+                "width",
+                "channels"
+            ]
+        },
+        "observation.images.wrist": {
+            "dtype": "image",
+            "shape": [
+                240,
+                320,
+                3
+            ],
+            "names": [
+                "height",
+                "width",
+                "channels"
+            ]
+        },
+        "observation.state": {
+            "dtype": "float32",
+            "shape": [
+                11
+            ],
+            "names": [
+                "torso_1",
+                "torso_2",
+                "torso_3",
+                "right_arm_0",
+                "right_arm_1",
+                "right_arm_2",
+                "right_arm_3",
+                "right_arm_4",
+                "right_arm_5",
+                "right_arm_6",
+                "gripper_finger_r1"
+            ]
+        },
+        "action": {
+            "dtype": "float32",
+            "shape": [
+                11
+            ],
+            "names": [
+                "link2_act",
+                "link3_act",
+                "link4_act",
+                "right_arm_1_act",
+                "right_arm_2_act",
+                "right_arm_3_act",
+                "right_arm_4_act",
+                "right_arm_5_act",
+                "right_arm_6_act",
+                "right_arm_7_act",
+                "right_finger_act"
+            ]
+        },
+        "timestamp": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "frame_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "episode_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "task_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        }
+    }
+}

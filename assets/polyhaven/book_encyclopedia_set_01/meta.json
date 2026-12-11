@@ -1,0 +1,577 @@
+{
+ "id": "book_encyclopedia_set_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+ "bbox_min": [
+  -0.019316,
+  -0.100992,
+  0.0
+ ],
+ "bbox_max": [
+  0.531981,
+  0.06207,
+  0.237418
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "book_encyclopedia_set_01_book20_a9563c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_1",
+   "node": "book_encyclopedia_set_01_book20_d56e79",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_2",
+   "node": "book_encyclopedia_set_01_book19_22b8cb",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_3",
+   "node": "book_encyclopedia_set_01_book19_8c0f2f",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_4",
+   "node": "book_encyclopedia_set_01_book18_37ac81",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_5",
+   "node": "book_encyclopedia_set_01_book18_dc1399",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_6",
+   "node": "book_encyclopedia_set_01_book17_59eb75",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_7",
+   "node": "book_encyclopedia_set_01_book17_6493cd",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_8",
+   "node": "book_encyclopedia_set_01_book16_52a1e4",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_9",
+   "node": "book_encyclopedia_set_01_book16_2f37f1",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_10",
+   "node": "book_encyclopedia_set_01_book15_f2a665",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_11",
+   "node": "book_encyclopedia_set_01_book15_94ef6b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_12",
+   "node": "book_encyclopedia_set_01_book14_2fd59d",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_13",
+   "node": "book_encyclopedia_set_01_book14_7b8e90",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_14",
+   "node": "book_encyclopedia_set_01_book13_67b9fe",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_15",
+   "node": "book_encyclopedia_set_01_book13_66af73",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_16",
+   "node": "book_encyclopedia_set_01_book12_09d18c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_17",
+   "node": "book_encyclopedia_set_01_book12_543028",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_18",
+   "node": "book_encyclopedia_set_01_book11_f38807",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_19",
+   "node": "book_encyclopedia_set_01_book11_2c1437",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_20",
+   "node": "book_encyclopedia_set_01_book10_0c57f8",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_21",
+   "node": "book_encyclopedia_set_01_book10_339a37",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_22",
+   "node": "book_encyclopedia_set_01_book09_97efac",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_23",
+   "node": "book_encyclopedia_set_01_book09_e15912",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_24",
+   "node": "book_encyclopedia_set_01_book08_891602",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_25",
+   "node": "book_encyclopedia_set_01_book08_d00b3a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_26",
+   "node": "book_encyclopedia_set_01_book07_bee5fc",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_27",
+   "node": "book_encyclopedia_set_01_book07_6f847c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_28",
+   "node": "book_encyclopedia_set_01_book06_095c6e",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_29",
+   "node": "book_encyclopedia_set_01_book06_d402f8",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_30",
+   "node": "book_encyclopedia_set_01_book05_102d91",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2258
+  },
+  {
+   "name": "part_31",
+   "node": "book_encyclopedia_set_01_book05_6c3694",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_32",
+   "node": "book_encyclopedia_set_01_book04_ea2601",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_33",
+   "node": "book_encyclopedia_set_01_book04_f98451",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_34",
+   "node": "book_encyclopedia_set_01_book03_115fb3",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_35",
+   "node": "book_encyclopedia_set_01_book03_32e992",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_36",
+   "node": "book_encyclopedia_set_01_book02_5089fc",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_37",
+   "node": "book_encyclopedia_set_01_book02_11aa06",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1104
+  },
+  {
+   "name": "part_38",
+   "node": "book_encyclopedia_set_01_book01_762cd7",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_cover",
+   "faces": 2260
+  },
+  {
+   "name": "part_39",
+   "node": "book_encyclopedia_set_01_book01_912979",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "book_encyclopedia_set_01_paper",
+   "faces": 1132
+  }
+ ]
+}

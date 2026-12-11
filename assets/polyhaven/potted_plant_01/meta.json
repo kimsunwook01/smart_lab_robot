@@ -1,0 +1,73 @@
+{
+ "id": "potted_plant_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/potted_plant_01",
+ "bbox_min": [
+  -0.338368,
+  -0.269886,
+  -0.013707
+ ],
+ "bbox_max": [
+  0.249019,
+  0.363679,
+  1.336457
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "potted_plant_01_leaves",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "potted_plant_01_leaves",
+   "faces": 106900
+  },
+  {
+   "name": "part_1",
+   "node": "potted_plant_01_pot",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "potted_plant_01_pot",
+   "faces": 5440
+  },
+  {
+   "name": "part_2",
+   "node": "potted_plant_01_pebbles",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "potted_plant_01_pot",
+   "faces": 56878
+  },
+  {
+   "name": "part_3",
+   "node": "potted_plant_01_stem",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "potted_plant_01_pot",
+   "faces": 7008
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SchoolDesk_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/SchoolDesk_01",
+ "bbox_min": [
+  -0.355888,
+  -0.268341,
+  -0.000479
+ ],
+ "bbox_max": [
+  0.355888,
+  0.277627,
+  0.882151
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "SchoolDesk_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "schooldesk_01",
+   "faces": 4162
+  }
+ ]
+}

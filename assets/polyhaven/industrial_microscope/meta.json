@@ -1,0 +1,45 @@
+{
+ "id": "industrial_microscope",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/industrial_microscope",
+ "bbox_min": [
+  -0.093764,
+  -0.166605,
+  -0.001622
+ ],
+ "bbox_max": [
+  0.120771,
+  0.331485,
+  0.460122
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "industrial_microscope",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "industrial_microscope",
+   "faces": 14568
+  },
+  {
+   "name": "part_1",
+   "node": "industrial_microscope_cable",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "industrial_microscope",
+   "faces": 2030
+  }
+ ]
+}

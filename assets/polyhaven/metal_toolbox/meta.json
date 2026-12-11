@@ -1,0 +1,101 @@
+{
+ "id": "metal_toolbox",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/metal_toolbox",
+ "bbox_min": [
+  -0.20001,
+  -0.113804,
+  0.0
+ ],
+ "bbox_max": [
+  0.2,
+  0.156729,
+  0.304724
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "metal_toolbox_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_toolbox",
+   "faces": 6051
+  },
+  {
+   "name": "part_1",
+   "node": "metal_toolbox_handle_latch_r",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_toolbox",
+   "faces": 192
+  },
+  {
+   "name": "part_2",
+   "node": "metal_toolbox_handle_latch_l",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_toolbox",
+   "faces": 192
+  },
+  {
+   "name": "part_3",
+   "node": "metal_toolbox_handle",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_toolbox",
+   "faces": 3682
+  },
+  {
+   "name": "part_4",
+   "node": "metal_toolbox_tray",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_toolbox",
+   "faces": 136
+  },
+  {
+   "name": "part_5",
+   "node": "metal_toolbox",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_toolbox",
+   "faces": 3975
+  }
+ ]
+}

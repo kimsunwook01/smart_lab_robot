@@ -1,0 +1,1118 @@
+<mujoco model="smart_lab_rby1">
+  <compiler angle="radian" autolimits="true" eulerseq="xyz" meshdir="../assets" texturedir="../assets"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10" iterations="30"/>
+  <size memory="200M"/>
+  <visual>
+    <global offwidth="1920" offheight="1080" fovy="50"/>
+    <headlight ambient="0.38 0.38 0.38" diffuse="0.2 0.2 0.2" specular="0 0 0"/>
+    <quality shadowsize="4096" offsamples="8"/>
+    <map znear="0.01" zfar="60" haze="0.1"/>
+    <rgba haze="0.9 0.92 0.95 1"/>
+  </visual>
+  <include file="rby1a.xml"/>
+  <asset>
+    <texture name="floor_lobby" type="2d" file="textures/white_marble_floor.png"/>
+    <texture name="floor_corridor" type="2d" file="textures/light-gray-floor-tile.png"/>
+    <texture name="floor_lab_a" type="2d" file="textures/grigia_caldera_porcelain_floor.png"/>
+    <texture name="floor_lab_b" type="2d" file="textures/grigia_caldera_porcelain_floor.png"/>
+    <texture name="wall_tex" type="2d" file="textures/smooth_light_gray_plaster.png"/>
+    <texture name="wall_lab_tex" type="2d" file="textures/white_wall.png"/>
+    <texture name="wood_tex" type="2d" file="textures/seamless_wood_planks_floor.png"/>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1="0.92 0.93 0.95" rgb2="0.75 0.77 0.8" width="256" height="256"/>
+    <material name="floor_lobby" texture="floor_lobby" texrepeat="1.5 1.5" texuniform="true" reflectance="0.15"/>
+    <material name="floor_corridor" texture="floor_corridor" texrepeat="1.2 1.2" texuniform="true" reflectance="0.05"/>
+    <material name="floor_lab_a" texture="floor_lab_a" texrepeat="1 1" texuniform="true" rgba="0.85 0.9 0.95 1"/>
+    <material name="floor_lab_b" texture="floor_lab_b" texrepeat="1 1" texuniform="true" rgba="1 0.96 0.9 1"/>
+    <material name="wall" texture="wall_tex" texrepeat="2 2" texuniform="true" rgba="0.95 0.95 0.95 1"/>
+    <material name="wall_lab" texture="wall_lab_tex" texrepeat="2 2" texuniform="true"/>
+    <material name="door" texture="wood_tex" texrepeat="1 1" rgba="0.75 0.6 0.45 1"/>
+    <material name="glass" rgba="0.75 0.85 0.9 0.25" specular="0.9" shininess="0.9"/>
+    <material name="steel" rgba="0.7 0.72 0.75 1" specular="0.9" shininess="0.8"/>
+    <material name="cabinet_white" rgba="0.92 0.93 0.94 1" specular="0.3"/>
+    <material name="epoxy" rgba="0.15 0.16 0.18 1" specular="0.5"/>
+    <material name="charge_pad" rgba="0.15 0.55 0.85 1"/>
+    <material name="sign_a" rgba="0.2 0.45 0.75 1"/>
+    <material name="sign_b" rgba="0.85 0.55 0.2 1"/>
+    <mesh name="metal_office_desk__part_0" file="polyhaven/metal_office_desk/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_0" type="2d" file="polyhaven/metal_office_desk/part_0.png"/>
+    <material name="m_metal_office_desk__part_0" texture="t_metal_office_desk__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_1" file="polyhaven/metal_office_desk/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_1" type="2d" file="polyhaven/metal_office_desk/part_1.png"/>
+    <material name="m_metal_office_desk__part_1" texture="t_metal_office_desk__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_2" file="polyhaven/metal_office_desk/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_2" type="2d" file="polyhaven/metal_office_desk/part_2.png"/>
+    <material name="m_metal_office_desk__part_2" texture="t_metal_office_desk__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_3" file="polyhaven/metal_office_desk/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_3" type="2d" file="polyhaven/metal_office_desk/part_3.png"/>
+    <material name="m_metal_office_desk__part_3" texture="t_metal_office_desk__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_4" file="polyhaven/metal_office_desk/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_4" type="2d" file="polyhaven/metal_office_desk/part_4.png"/>
+    <material name="m_metal_office_desk__part_4" texture="t_metal_office_desk__part_4" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_5" file="polyhaven/metal_office_desk/part_5.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_5" type="2d" file="polyhaven/metal_office_desk/part_5.png"/>
+    <material name="m_metal_office_desk__part_5" texture="t_metal_office_desk__part_5" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_6" file="polyhaven/metal_office_desk/part_6.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_6" type="2d" file="polyhaven/metal_office_desk/part_6.png"/>
+    <material name="m_metal_office_desk__part_6" texture="t_metal_office_desk__part_6" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_7" file="polyhaven/metal_office_desk/part_7.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_7" type="2d" file="polyhaven/metal_office_desk/part_7.png"/>
+    <material name="m_metal_office_desk__part_7" texture="t_metal_office_desk__part_7" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_office_desk__part_8" file="polyhaven/metal_office_desk/part_8.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_office_desk__part_8" type="2d" file="polyhaven/metal_office_desk/part_8.png"/>
+    <material name="m_metal_office_desk__part_8" texture="t_metal_office_desk__part_8" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="drawer_cabinet__part_0" file="polyhaven/drawer_cabinet/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_drawer_cabinet__part_0" type="2d" file="polyhaven/drawer_cabinet/part_0.png"/>
+    <material name="m_drawer_cabinet__part_0" texture="t_drawer_cabinet__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="drawer_cabinet__part_1" file="polyhaven/drawer_cabinet/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_drawer_cabinet__part_1" type="2d" file="polyhaven/drawer_cabinet/part_1.png"/>
+    <material name="m_drawer_cabinet__part_1" texture="t_drawer_cabinet__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="drawer_cabinet__part_2" file="polyhaven/drawer_cabinet/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_drawer_cabinet__part_2" type="2d" file="polyhaven/drawer_cabinet/part_2.png"/>
+    <material name="m_drawer_cabinet__part_2" texture="t_drawer_cabinet__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="drawer_cabinet__part_3" file="polyhaven/drawer_cabinet/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_drawer_cabinet__part_3" type="2d" file="polyhaven/drawer_cabinet/part_3.png"/>
+    <material name="m_drawer_cabinet__part_3" texture="t_drawer_cabinet__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="drawer_cabinet__part_4" file="polyhaven/drawer_cabinet/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_drawer_cabinet__part_4" type="2d" file="polyhaven/drawer_cabinet/part_4.png"/>
+    <material name="m_drawer_cabinet__part_4" texture="t_drawer_cabinet__part_4" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="Shelf_01__part_0" file="polyhaven/Shelf_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_Shelf_01__part_0" type="2d" file="polyhaven/Shelf_01/part_0.png"/>
+    <material name="m_Shelf_01__part_0" texture="t_Shelf_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_37_s160" file="polyhaven/chemistry_set/part_37.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_37_s160" type="2d" file="polyhaven/chemistry_set/part_37.png"/>
+    <material name="m_chemistry_set__part_37_s160" texture="t_chemistry_set__part_37_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_38_s160" file="polyhaven/chemistry_set/part_38.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_38_s160" type="2d" file="polyhaven/chemistry_set/part_38.png"/>
+    <material name="m_chemistry_set__part_38_s160" texture="t_chemistry_set__part_38_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_31_s160" file="polyhaven/chemistry_set/part_31.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_31_s160" type="2d" file="polyhaven/chemistry_set/part_31.png"/>
+    <material name="m_chemistry_set__part_31_s160" texture="t_chemistry_set__part_31_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_32_s160" file="polyhaven/chemistry_set/part_32.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_32_s160" type="2d" file="polyhaven/chemistry_set/part_32.png"/>
+    <material name="m_chemistry_set__part_32_s160" texture="t_chemistry_set__part_32_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_23_s160" file="polyhaven/chemistry_set/part_23.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_23_s160" type="2d" file="polyhaven/chemistry_set/part_23.png"/>
+    <material name="m_chemistry_set__part_23_s160" texture="t_chemistry_set__part_23_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_24_s160" file="polyhaven/chemistry_set/part_24.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_24_s160" type="2d" file="polyhaven/chemistry_set/part_24.png"/>
+    <material name="m_chemistry_set__part_24_s160" texture="t_chemistry_set__part_24_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_25_s160" file="polyhaven/chemistry_set/part_25.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_25_s160" type="2d" file="polyhaven/chemistry_set/part_25.png"/>
+    <material name="m_chemistry_set__part_25_s160" texture="t_chemistry_set__part_25_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_26_s160" file="polyhaven/chemistry_set/part_26.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_26_s160" type="2d" file="polyhaven/chemistry_set/part_26.png"/>
+    <material name="m_chemistry_set__part_26_s160" texture="t_chemistry_set__part_26_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_51_s160" file="polyhaven/chemistry_set/part_51.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_51_s160" type="2d" file="polyhaven/chemistry_set/part_51.png"/>
+    <material name="m_chemistry_set__part_51_s160" texture="t_chemistry_set__part_51_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_50_s160" file="polyhaven/chemistry_set/part_50.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_50_s160" type="2d" file="polyhaven/chemistry_set/part_50.png"/>
+    <material name="m_chemistry_set__part_50_s160" texture="t_chemistry_set__part_50_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_0_s160" file="polyhaven/chemistry_set/part_0.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_0_s160" type="2d" file="polyhaven/chemistry_set/part_0.png"/>
+    <material name="m_chemistry_set__part_0_s160" texture="t_chemistry_set__part_0_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_2_s160" file="polyhaven/chemistry_set/part_2.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_2_s160" type="2d" file="polyhaven/chemistry_set/part_2.png"/>
+    <material name="m_chemistry_set__part_2_s160" texture="t_chemistry_set__part_2_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="bleach_bottle__part_0" file="polyhaven/bleach_bottle/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_bleach_bottle__part_0" type="2d" file="polyhaven/bleach_bottle/part_0.png"/>
+    <material name="m_bleach_bottle__part_0" texture="t_bleach_bottle__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_35_s160" file="polyhaven/chemistry_set/part_35.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_35_s160" type="2d" file="polyhaven/chemistry_set/part_35.png"/>
+    <material name="m_chemistry_set__part_35_s160" texture="t_chemistry_set__part_35_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_36_s160" file="polyhaven/chemistry_set/part_36.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_36_s160" type="2d" file="polyhaven/chemistry_set/part_36.png"/>
+    <material name="m_chemistry_set__part_36_s160" texture="t_chemistry_set__part_36_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_49_s160" file="polyhaven/chemistry_set/part_49.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_49_s160" type="2d" file="polyhaven/chemistry_set/part_49.png"/>
+    <material name="m_chemistry_set__part_49_s160" texture="t_chemistry_set__part_49_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_27_s160" file="polyhaven/chemistry_set/part_27.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_27_s160" type="2d" file="polyhaven/chemistry_set/part_27.png"/>
+    <material name="m_chemistry_set__part_27_s160" texture="t_chemistry_set__part_27_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_33_s160" file="polyhaven/chemistry_set/part_33.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_33_s160" type="2d" file="polyhaven/chemistry_set/part_33.png"/>
+    <material name="m_chemistry_set__part_33_s160" texture="t_chemistry_set__part_33_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_34_s160" file="polyhaven/chemistry_set/part_34.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_34_s160" type="2d" file="polyhaven/chemistry_set/part_34.png"/>
+    <material name="m_chemistry_set__part_34_s160" texture="t_chemistry_set__part_34_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="plastic_bottle_gallon__part_0" file="polyhaven/plastic_bottle_gallon/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_plastic_bottle_gallon__part_0" type="2d" file="polyhaven/plastic_bottle_gallon/part_0.png"/>
+    <material name="m_plastic_bottle_gallon__part_0" texture="t_plastic_bottle_gallon__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="multi_cleaner_bottle__part_0" file="polyhaven/multi_cleaner_bottle/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_multi_cleaner_bottle__part_0" type="2d" file="polyhaven/multi_cleaner_bottle/part_0.png"/>
+    <material name="m_multi_cleaner_bottle__part_0" texture="t_multi_cleaner_bottle__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="multi_cleaner_bottle__part_1" file="polyhaven/multi_cleaner_bottle/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_multi_cleaner_bottle__part_1" type="2d" file="polyhaven/multi_cleaner_bottle/part_1.png"/>
+    <material name="m_multi_cleaner_bottle__part_1" texture="t_multi_cleaner_bottle__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="korean_fire_extinguisher_01__part_0" file="polyhaven/korean_fire_extinguisher_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_korean_fire_extinguisher_01__part_0" type="2d" file="polyhaven/korean_fire_extinguisher_01/part_0.png"/>
+    <material name="m_korean_fire_extinguisher_01__part_0" texture="t_korean_fire_extinguisher_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="korean_fire_extinguisher_01__part_1" file="polyhaven/korean_fire_extinguisher_01/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_korean_fire_extinguisher_01__part_1" type="2d" file="polyhaven/korean_fire_extinguisher_01/part_1.png"/>
+    <material name="m_korean_fire_extinguisher_01__part_1" texture="t_korean_fire_extinguisher_01__part_1" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="korean_fire_extinguisher_01__part_2" file="polyhaven/korean_fire_extinguisher_01/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_korean_fire_extinguisher_01__part_2" type="2d" file="polyhaven/korean_fire_extinguisher_01/part_2.png"/>
+    <material name="m_korean_fire_extinguisher_01__part_2" texture="t_korean_fire_extinguisher_01__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="industrial_microscope__part_0" file="polyhaven/industrial_microscope/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_industrial_microscope__part_0" type="2d" file="polyhaven/industrial_microscope/part_0.png"/>
+    <material name="m_industrial_microscope__part_0" texture="t_industrial_microscope__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="industrial_microscope__part_1" file="polyhaven/industrial_microscope/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_industrial_microscope__part_1" type="2d" file="polyhaven/industrial_microscope/part_1.png"/>
+    <material name="m_industrial_microscope__part_1" texture="t_industrial_microscope__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_0" file="polyhaven/vintage_microscope/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_0" type="2d" file="polyhaven/vintage_microscope/part_0.png"/>
+    <material name="m_vintage_microscope__part_0" texture="t_vintage_microscope__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_1" file="polyhaven/vintage_microscope/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_1" type="2d" file="polyhaven/vintage_microscope/part_1.png"/>
+    <material name="m_vintage_microscope__part_1" texture="t_vintage_microscope__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_2" file="polyhaven/vintage_microscope/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_2" type="2d" file="polyhaven/vintage_microscope/part_2.png"/>
+    <material name="m_vintage_microscope__part_2" texture="t_vintage_microscope__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_3" file="polyhaven/vintage_microscope/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_3" type="2d" file="polyhaven/vintage_microscope/part_3.png"/>
+    <material name="m_vintage_microscope__part_3" texture="t_vintage_microscope__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_4" file="polyhaven/vintage_microscope/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_4" type="2d" file="polyhaven/vintage_microscope/part_4.png"/>
+    <material name="m_vintage_microscope__part_4" texture="t_vintage_microscope__part_4" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="vintage_microscope__part_5" file="polyhaven/vintage_microscope/part_5.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_5" type="2d" file="polyhaven/vintage_microscope/part_5.png"/>
+    <material name="m_vintage_microscope__part_5" texture="t_vintage_microscope__part_5" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_6" file="polyhaven/vintage_microscope/part_6.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_6" type="2d" file="polyhaven/vintage_microscope/part_6.png"/>
+    <material name="m_vintage_microscope__part_6" texture="t_vintage_microscope__part_6" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_7" file="polyhaven/vintage_microscope/part_7.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_7" type="2d" file="polyhaven/vintage_microscope/part_7.png"/>
+    <material name="m_vintage_microscope__part_7" texture="t_vintage_microscope__part_7" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="vintage_microscope__part_8" file="polyhaven/vintage_microscope/part_8.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_vintage_microscope__part_8" type="2d" file="polyhaven/vintage_microscope/part_8.png"/>
+    <material name="m_vintage_microscope__part_8" texture="t_vintage_microscope__part_8" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="desk_lamp_arm_01__part_0" file="polyhaven/desk_lamp_arm_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_desk_lamp_arm_01__part_0" type="2d" file="polyhaven/desk_lamp_arm_01/part_0.png"/>
+    <material name="m_desk_lamp_arm_01__part_0" texture="t_desk_lamp_arm_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="desk_lamp_arm_01__part_1" file="polyhaven/desk_lamp_arm_01/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_desk_lamp_arm_01__part_1" type="2d" file="polyhaven/desk_lamp_arm_01/part_1.png"/>
+    <material name="m_desk_lamp_arm_01__part_1" texture="t_desk_lamp_arm_01__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="medical_box__part_0" file="polyhaven/medical_box/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_medical_box__part_0" type="2d" file="polyhaven/medical_box/part_0.png"/>
+    <material name="m_medical_box__part_0" texture="t_medical_box__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="medical_box__part_1" file="polyhaven/medical_box/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_medical_box__part_1" type="2d" file="polyhaven/medical_box/part_1.png"/>
+    <material name="m_medical_box__part_1" texture="t_medical_box__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="medical_box__part_2" file="polyhaven/medical_box/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_medical_box__part_2" type="2d" file="polyhaven/medical_box/part_2.png"/>
+    <material name="m_medical_box__part_2" texture="t_medical_box__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="medical_box__part_3" file="polyhaven/medical_box/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_medical_box__part_3" type="2d" file="polyhaven/medical_box/part_3.png"/>
+    <material name="m_medical_box__part_3" texture="t_medical_box__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="medical_box__part_4" file="polyhaven/medical_box/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_medical_box__part_4" type="2d" file="polyhaven/medical_box/part_4.png"/>
+    <material name="m_medical_box__part_4" texture="t_medical_box__part_4" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_toolbox__part_0" file="polyhaven/metal_toolbox/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_toolbox__part_0" type="2d" file="polyhaven/metal_toolbox/part_0.png"/>
+    <material name="m_metal_toolbox__part_0" texture="t_metal_toolbox__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_toolbox__part_1" file="polyhaven/metal_toolbox/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_toolbox__part_1" type="2d" file="polyhaven/metal_toolbox/part_1.png"/>
+    <material name="m_metal_toolbox__part_1" texture="t_metal_toolbox__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_toolbox__part_2" file="polyhaven/metal_toolbox/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_toolbox__part_2" type="2d" file="polyhaven/metal_toolbox/part_2.png"/>
+    <material name="m_metal_toolbox__part_2" texture="t_metal_toolbox__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_toolbox__part_3" file="polyhaven/metal_toolbox/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_toolbox__part_3" type="2d" file="polyhaven/metal_toolbox/part_3.png"/>
+    <material name="m_metal_toolbox__part_3" texture="t_metal_toolbox__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_toolbox__part_4" file="polyhaven/metal_toolbox/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_toolbox__part_4" type="2d" file="polyhaven/metal_toolbox/part_4.png"/>
+    <material name="m_metal_toolbox__part_4" texture="t_metal_toolbox__part_4" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_toolbox__part_5" file="polyhaven/metal_toolbox/part_5.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_toolbox__part_5" type="2d" file="polyhaven/metal_toolbox/part_5.png"/>
+    <material name="m_metal_toolbox__part_5" texture="t_metal_toolbox__part_5" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_21_s160" file="polyhaven/chemistry_set/part_21.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_21_s160" type="2d" file="polyhaven/chemistry_set/part_21.png"/>
+    <material name="m_chemistry_set__part_21_s160" texture="t_chemistry_set__part_21_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_22_s160" file="polyhaven/chemistry_set/part_22.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_22_s160" type="2d" file="polyhaven/chemistry_set/part_22.png"/>
+    <material name="m_chemistry_set__part_22_s160" texture="t_chemistry_set__part_22_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_28_s160" file="polyhaven/chemistry_set/part_28.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_28_s160" type="2d" file="polyhaven/chemistry_set/part_28.png"/>
+    <material name="m_chemistry_set__part_28_s160" texture="t_chemistry_set__part_28_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_29_s160" file="polyhaven/chemistry_set/part_29.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_29_s160" type="2d" file="polyhaven/chemistry_set/part_29.png"/>
+    <material name="m_chemistry_set__part_29_s160" texture="t_chemistry_set__part_29_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_30_s160" file="polyhaven/chemistry_set/part_30.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_30_s160" type="2d" file="polyhaven/chemistry_set/part_30.png"/>
+    <material name="m_chemistry_set__part_30_s160" texture="t_chemistry_set__part_30_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="plastic_crate_02__part_0" file="polyhaven/plastic_crate_02/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_plastic_crate_02__part_0" type="2d" file="polyhaven/plastic_crate_02/part_0.png"/>
+    <material name="m_plastic_crate_02__part_0" texture="t_plastic_crate_02__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="cardboard_box_01__part_0" file="polyhaven/cardboard_box_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_cardboard_box_01__part_0" type="2d" file="polyhaven/cardboard_box_01/part_0.png"/>
+    <material name="m_cardboard_box_01__part_0" texture="t_cardboard_box_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="WetFloorSign_01__part_0" file="polyhaven/WetFloorSign_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_WetFloorSign_01__part_0" type="2d" file="polyhaven/WetFloorSign_01/part_0.png"/>
+    <material name="m_WetFloorSign_01__part_0" texture="t_WetFloorSign_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="Sofa_01__part_0" file="polyhaven/Sofa_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_Sofa_01__part_0" type="2d" file="polyhaven/Sofa_01/part_0.png"/>
+    <material name="m_Sofa_01__part_0" texture="t_Sofa_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="CoffeeTable_01__part_0" file="polyhaven/CoffeeTable_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_CoffeeTable_01__part_0" type="2d" file="polyhaven/CoffeeTable_01/part_0.png"/>
+    <material name="m_CoffeeTable_01__part_0" texture="t_CoffeeTable_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_02__part_0" file="polyhaven/potted_plant_02/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_02__part_0" type="2d" file="polyhaven/potted_plant_02/part_0.png"/>
+    <material name="m_potted_plant_02__part_0" texture="t_potted_plant_02__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_02__part_1" file="polyhaven/potted_plant_02/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_02__part_1" type="2d" file="polyhaven/potted_plant_02/part_1.png"/>
+    <material name="m_potted_plant_02__part_1" texture="t_potted_plant_02__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_02__part_2" file="polyhaven/potted_plant_02/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_02__part_2" type="2d" file="polyhaven/potted_plant_02/part_2.png"/>
+    <material name="m_potted_plant_02__part_2" texture="t_potted_plant_02__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="SchoolChair_01__part_0" file="polyhaven/SchoolChair_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_SchoolChair_01__part_0" type="2d" file="polyhaven/SchoolChair_01/part_0.png"/>
+    <material name="m_SchoolChair_01__part_0" texture="t_SchoolChair_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_0" file="polyhaven/metal_trash_can/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_0" type="2d" file="polyhaven/metal_trash_can/part_0.png"/>
+    <material name="m_metal_trash_can__part_0" texture="t_metal_trash_can__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_1" file="polyhaven/metal_trash_can/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_1" type="2d" file="polyhaven/metal_trash_can/part_1.png"/>
+    <material name="m_metal_trash_can__part_1" texture="t_metal_trash_can__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_2" file="polyhaven/metal_trash_can/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_2" type="2d" file="polyhaven/metal_trash_can/part_2.png"/>
+    <material name="m_metal_trash_can__part_2" texture="t_metal_trash_can__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_3" file="polyhaven/metal_trash_can/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_3" type="2d" file="polyhaven/metal_trash_can/part_3.png"/>
+    <material name="m_metal_trash_can__part_3" texture="t_metal_trash_can__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_4" file="polyhaven/metal_trash_can/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_4" type="2d" file="polyhaven/metal_trash_can/part_4.png"/>
+    <material name="m_metal_trash_can__part_4" texture="t_metal_trash_can__part_4" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_5" file="polyhaven/metal_trash_can/part_5.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_5" type="2d" file="polyhaven/metal_trash_can/part_5.png"/>
+    <material name="m_metal_trash_can__part_5" texture="t_metal_trash_can__part_5" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_6" file="polyhaven/metal_trash_can/part_6.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_6" type="2d" file="polyhaven/metal_trash_can/part_6.png"/>
+    <material name="m_metal_trash_can__part_6" texture="t_metal_trash_can__part_6" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="metal_trash_can__part_7" file="polyhaven/metal_trash_can/part_7.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_metal_trash_can__part_7" type="2d" file="polyhaven/metal_trash_can/part_7.png"/>
+    <material name="m_metal_trash_can__part_7" texture="t_metal_trash_can__part_7" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_18_s160" file="polyhaven/chemistry_set/part_18.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_18_s160" type="2d" file="polyhaven/chemistry_set/part_18.png"/>
+    <material name="m_chemistry_set__part_18_s160" texture="t_chemistry_set__part_18_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="chemistry_set__part_19_s160" file="polyhaven/chemistry_set/part_19.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_19_s160" type="2d" file="polyhaven/chemistry_set/part_19.png"/>
+    <material name="m_chemistry_set__part_19_s160" texture="t_chemistry_set__part_19_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_20_s160" file="polyhaven/chemistry_set/part_20.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_20_s160" type="2d" file="polyhaven/chemistry_set/part_20.png"/>
+    <material name="m_chemistry_set__part_20_s160" texture="t_chemistry_set__part_20_s160" rgba="0.85 0.95 1.0 0.45" specular="0.8" shininess="0.9"/>
+    <mesh name="chemistry_set__part_1_s160" file="polyhaven/chemistry_set/part_1.obj" scale="1.6 1.6 1.6"/>
+    <texture name="t_chemistry_set__part_1_s160" type="2d" file="polyhaven/chemistry_set/part_1.png"/>
+    <material name="m_chemistry_set__part_1_s160" texture="t_chemistry_set__part_1_s160" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="binder_notebook__part_0" file="polyhaven/binder_notebook/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_binder_notebook__part_0" type="2d" file="polyhaven/binder_notebook/part_0.png"/>
+    <material name="m_binder_notebook__part_0" texture="t_binder_notebook__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="binder_notebook__part_1" file="polyhaven/binder_notebook/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_binder_notebook__part_1" type="2d" file="polyhaven/binder_notebook/part_1.png"/>
+    <material name="m_binder_notebook__part_1" texture="t_binder_notebook__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_04__part_0" file="polyhaven/potted_plant_04/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_04__part_0" type="2d" file="polyhaven/potted_plant_04/part_0.png"/>
+    <material name="m_potted_plant_04__part_0" texture="t_potted_plant_04__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_04__part_1" file="polyhaven/potted_plant_04/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_04__part_1" type="2d" file="polyhaven/potted_plant_04/part_1.png"/>
+    <material name="m_potted_plant_04__part_1" texture="t_potted_plant_04__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_04__part_2" file="polyhaven/potted_plant_04/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_04__part_2" type="2d" file="polyhaven/potted_plant_04/part_2.png"/>
+    <material name="m_potted_plant_04__part_2" texture="t_potted_plant_04__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_04__part_3" file="polyhaven/potted_plant_04/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_04__part_3" type="2d" file="polyhaven/potted_plant_04/part_3.png"/>
+    <material name="m_potted_plant_04__part_3" texture="t_potted_plant_04__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="wooden_crate_01__part_0" file="polyhaven/wooden_crate_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_wooden_crate_01__part_0" type="2d" file="polyhaven/wooden_crate_01/part_0.png"/>
+    <material name="m_wooden_crate_01__part_0" texture="t_wooden_crate_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="wooden_crate_01__part_1" file="polyhaven/wooden_crate_01/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_wooden_crate_01__part_1" type="2d" file="polyhaven/wooden_crate_01/part_1.png"/>
+    <material name="m_wooden_crate_01__part_1" texture="t_wooden_crate_01__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="wooden_crate_01__part_2" file="polyhaven/wooden_crate_01/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_wooden_crate_01__part_2" type="2d" file="polyhaven/wooden_crate_01/part_2.png"/>
+    <material name="m_wooden_crate_01__part_2" texture="t_wooden_crate_01__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_0" file="polyhaven/book_encyclopedia_set_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_0" type="2d" file="polyhaven/book_encyclopedia_set_01/part_0.png"/>
+    <material name="m_book_encyclopedia_set_01__part_0" texture="t_book_encyclopedia_set_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_1" file="polyhaven/book_encyclopedia_set_01/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_1" type="2d" file="polyhaven/book_encyclopedia_set_01/part_1.png"/>
+    <material name="m_book_encyclopedia_set_01__part_1" texture="t_book_encyclopedia_set_01__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_2" file="polyhaven/book_encyclopedia_set_01/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_2" type="2d" file="polyhaven/book_encyclopedia_set_01/part_2.png"/>
+    <material name="m_book_encyclopedia_set_01__part_2" texture="t_book_encyclopedia_set_01__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_3" file="polyhaven/book_encyclopedia_set_01/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_3" type="2d" file="polyhaven/book_encyclopedia_set_01/part_3.png"/>
+    <material name="m_book_encyclopedia_set_01__part_3" texture="t_book_encyclopedia_set_01__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_4" file="polyhaven/book_encyclopedia_set_01/part_4.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_4" type="2d" file="polyhaven/book_encyclopedia_set_01/part_4.png"/>
+    <material name="m_book_encyclopedia_set_01__part_4" texture="t_book_encyclopedia_set_01__part_4" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_5" file="polyhaven/book_encyclopedia_set_01/part_5.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_5" type="2d" file="polyhaven/book_encyclopedia_set_01/part_5.png"/>
+    <material name="m_book_encyclopedia_set_01__part_5" texture="t_book_encyclopedia_set_01__part_5" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_6" file="polyhaven/book_encyclopedia_set_01/part_6.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_6" type="2d" file="polyhaven/book_encyclopedia_set_01/part_6.png"/>
+    <material name="m_book_encyclopedia_set_01__part_6" texture="t_book_encyclopedia_set_01__part_6" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_7" file="polyhaven/book_encyclopedia_set_01/part_7.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_7" type="2d" file="polyhaven/book_encyclopedia_set_01/part_7.png"/>
+    <material name="m_book_encyclopedia_set_01__part_7" texture="t_book_encyclopedia_set_01__part_7" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_8" file="polyhaven/book_encyclopedia_set_01/part_8.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_8" type="2d" file="polyhaven/book_encyclopedia_set_01/part_8.png"/>
+    <material name="m_book_encyclopedia_set_01__part_8" texture="t_book_encyclopedia_set_01__part_8" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_9" file="polyhaven/book_encyclopedia_set_01/part_9.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_9" type="2d" file="polyhaven/book_encyclopedia_set_01/part_9.png"/>
+    <material name="m_book_encyclopedia_set_01__part_9" texture="t_book_encyclopedia_set_01__part_9" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_10" file="polyhaven/book_encyclopedia_set_01/part_10.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_10" type="2d" file="polyhaven/book_encyclopedia_set_01/part_10.png"/>
+    <material name="m_book_encyclopedia_set_01__part_10" texture="t_book_encyclopedia_set_01__part_10" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_11" file="polyhaven/book_encyclopedia_set_01/part_11.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_11" type="2d" file="polyhaven/book_encyclopedia_set_01/part_11.png"/>
+    <material name="m_book_encyclopedia_set_01__part_11" texture="t_book_encyclopedia_set_01__part_11" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_12" file="polyhaven/book_encyclopedia_set_01/part_12.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_12" type="2d" file="polyhaven/book_encyclopedia_set_01/part_12.png"/>
+    <material name="m_book_encyclopedia_set_01__part_12" texture="t_book_encyclopedia_set_01__part_12" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_13" file="polyhaven/book_encyclopedia_set_01/part_13.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_13" type="2d" file="polyhaven/book_encyclopedia_set_01/part_13.png"/>
+    <material name="m_book_encyclopedia_set_01__part_13" texture="t_book_encyclopedia_set_01__part_13" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_14" file="polyhaven/book_encyclopedia_set_01/part_14.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_14" type="2d" file="polyhaven/book_encyclopedia_set_01/part_14.png"/>
+    <material name="m_book_encyclopedia_set_01__part_14" texture="t_book_encyclopedia_set_01__part_14" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_15" file="polyhaven/book_encyclopedia_set_01/part_15.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_15" type="2d" file="polyhaven/book_encyclopedia_set_01/part_15.png"/>
+    <material name="m_book_encyclopedia_set_01__part_15" texture="t_book_encyclopedia_set_01__part_15" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_16" file="polyhaven/book_encyclopedia_set_01/part_16.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_16" type="2d" file="polyhaven/book_encyclopedia_set_01/part_16.png"/>
+    <material name="m_book_encyclopedia_set_01__part_16" texture="t_book_encyclopedia_set_01__part_16" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_17" file="polyhaven/book_encyclopedia_set_01/part_17.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_17" type="2d" file="polyhaven/book_encyclopedia_set_01/part_17.png"/>
+    <material name="m_book_encyclopedia_set_01__part_17" texture="t_book_encyclopedia_set_01__part_17" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_18" file="polyhaven/book_encyclopedia_set_01/part_18.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_18" type="2d" file="polyhaven/book_encyclopedia_set_01/part_18.png"/>
+    <material name="m_book_encyclopedia_set_01__part_18" texture="t_book_encyclopedia_set_01__part_18" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_19" file="polyhaven/book_encyclopedia_set_01/part_19.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_19" type="2d" file="polyhaven/book_encyclopedia_set_01/part_19.png"/>
+    <material name="m_book_encyclopedia_set_01__part_19" texture="t_book_encyclopedia_set_01__part_19" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_20" file="polyhaven/book_encyclopedia_set_01/part_20.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_20" type="2d" file="polyhaven/book_encyclopedia_set_01/part_20.png"/>
+    <material name="m_book_encyclopedia_set_01__part_20" texture="t_book_encyclopedia_set_01__part_20" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_21" file="polyhaven/book_encyclopedia_set_01/part_21.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_21" type="2d" file="polyhaven/book_encyclopedia_set_01/part_21.png"/>
+    <material name="m_book_encyclopedia_set_01__part_21" texture="t_book_encyclopedia_set_01__part_21" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_22" file="polyhaven/book_encyclopedia_set_01/part_22.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_22" type="2d" file="polyhaven/book_encyclopedia_set_01/part_22.png"/>
+    <material name="m_book_encyclopedia_set_01__part_22" texture="t_book_encyclopedia_set_01__part_22" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_23" file="polyhaven/book_encyclopedia_set_01/part_23.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_23" type="2d" file="polyhaven/book_encyclopedia_set_01/part_23.png"/>
+    <material name="m_book_encyclopedia_set_01__part_23" texture="t_book_encyclopedia_set_01__part_23" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_24" file="polyhaven/book_encyclopedia_set_01/part_24.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_24" type="2d" file="polyhaven/book_encyclopedia_set_01/part_24.png"/>
+    <material name="m_book_encyclopedia_set_01__part_24" texture="t_book_encyclopedia_set_01__part_24" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_25" file="polyhaven/book_encyclopedia_set_01/part_25.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_25" type="2d" file="polyhaven/book_encyclopedia_set_01/part_25.png"/>
+    <material name="m_book_encyclopedia_set_01__part_25" texture="t_book_encyclopedia_set_01__part_25" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_26" file="polyhaven/book_encyclopedia_set_01/part_26.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_26" type="2d" file="polyhaven/book_encyclopedia_set_01/part_26.png"/>
+    <material name="m_book_encyclopedia_set_01__part_26" texture="t_book_encyclopedia_set_01__part_26" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_27" file="polyhaven/book_encyclopedia_set_01/part_27.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_27" type="2d" file="polyhaven/book_encyclopedia_set_01/part_27.png"/>
+    <material name="m_book_encyclopedia_set_01__part_27" texture="t_book_encyclopedia_set_01__part_27" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_28" file="polyhaven/book_encyclopedia_set_01/part_28.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_28" type="2d" file="polyhaven/book_encyclopedia_set_01/part_28.png"/>
+    <material name="m_book_encyclopedia_set_01__part_28" texture="t_book_encyclopedia_set_01__part_28" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_29" file="polyhaven/book_encyclopedia_set_01/part_29.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_29" type="2d" file="polyhaven/book_encyclopedia_set_01/part_29.png"/>
+    <material name="m_book_encyclopedia_set_01__part_29" texture="t_book_encyclopedia_set_01__part_29" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_30" file="polyhaven/book_encyclopedia_set_01/part_30.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_30" type="2d" file="polyhaven/book_encyclopedia_set_01/part_30.png"/>
+    <material name="m_book_encyclopedia_set_01__part_30" texture="t_book_encyclopedia_set_01__part_30" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_31" file="polyhaven/book_encyclopedia_set_01/part_31.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_31" type="2d" file="polyhaven/book_encyclopedia_set_01/part_31.png"/>
+    <material name="m_book_encyclopedia_set_01__part_31" texture="t_book_encyclopedia_set_01__part_31" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_32" file="polyhaven/book_encyclopedia_set_01/part_32.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_32" type="2d" file="polyhaven/book_encyclopedia_set_01/part_32.png"/>
+    <material name="m_book_encyclopedia_set_01__part_32" texture="t_book_encyclopedia_set_01__part_32" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_33" file="polyhaven/book_encyclopedia_set_01/part_33.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_33" type="2d" file="polyhaven/book_encyclopedia_set_01/part_33.png"/>
+    <material name="m_book_encyclopedia_set_01__part_33" texture="t_book_encyclopedia_set_01__part_33" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_34" file="polyhaven/book_encyclopedia_set_01/part_34.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_34" type="2d" file="polyhaven/book_encyclopedia_set_01/part_34.png"/>
+    <material name="m_book_encyclopedia_set_01__part_34" texture="t_book_encyclopedia_set_01__part_34" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_35" file="polyhaven/book_encyclopedia_set_01/part_35.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_35" type="2d" file="polyhaven/book_encyclopedia_set_01/part_35.png"/>
+    <material name="m_book_encyclopedia_set_01__part_35" texture="t_book_encyclopedia_set_01__part_35" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_36" file="polyhaven/book_encyclopedia_set_01/part_36.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_36" type="2d" file="polyhaven/book_encyclopedia_set_01/part_36.png"/>
+    <material name="m_book_encyclopedia_set_01__part_36" texture="t_book_encyclopedia_set_01__part_36" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_37" file="polyhaven/book_encyclopedia_set_01/part_37.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_37" type="2d" file="polyhaven/book_encyclopedia_set_01/part_37.png"/>
+    <material name="m_book_encyclopedia_set_01__part_37" texture="t_book_encyclopedia_set_01__part_37" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_38" file="polyhaven/book_encyclopedia_set_01/part_38.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_38" type="2d" file="polyhaven/book_encyclopedia_set_01/part_38.png"/>
+    <material name="m_book_encyclopedia_set_01__part_38" texture="t_book_encyclopedia_set_01__part_38" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="book_encyclopedia_set_01__part_39" file="polyhaven/book_encyclopedia_set_01/part_39.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_book_encyclopedia_set_01__part_39" type="2d" file="polyhaven/book_encyclopedia_set_01/part_39.png"/>
+    <material name="m_book_encyclopedia_set_01__part_39" texture="t_book_encyclopedia_set_01__part_39" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="combination_wrench__part_0" file="polyhaven/combination_wrench/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_combination_wrench__part_0" type="2d" file="polyhaven/combination_wrench/part_0.png"/>
+    <material name="m_combination_wrench__part_0" texture="t_combination_wrench__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="spray_paint_bottles__part_0" file="polyhaven/spray_paint_bottles/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_spray_paint_bottles__part_0" type="2d" file="polyhaven/spray_paint_bottles/part_0.png"/>
+    <material name="m_spray_paint_bottles__part_0" texture="t_spray_paint_bottles__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="spray_paint_bottles__part_1" file="polyhaven/spray_paint_bottles/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_spray_paint_bottles__part_1" type="2d" file="polyhaven/spray_paint_bottles/part_1.png"/>
+    <material name="m_spray_paint_bottles__part_1" texture="t_spray_paint_bottles__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="bench_vice_01__part_0" file="polyhaven/bench_vice_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_bench_vice_01__part_0" type="2d" file="polyhaven/bench_vice_01/part_0.png"/>
+    <material name="m_bench_vice_01__part_0" texture="t_bench_vice_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="bench_vice_01__part_1" file="polyhaven/bench_vice_01/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_bench_vice_01__part_1" type="2d" file="polyhaven/bench_vice_01/part_1.png"/>
+    <material name="m_bench_vice_01__part_1" texture="t_bench_vice_01__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="bench_vice_01__part_2" file="polyhaven/bench_vice_01/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_bench_vice_01__part_2" type="2d" file="polyhaven/bench_vice_01/part_2.png"/>
+    <material name="m_bench_vice_01__part_2" texture="t_bench_vice_01__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="bench_vice_01__part_3" file="polyhaven/bench_vice_01/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_bench_vice_01__part_3" type="2d" file="polyhaven/bench_vice_01/part_3.png"/>
+    <material name="m_bench_vice_01__part_3" texture="t_bench_vice_01__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="SchoolDesk_01__part_0" file="polyhaven/SchoolDesk_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_SchoolDesk_01__part_0" type="2d" file="polyhaven/SchoolDesk_01/part_0.png"/>
+    <material name="m_SchoolDesk_01__part_0" texture="t_SchoolDesk_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="plastic_crate_03__part_0" file="polyhaven/plastic_crate_03/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_plastic_crate_03__part_0" type="2d" file="polyhaven/plastic_crate_03/part_0.png"/>
+    <material name="m_plastic_crate_03__part_0" texture="t_plastic_crate_03__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="plastic_crate_01__part_0" file="polyhaven/plastic_crate_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_plastic_crate_01__part_0" type="2d" file="polyhaven/plastic_crate_01/part_0.png"/>
+    <material name="m_plastic_crate_01__part_0" texture="t_plastic_crate_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="sofa_02__part_0" file="polyhaven/sofa_02/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_sofa_02__part_0" type="2d" file="polyhaven/sofa_02/part_0.png"/>
+    <material name="m_sofa_02__part_0" texture="t_sofa_02__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="sofa_02__part_1" file="polyhaven/sofa_02/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_sofa_02__part_1" type="2d" file="polyhaven/sofa_02/part_1.png"/>
+    <material name="m_sofa_02__part_1" texture="t_sofa_02__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="wooden_bookshelf_worn__part_0" file="polyhaven/wooden_bookshelf_worn/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_wooden_bookshelf_worn__part_0" type="2d" file="polyhaven/wooden_bookshelf_worn/part_0.png"/>
+    <material name="m_wooden_bookshelf_worn__part_0" texture="t_wooden_bookshelf_worn__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="side_table_01__part_0" file="polyhaven/side_table_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_side_table_01__part_0" type="2d" file="polyhaven/side_table_01/part_0.png"/>
+    <material name="m_side_table_01__part_0" texture="t_side_table_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="ceramic_vase_01__part_0" file="polyhaven/ceramic_vase_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_ceramic_vase_01__part_0" type="2d" file="polyhaven/ceramic_vase_01/part_0.png"/>
+    <material name="m_ceramic_vase_01__part_0" texture="t_ceramic_vase_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_01__part_0" file="polyhaven/potted_plant_01/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_01__part_0" type="2d" file="polyhaven/potted_plant_01/part_0.png"/>
+    <material name="m_potted_plant_01__part_0" texture="t_potted_plant_01__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_01__part_1" file="polyhaven/potted_plant_01/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_01__part_1" type="2d" file="polyhaven/potted_plant_01/part_1.png"/>
+    <material name="m_potted_plant_01__part_1" texture="t_potted_plant_01__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_01__part_2" file="polyhaven/potted_plant_01/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_01__part_2" type="2d" file="polyhaven/potted_plant_01/part_2.png"/>
+    <material name="m_potted_plant_01__part_2" texture="t_potted_plant_01__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="potted_plant_01__part_3" file="polyhaven/potted_plant_01/part_3.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_potted_plant_01__part_3" type="2d" file="polyhaven/potted_plant_01/part_3.png"/>
+    <material name="m_potted_plant_01__part_3" texture="t_potted_plant_01__part_3" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="modern_wooden_cabinet__part_0" file="polyhaven/modern_wooden_cabinet/part_0.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_modern_wooden_cabinet__part_0" type="2d" file="polyhaven/modern_wooden_cabinet/part_0.png"/>
+    <material name="m_modern_wooden_cabinet__part_0" texture="t_modern_wooden_cabinet__part_0" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="modern_wooden_cabinet__part_1" file="polyhaven/modern_wooden_cabinet/part_1.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_modern_wooden_cabinet__part_1" type="2d" file="polyhaven/modern_wooden_cabinet/part_1.png"/>
+    <material name="m_modern_wooden_cabinet__part_1" texture="t_modern_wooden_cabinet__part_1" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="modern_wooden_cabinet__part_2" file="polyhaven/modern_wooden_cabinet/part_2.obj" scale="1.0 1.0 1.0"/>
+    <texture name="t_modern_wooden_cabinet__part_2" type="2d" file="polyhaven/modern_wooden_cabinet/part_2.png"/>
+    <material name="m_modern_wooden_cabinet__part_2" texture="t_modern_wooden_cabinet__part_2" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+    <mesh name="cardboard_box_01__part_0_s75" file="polyhaven/cardboard_box_01/part_0.obj" scale="0.75 0.75 0.75"/>
+    <texture name="t_cardboard_box_01__part_0_s75" type="2d" file="polyhaven/cardboard_box_01/part_0.png"/>
+    <material name="m_cardboard_box_01__part_0_s75" texture="t_cardboard_box_01__part_0_s75" rgba="1 1 1 1.0" specular="0.3" shininess="0.3"/>
+  </asset>
+  <worldbody>
+<geom name="floor_lobby" type="box" pos="6.2500 2.0000 -0.0100" size="6.2500 2.0000 0.0100" material="floor_lobby" group="0"/>
+<geom name="floor_corridor" type="box" pos="6.2500 7.0000 -0.0100" size="1.2500 3.0000 0.0100" material="floor_corridor" group="0"/>
+<geom name="floor_lab_a" type="box" pos="2.5000 7.0000 -0.0100" size="2.5000 3.0000 0.0100" material="floor_lab_a" group="0"/>
+<geom name="floor_lab_b" type="box" pos="10.0000 7.0000 -0.0100" size="2.5000 3.0000 0.0100" material="floor_lab_b" group="0"/>
+<geom name="wall_s_0" type="box" pos="6.2500 0.0000 1.3000" size="6.3250 0.0750 1.3000" material="wall" group="0"/>
+<geom name="wall_n_0" type="box" pos="6.2500 10.0000 1.3000" size="6.3250 0.0750 1.3000" material="wall" group="0"/>
+<geom name="wall_w_0" type="box" pos="0.0000 5.0000 1.3000" size="0.0750 5.0750 1.3000" material="wall" group="0"/>
+<geom name="wall_e_0" type="box" pos="12.5000 5.0000 1.3000" size="0.0750 5.0750 1.3000" material="wall" group="0"/>
+<geom name="wall_lab_a_s_0" type="box" pos="2.5000 4.0000 1.3000" size="2.5750 0.0750 1.3000" material="wall_lab" group="0"/>
+<geom name="wall_lab_b_s_0" type="box" pos="10.0000 4.0000 1.3000" size="2.5750 0.0750 1.3000" material="wall_lab" group="0"/>
+<geom name="wall_door_a_0" type="box" pos="5.0000 5.1625 1.3000" size="0.0750 1.2375 1.3000" material="wall_lab" group="0"/>
+<geom name="wall_door_a_1" type="box" pos="5.0000 8.8375 1.3000" size="0.0750 1.2375 1.3000" material="wall_lab" group="0"/>
+<geom name="wall_door_a_lintel" type="box" pos="5.0000 7.0000 2.3750" size="0.0750 0.6000 0.2250" material="wall_lab" group="0"/>
+
+<body name="door_a" pos="5.000 7.600 0">
+  <joint name="door_a_hinge" type="hinge" axis="0 0 1" range="-1.75 0" damping="20" armature="0.5"/>
+  <geom name="door_a_panel" type="box" pos="0 -0.600 1.05" size="0.025 0.590 1.04" material="door" group="0" mass="25"/>
+  <geom name="door_a_window" type="box" pos="0 -0.600 1.55" size="0.027 0.2 0.25" material="glass" group="0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="door_a_lever_out" type="capsule" fromto="0.06 -1.080 1.0 0.06 -0.940 1.0" size="0.012" material="steel" group="0" mass="0.2"/>
+  <geom name="door_a_lever_in" type="capsule" fromto="-0.06 -1.080 1.0 -0.06 -0.940 1.0" size="0.012" material="steel" group="0" mass="0.2"/>
+  <geom type="cylinder" fromto="-0.06 -1.080 1.0 0.06 -1.080 1.0" size="0.02" material="steel" group="0" contype="0" conaffinity="0" mass="0"/>
+</body>
+<geom name="wall_door_b_0" type="box" pos="7.5000 5.1625 1.3000" size="0.0750 1.2375 1.3000" material="wall_lab" group="0"/>
+<geom name="wall_door_b_1" type="box" pos="7.5000 8.8375 1.3000" size="0.0750 1.2375 1.3000" material="wall_lab" group="0"/>
+<geom name="wall_door_b_lintel" type="box" pos="7.5000 7.0000 2.3750" size="0.0750 0.6000 0.2250" material="wall_lab" group="0"/>
+
+<body name="door_b" pos="7.500 6.400 0">
+  <joint name="door_b_hinge" type="hinge" axis="0 0 1" range="-1.75 0" damping="20" armature="0.5"/>
+  <geom name="door_b_panel" type="box" pos="0 0.600 1.05" size="0.025 0.590 1.04" material="door" group="0" mass="25"/>
+  <geom name="door_b_window" type="box" pos="0 0.600 1.55" size="0.027 0.2 0.25" material="glass" group="0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="door_b_lever_out" type="capsule" fromto="0.06 1.080 1.0 0.06 0.940 1.0" size="0.012" material="steel" group="0" mass="0.2"/>
+  <geom name="door_b_lever_in" type="capsule" fromto="-0.06 1.080 1.0 -0.06 0.940 1.0" size="0.012" material="steel" group="0" mass="0.2"/>
+  <geom type="cylinder" fromto="-0.06 1.080 1.0 0.06 1.080 1.0" size="0.02" material="steel" group="0" contype="0" conaffinity="0" mass="0"/>
+</body>
+<geom name="sign_lab_a" type="box" pos="5.0850 7.9500 1.6000" size="0.0100 0.2000 0.1000" material="sign_a" group="0" contype="0" conaffinity="0"/>
+<geom name="sign_lab_b" type="box" pos="7.4150 7.9500 1.6000" size="0.0100 0.2000 0.1000" material="sign_b" group="0" contype="0" conaffinity="0"/>
+<geom name="charge_pad" type="box" pos="11.3000 0.9000 0.0020" size="0.5000 0.5000 0.0020" material="charge_pad" group="0" contype="0" conaffinity="0"/>
+<light name="light_lobby_0" pos="3 2 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="false"/>
+<light name="light_lobby_1" pos="9.5 2 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="false"/>
+<light name="light_corridor_0" pos="6.25 5.5 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="false"/>
+<light name="light_corridor_1" pos="6.25 8.5 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="false"/>
+<light name="light_lab_a_0" pos="1.6 6.0 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="true"/>
+<light name="light_lab_a_1" pos="3.4 8.3 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="false"/>
+<light name="light_lab_b_0" pos="9.1 6.0 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="true"/>
+<light name="light_lab_b_1" pos="10.9 8.3 2.55" dir="0 0 -1" diffuse="0.600 0.600 0.570" specular="0.1 0.1 0.1" attenuation="1 0.05 0.02" cutoff="80" exponent="1" castshadow="false"/>
+<camera name="top" pos="6.25 5.0 17.5" xyaxes="1 0 0 0 1 0" fovy="42"/>
+<camera name="persp_overview" pos="6.25 -5.5 11" xyaxes="1 0 0 0 0.85 0.53" fovy="55"/>
+<camera name="persp_lab_a" pos="4.700 5.500 2.400" xyaxes="0.6958 0.7182 -0.0000 -0.2817 0.2729 0.9198" fovy="75"/>
+<camera name="persp_lab_b" pos="7.900 4.500 2.400" xyaxes="0.8078 -0.5895 0.0000 0.2156 0.2955 0.9307" fovy="75"/>
+<camera name="persp_lobby" pos="0.400 0.400 2.400" xyaxes="0.3237 -0.9462 0.0000 0.2499 0.0855 0.9645" fovy="75"/>
+<camera name="bench_a_close" pos="2.500 8.200 1.550" xyaxes="1.0000 -0.0000 0.0000 0.0000 0.5039 0.8638" fovy="60"/>
+<camera name="island_a_close" pos="2.200 5.200 1.500" xyaxes="1.0000 -0.0000 0.0000 0.0000 0.4763 0.8793" fovy="60"/>
+<camera name="bench_b_close" pos="10.000 8.200 1.550" xyaxes="1.0000 -0.0000 0.0000 0.0000 0.5039 0.8638" fovy="60"/>
+<body name="bench_a1" pos="2.5000 9.4500 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="metal_office_desk__part_0" material="m_metal_office_desk__part_0" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_1" material="m_metal_office_desk__part_1" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_2" material="m_metal_office_desk__part_2" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_3" material="m_metal_office_desk__part_3" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_4" material="m_metal_office_desk__part_4" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_5" material="m_metal_office_desk__part_5" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_6" material="m_metal_office_desk__part_6" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_7" material="m_metal_office_desk__part_7" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_8" material="m_metal_office_desk__part_8" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="bench_a1_col" type="box" size="1.0000 0.4736 0.3937" pos="0 0 0.3937" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="bench_a2" pos="2.2000 6.4000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="metal_office_desk__part_0" material="m_metal_office_desk__part_0" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_1" material="m_metal_office_desk__part_1" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_2" material="m_metal_office_desk__part_2" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_3" material="m_metal_office_desk__part_3" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_4" material="m_metal_office_desk__part_4" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_5" material="m_metal_office_desk__part_5" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_6" material="m_metal_office_desk__part_6" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_7" material="m_metal_office_desk__part_7" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_8" material="m_metal_office_desk__part_8" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="bench_a2_col" type="box" size="1.0000 0.4736 0.3937" pos="0 0 0.3937" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="cabinet_a" pos="0.3300 7.6000 0.0000" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="drawer_cabinet__part_0" material="m_drawer_cabinet__part_0" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_1" material="m_drawer_cabinet__part_1" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_2" material="m_drawer_cabinet__part_2" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_3" material="m_drawer_cabinet__part_3" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_4" material="m_drawer_cabinet__part_4" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="cabinet_a_col" type="box" size="0.5705 0.2440 0.9406" pos="0 0 0.9406" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="shelf_a" pos="0.7500 4.2500 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="Shelf_01__part_0" material="m_Shelf_01__part_0" pos="-0.0000 0.1285 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="shelf_a_col" type="box" size="0.5017 0.1285 1.0402" pos="0 0 1.0402" group="4" rgba="1 0 0 0.2"/>
+</body>
+
+<body name="fume_hood_a" pos="3.800 4.500 0" quat="0.000000 0 0 1.000000">
+  <geom type="box" pos="0 0 0.45" size="0.7 0.38 0.45" material="cabinet_white" group="0"/>
+  <geom type="box" pos="0 0 0.92" size="0.7 0.38 0.02" material="epoxy" group="0"/>
+  <geom type="box" pos="-0.68 0 1.55" size="0.02 0.38 0.62" material="cabinet_white" group="0"/>
+  <geom type="box" pos="0.68 0 1.55" size="0.02 0.38 0.62" material="cabinet_white" group="0"/>
+  <geom type="box" pos="0 0.36 1.55" size="0.7 0.02 0.62" material="cabinet_white" group="0"/>
+  <geom type="box" pos="0 0 2.2" size="0.72 0.4 0.08" material="cabinet_white" group="0"/>
+  <geom type="box" pos="0 -0.37 1.75" size="0.66 0.01 0.32" material="glass" group="0" contype="0" conaffinity="0"/>
+  <geom type="box" pos="0 -0.38 1.42" size="0.66 0.015 0.02" material="steel" group="0" contype="0" conaffinity="0"/>
+  <geom type="box" pos="0 -0.385 0.5" size="0.6 0.005 0.3" material="steel" group="0" contype="0" conaffinity="0"/>
+  <light name="fume_hood_a_light" pos="0 0 2.05" dir="0 0 -1" diffuse="0.3 0.3 0.3" specular="0 0 0" castshadow="false"/>
+</body>
+<body name="bottle_dark_a" pos="1.7500 9.3000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_dark_a_free"/>
+<geom type="mesh" mesh="chemistry_set__part_37_s160" material="m_chemistry_set__part_37_s160" pos="0.3200 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_38_s160" material="m_chemistry_set__part_38_s160" pos="0.3200 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_dark_a_col" type="cylinder" size="0.0397 0.0677" pos="0 0 0.0677" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_dark_d" pos="1.9000 9.5500 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_dark_d_free"/>
+<geom type="mesh" mesh="chemistry_set__part_31_s160" material="m_chemistry_set__part_31_s160" pos="0.1600 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_32_s160" material="m_chemistry_set__part_32_s160" pos="0.1600 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_dark_d_col" type="cylinder" size="0.0399 0.0855" pos="0 0 0.0855" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_clear_c" pos="2.0500 9.3000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_clear_c_free"/>
+<geom type="mesh" mesh="chemistry_set__part_23_s160" material="m_chemistry_set__part_23_s160" pos="0.8000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_24_s160" material="m_chemistry_set__part_24_s160" pos="0.8000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_clear_c_col" type="cylinder" size="0.0396 0.0913" pos="0 0 0.0913" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_clear_b" pos="2.2000 9.5000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_clear_b_free"/>
+<geom type="mesh" mesh="chemistry_set__part_25_s160" material="m_chemistry_set__part_25_s160" pos="0.6400 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_26_s160" material="m_chemistry_set__part_26_s160" pos="0.6400 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_clear_b_col" type="cylinder" size="0.0394 0.0590" pos="0 0 0.0590" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="beaker_large" pos="2.5500 9.3500 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="beaker_large_free"/>
+<geom type="mesh" mesh="chemistry_set__part_51_s160" material="m_chemistry_set__part_51_s160" pos="-0.8000 -0.0000 -0.0003" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="beaker_large_col" type="cylinder" size="0.0857 0.2499" pos="0 0 0.2499" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="beaker_med" pos="2.8000 9.2500 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="beaker_med_free"/>
+<geom type="mesh" mesh="chemistry_set__part_50_s160" material="m_chemistry_set__part_50_s160" pos="-0.6354 -0.0000 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="beaker_med_col" type="cylinder" size="0.0773 0.0969" pos="0 0 0.0969" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="test_tube_rack" pos="3.1500 9.5000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="test_tube_rack_free"/>
+<geom type="mesh" mesh="chemistry_set__part_0_s160" material="m_chemistry_set__part_0_s160" pos="-0.3430 -0.2400 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="test_tube_rack_col" type="cylinder" size="0.1262 0.2379" pos="0 0 0.2379" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bunsen_burner" pos="3.4500 9.3000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bunsen_burner_free"/>
+<geom type="mesh" mesh="chemistry_set__part_2_s160" material="m_chemistry_set__part_2_s160" pos="0.3200 -0.2400 -0.0003" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bunsen_burner_col" type="cylinder" size="0.0705 0.1224" pos="0 0 0.1224" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bleach_bottle_a" pos="1.6200 9.7200 0.7875" quat="0.988771 0 0 0.149438">
+<freejoint name="bleach_bottle_a_free"/>
+<geom type="mesh" mesh="bleach_bottle__part_0" material="m_bleach_bottle__part_0" pos="-0.0000 -0.0000 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bleach_bottle_a_col" type="box" size="0.0442 0.0306 0.1469" pos="0 0 0.1469" group="4" mass="0.4" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_dark_b" pos="1.7500 6.2500 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_dark_b_free"/>
+<geom type="mesh" mesh="chemistry_set__part_35_s160" material="m_chemistry_set__part_35_s160" pos="0.1600 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_36_s160" material="m_chemistry_set__part_36_s160" pos="0.1600 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_dark_b_col" type="cylinder" size="0.0394 0.0590" pos="0 0 0.0590" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="beaker_small" pos="2.0500 6.2000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="beaker_small_free"/>
+<geom type="mesh" mesh="chemistry_set__part_49_s160" material="m_chemistry_set__part_49_s160" pos="-0.4770 -0.0000 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="beaker_small_col" type="cylinder" size="0.0502 0.0584" pos="0 0 0.0584" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_clear_a" pos="2.3500 6.3000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_clear_a_free"/>
+<geom type="mesh" mesh="chemistry_set__part_27_s160" material="m_chemistry_set__part_27_s160" pos="0.8000 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_clear_a_col" type="cylinder" size="0.0397 0.0547" pos="0 0 0.0547" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_dark_c" pos="2.6000 6.5000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_dark_c_free"/>
+<geom type="mesh" mesh="chemistry_set__part_33_s160" material="m_chemistry_set__part_33_s160" pos="0.3200 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_34_s160" material="m_chemistry_set__part_34_s160" pos="0.3200 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_dark_c_col" type="cylinder" size="0.0396 0.0913" pos="0 0 0.0913" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="gallon_jug_a" pos="2.9500 6.3000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="gallon_jug_a_free"/>
+<geom type="mesh" mesh="plastic_bottle_gallon__part_0" material="m_plastic_bottle_gallon__part_0" pos="0.0047 -0.0019 0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="gallon_jug_a_col" type="cylinder" size="0.0831 0.1372" pos="0 0 0.1372" group="4" mass="0.6" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="spray_bottle_a" pos="1.4500 6.5000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="spray_bottle_a_free"/>
+<geom type="mesh" mesh="multi_cleaner_bottle__part_0" material="m_multi_cleaner_bottle__part_0" pos="-0.0000 0.0000 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="multi_cleaner_bottle__part_1" material="m_multi_cleaner_bottle__part_1" pos="-0.0000 0.0000 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="spray_bottle_a_col" type="cylinder" size="0.0449 0.1143" pos="0 0 0.1143" group="4" mass="0.3" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="extinguisher_a" pos="4.7000 9.7000 0.0000" quat="0.000000 0 0 1.000000">
+<geom type="mesh" mesh="korean_fire_extinguisher_01__part_0" material="m_korean_fire_extinguisher_01__part_0" pos="-0.0000 0.0605 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="korean_fire_extinguisher_01__part_1" material="m_korean_fire_extinguisher_01__part_1" pos="-0.0000 0.0605 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="korean_fire_extinguisher_01__part_2" material="m_korean_fire_extinguisher_01__part_2" pos="-0.0000 0.0605 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="extinguisher_a_col" type="box" size="0.1400 0.1837 0.3296" pos="0 0 0.3296" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="bench_b1" pos="10.0000 9.4500 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="metal_office_desk__part_0" material="m_metal_office_desk__part_0" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_1" material="m_metal_office_desk__part_1" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_2" material="m_metal_office_desk__part_2" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_3" material="m_metal_office_desk__part_3" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_4" material="m_metal_office_desk__part_4" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_5" material="m_metal_office_desk__part_5" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_6" material="m_metal_office_desk__part_6" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_7" material="m_metal_office_desk__part_7" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_8" material="m_metal_office_desk__part_8" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="bench_b1_col" type="box" size="1.0000 0.4736 0.3937" pos="0 0 0.3937" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="bench_b2" pos="10.3000 6.4000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="metal_office_desk__part_0" material="m_metal_office_desk__part_0" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_1" material="m_metal_office_desk__part_1" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_2" material="m_metal_office_desk__part_2" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_3" material="m_metal_office_desk__part_3" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_4" material="m_metal_office_desk__part_4" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_5" material="m_metal_office_desk__part_5" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_6" material="m_metal_office_desk__part_6" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_7" material="m_metal_office_desk__part_7" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_8" material="m_metal_office_desk__part_8" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="bench_b2_col" type="box" size="1.0000 0.4736 0.3937" pos="0 0 0.3937" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="shelf_b" pos="12.3000 7.6000 0.0000" quat="0.707107 0 0 -0.707107">
+<geom type="mesh" mesh="Shelf_01__part_0" material="m_Shelf_01__part_0" pos="-0.0000 0.1285 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="shelf_b_col" type="box" size="0.5017 0.1285 1.0402" pos="0 0 1.0402" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="cabinet_b" pos="9.0000 4.3300 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="drawer_cabinet__part_0" material="m_drawer_cabinet__part_0" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_1" material="m_drawer_cabinet__part_1" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_2" material="m_drawer_cabinet__part_2" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_3" material="m_drawer_cabinet__part_3" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="drawer_cabinet__part_4" material="m_drawer_cabinet__part_4" pos="-0.0000 -0.0036 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="cabinet_b_col" type="box" size="0.5705 0.2440 0.9406" pos="0 0 0.9406" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="microscope_b1" pos="9.4000 9.5000 0.7875" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="industrial_microscope__part_0" material="m_industrial_microscope__part_0" pos="-0.0135 -0.0824 0.0016" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="industrial_microscope__part_1" material="m_industrial_microscope__part_1" pos="-0.0135 -0.0824 0.0016" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="microscope_b1_col" type="box" size="0.1073 0.2490 0.2309" pos="0 0 0.2309" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="microscope_b2" pos="9.9500 9.5000 0.7875" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="vintage_microscope__part_0" material="m_vintage_microscope__part_0" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_1" material="m_vintage_microscope__part_1" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_2" material="m_vintage_microscope__part_2" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_3" material="m_vintage_microscope__part_3" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_4" material="m_vintage_microscope__part_4" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_5" material="m_vintage_microscope__part_5" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_6" material="m_vintage_microscope__part_6" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_7" material="m_vintage_microscope__part_7" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="vintage_microscope__part_8" material="m_vintage_microscope__part_8" pos="0.0014 0.0073 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="microscope_b2_col" type="box" size="0.0534 0.0909 0.1998" pos="0 0 0.1998" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="lamp_b" pos="10.8500 9.7500 0.7875" quat="0.000000 0 0 1.000000">
+<geom type="mesh" mesh="desk_lamp_arm_01__part_0" material="m_desk_lamp_arm_01__part_0" pos="0.0176 0.0103 0.0880" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="desk_lamp_arm_01__part_1" material="m_desk_lamp_arm_01__part_1" pos="0.0176 0.0103 0.0880" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="lamp_b_col" type="box" size="0.1009 0.3069 0.4463" pos="0 0 0.4463" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="medical_box_b" pos="10.6200 9.3500 0.7875" quat="0.000000 0 0 1.000000">
+<freejoint name="medical_box_b_free"/>
+<geom type="mesh" mesh="medical_box__part_0" material="m_medical_box__part_0" pos="-0.0000 0.0028 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="medical_box__part_1" material="m_medical_box__part_1" pos="-0.0000 0.0028 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="medical_box__part_2" material="m_medical_box__part_2" pos="-0.0000 0.0028 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="medical_box__part_3" material="m_medical_box__part_3" pos="-0.0000 0.0028 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="medical_box__part_4" material="m_medical_box__part_4" pos="-0.0000 0.0028 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="medical_box_b_col" type="box" size="0.2627 0.1751 0.0488" pos="0 0 0.0488" group="4" mass="0.8" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="toolbox_b" pos="9.6000 6.4000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="toolbox_b_free"/>
+<geom type="mesh" mesh="metal_toolbox__part_0" material="m_metal_toolbox__part_0" pos="0.0000 -0.0215 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_toolbox__part_1" material="m_metal_toolbox__part_1" pos="0.0000 -0.0215 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_toolbox__part_2" material="m_metal_toolbox__part_2" pos="0.0000 -0.0215 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_toolbox__part_3" material="m_metal_toolbox__part_3" pos="0.0000 -0.0215 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_toolbox__part_4" material="m_metal_toolbox__part_4" pos="0.0000 -0.0215 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_toolbox__part_5" material="m_metal_toolbox__part_5" pos="0.0000 -0.0215 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="toolbox_b_col" type="box" size="0.2000 0.1353 0.1524" pos="0 0 0.1524" group="4" mass="1.0" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="spray_bottle_b" pos="10.1500 6.2500 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="spray_bottle_b_free"/>
+<geom type="mesh" mesh="multi_cleaner_bottle__part_0" material="m_multi_cleaner_bottle__part_0" pos="-0.0000 0.0000 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="multi_cleaner_bottle__part_1" material="m_multi_cleaner_bottle__part_1" pos="-0.0000 0.0000 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="spray_bottle_b_col" type="cylinder" size="0.0449 0.1143" pos="0 0 0.1143" group="4" mass="0.3" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_clear_d" pos="10.4500 6.3000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_clear_d_free"/>
+<geom type="mesh" mesh="chemistry_set__part_21_s160" material="m_chemistry_set__part_21_s160" pos="0.6400 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_22_s160" material="m_chemistry_set__part_22_s160" pos="0.6400 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_clear_d_col" type="cylinder" size="0.0399 0.0855" pos="0 0 0.0855" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_dark_e" pos="10.7000 6.5000 0.7875" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_dark_e_free"/>
+<geom type="mesh" mesh="chemistry_set__part_28_s160" material="m_chemistry_set__part_28_s160" pos="-0.0000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_29_s160" material="m_chemistry_set__part_29_s160" pos="-0.0000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_30_s160" material="m_chemistry_set__part_30_s160" pos="-0.0000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_dark_e_col" type="cylinder" size="0.0398 0.0908" pos="0 0 0.0908" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bleach_bottle_b" pos="11.0000 6.3000 0.7875" quat="0.825336 0 0 0.564642">
+<freejoint name="bleach_bottle_b_free"/>
+<geom type="mesh" mesh="bleach_bottle__part_0" material="m_bleach_bottle__part_0" pos="-0.0000 -0.0000 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bleach_bottle_b_col" type="box" size="0.0442 0.0306 0.1469" pos="0 0 0.1469" group="4" mass="0.4" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="crate_b" pos="11.8000 4.5000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="plastic_crate_02__part_0" material="m_plastic_crate_02__part_0" pos="-0.0000 -0.0000 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="crate_b_col" type="box" size="0.2528 0.2028 0.1270" pos="0 0 0.1270" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="box_b" pos="11.8000 5.3500 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="cardboard_box_01__part_0" material="m_cardboard_box_01__part_0" pos="-0.0010 0.0329 0.0068" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="box_b_col" type="box" size="0.1935 0.2579 0.1709" pos="0 0 0.1709" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="extinguisher_c" pos="5.2500 9.6000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="korean_fire_extinguisher_01__part_0" material="m_korean_fire_extinguisher_01__part_0" pos="-0.0000 0.0605 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="korean_fire_extinguisher_01__part_1" material="m_korean_fire_extinguisher_01__part_1" pos="-0.0000 0.0605 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="korean_fire_extinguisher_01__part_2" material="m_korean_fire_extinguisher_01__part_2" pos="-0.0000 0.0605 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="extinguisher_c_col" type="box" size="0.1400 0.1837 0.3296" pos="0 0 0.3296" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="wet_sign_c" pos="7.2000 9.7000 0.0000" quat="0.980067 0 0 -0.198669">
+<geom type="mesh" mesh="WetFloorSign_01__part_0" material="m_WetFloorSign_01__part_0" pos="-0.0000 -0.0140 -0.0022" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="wet_sign_c_col" type="box" size="0.1500 0.1793 0.3148" pos="0 0 0.3148" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="sofa" pos="0.4500 1.9000 0.0000" quat="0.707107 0 0 -0.707107">
+<geom type="mesh" mesh="Sofa_01__part_0" material="m_Sofa_01__part_0" pos="-0.0076 -0.0322 0.0006" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="sofa_col" type="box" size="0.7857 0.3290 0.3983" pos="0 0 0.3983" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="coffee_table" pos="1.7500 1.9000 0.0000" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="CoffeeTable_01__part_0" material="m_CoffeeTable_01__part_0" pos="-0.0000 -0.0000 -0.0019" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="coffee_table_col" type="box" size="0.7700 0.4864 0.2616" pos="0 0 0.2616" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="plant" pos="0.5000 3.4500 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="potted_plant_02__part_0" material="m_potted_plant_02__part_0" pos="0.0461 -0.0916 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_02__part_1" material="m_potted_plant_02__part_1" pos="0.0461 -0.0916 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_02__part_2" material="m_potted_plant_02__part_2" pos="0.0461 -0.0916 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="plant_col" type="box" size="0.3506 0.3287 0.4206" pos="0 0 0.4206" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="reception_desk" pos="10.6000 3.0000 0.0000" quat="0.000000 0 0 1.000000">
+<geom type="mesh" mesh="metal_office_desk__part_0" material="m_metal_office_desk__part_0" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_1" material="m_metal_office_desk__part_1" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_2" material="m_metal_office_desk__part_2" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_3" material="m_metal_office_desk__part_3" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_4" material="m_metal_office_desk__part_4" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_5" material="m_metal_office_desk__part_5" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_6" material="m_metal_office_desk__part_6" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_7" material="m_metal_office_desk__part_7" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_office_desk__part_8" material="m_metal_office_desk__part_8" pos="0.0000 0.0045 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="reception_desk_col" type="box" size="1.0000 0.4736 0.3937" pos="0 0 0.3937" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="chair" pos="10.6000 3.6000 0.0000" quat="0.000000 0 0 1.000000">
+<geom type="mesh" mesh="SchoolChair_01__part_0" material="m_SchoolChair_01__part_0" pos="-0.0000 -0.0000 0.0017" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="chair_col" type="box" size="0.2829 0.3376 0.5030" pos="0 0 0.5030" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="trash_bins" pos="3.8000 3.6500 0.0000" quat="0.000000 0 0 1.000000">
+<geom type="mesh" mesh="metal_trash_can__part_0" material="m_metal_trash_can__part_0" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_1" material="m_metal_trash_can__part_1" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_2" material="m_metal_trash_can__part_2" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_3" material="m_metal_trash_can__part_3" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_4" material="m_metal_trash_can__part_4" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_5" material="m_metal_trash_can__part_5" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_6" material="m_metal_trash_can__part_6" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="metal_trash_can__part_7" material="m_metal_trash_can__part_7" pos="0.0637 -0.0000 -0.0001" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="trash_bins_col" type="box" size="0.8890 0.2781 0.4531" pos="0 0 0.4531" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="hood_beaker" pos="3.5500 4.4500 0.9400" quat="1.000000 0 0 0.000000">
+<freejoint name="hood_beaker_free"/>
+<geom type="mesh" mesh="chemistry_set__part_49_s160" material="m_chemistry_set__part_49_s160" pos="-0.4770 -0.0000 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="hood_beaker_col" type="cylinder" size="0.0502 0.0584" pos="0 0 0.0584" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="hood_bottle_clear" pos="3.8500 4.4000 0.9400" quat="1.000000 0 0 0.000000">
+<freejoint name="hood_bottle_clear_free"/>
+<geom type="mesh" mesh="chemistry_set__part_18_s160" material="m_chemistry_set__part_18_s160" pos="0.4800 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_19_s160" material="m_chemistry_set__part_19_s160" pos="0.4800 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_20_s160" material="m_chemistry_set__part_20_s160" pos="0.4800 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="hood_bottle_clear_col" type="cylinder" size="0.0398 0.0908" pos="0 0 0.0908" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="hood_tube_rack" pos="4.2000 4.5000 0.9400" quat="1.000000 0 0 0.000000">
+<freejoint name="hood_tube_rack_free"/>
+<geom type="mesh" mesh="chemistry_set__part_1_s160" material="m_chemistry_set__part_1_s160" pos="-0.0000 -0.2400 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="hood_tube_rack_col" type="box" size="0.2230 0.0404 0.0969" pos="0 0 0.0969" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="binder_a" pos="2.9500 9.7600 0.7880" quat="1.000000 0 0 0.000000">
+<freejoint name="binder_a_free"/>
+<geom type="mesh" mesh="binder_notebook__part_0" material="m_binder_notebook__part_0" pos="-0.1352 0.0004 0.0021" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="binder_notebook__part_1" material="m_binder_notebook__part_1" pos="-0.1352 0.0004 0.0021" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="binder_a_col" type="box" size="0.2920 0.1000 0.0126" pos="0 0 0.0126" group="4" mass="0.3" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="plant_small_a" pos="3.5500 9.7800 0.7880" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="potted_plant_04__part_0" material="m_potted_plant_04__part_0" pos="-0.0000 0.0084 -0.0004" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_04__part_1" material="m_potted_plant_04__part_1" pos="-0.0000 0.0084 -0.0004" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_04__part_2" material="m_potted_plant_04__part_2" pos="-0.0000 0.0084 -0.0004" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_04__part_3" material="m_potted_plant_04__part_3" pos="-0.0000 0.0084 -0.0004" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="plant_small_a_col" type="box" size="0.0839 0.0924 0.1337" pos="0 0 0.1337" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="chair_a" pos="1.0000 9.3000 0.0000" quat="0.707107 0 0 -0.707107">
+<geom type="mesh" mesh="SchoolChair_01__part_0" material="m_SchoolChair_01__part_0" pos="-0.0000 -0.0000 0.0017" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="chair_a_col" type="box" size="0.2829 0.3376 0.5030" pos="0 0 0.5030" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="crate_a" pos="2.3000 4.3600 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="wooden_crate_01__part_0" material="m_wooden_crate_01__part_0" pos="-0.0000 0.0083 0.0079" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="wooden_crate_01__part_1" material="m_wooden_crate_01__part_1" pos="-0.0000 0.0083 0.0079" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="wooden_crate_01__part_2" material="m_wooden_crate_01__part_2" pos="-0.0000 0.0083 0.0079" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="crate_a_col" type="box" size="0.4126 0.2045 0.1748" pos="0 0 0.1748" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="books_a" pos="2.3000 4.3600 0.3500" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_0" material="m_book_encyclopedia_set_01__part_0" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_1" material="m_book_encyclopedia_set_01__part_1" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_2" material="m_book_encyclopedia_set_01__part_2" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_3" material="m_book_encyclopedia_set_01__part_3" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_4" material="m_book_encyclopedia_set_01__part_4" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_5" material="m_book_encyclopedia_set_01__part_5" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_6" material="m_book_encyclopedia_set_01__part_6" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_7" material="m_book_encyclopedia_set_01__part_7" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_8" material="m_book_encyclopedia_set_01__part_8" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_9" material="m_book_encyclopedia_set_01__part_9" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_10" material="m_book_encyclopedia_set_01__part_10" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_11" material="m_book_encyclopedia_set_01__part_11" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_12" material="m_book_encyclopedia_set_01__part_12" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_13" material="m_book_encyclopedia_set_01__part_13" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_14" material="m_book_encyclopedia_set_01__part_14" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_15" material="m_book_encyclopedia_set_01__part_15" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_16" material="m_book_encyclopedia_set_01__part_16" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_17" material="m_book_encyclopedia_set_01__part_17" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_18" material="m_book_encyclopedia_set_01__part_18" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_19" material="m_book_encyclopedia_set_01__part_19" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_20" material="m_book_encyclopedia_set_01__part_20" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_21" material="m_book_encyclopedia_set_01__part_21" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_22" material="m_book_encyclopedia_set_01__part_22" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_23" material="m_book_encyclopedia_set_01__part_23" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_24" material="m_book_encyclopedia_set_01__part_24" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_25" material="m_book_encyclopedia_set_01__part_25" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_26" material="m_book_encyclopedia_set_01__part_26" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_27" material="m_book_encyclopedia_set_01__part_27" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_28" material="m_book_encyclopedia_set_01__part_28" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_29" material="m_book_encyclopedia_set_01__part_29" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_30" material="m_book_encyclopedia_set_01__part_30" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_31" material="m_book_encyclopedia_set_01__part_31" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_32" material="m_book_encyclopedia_set_01__part_32" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_33" material="m_book_encyclopedia_set_01__part_33" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_34" material="m_book_encyclopedia_set_01__part_34" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_35" material="m_book_encyclopedia_set_01__part_35" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_36" material="m_book_encyclopedia_set_01__part_36" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_37" material="m_book_encyclopedia_set_01__part_37" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_38" material="m_book_encyclopedia_set_01__part_38" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_39" material="m_book_encyclopedia_set_01__part_39" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="books_a_col" type="box" size="0.2756 0.0815 0.1187" pos="0 0 0.1187" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="beaker_b1" pos="9.1500 9.2000 0.7880" quat="1.000000 0 0 0.000000">
+<freejoint name="beaker_b1_free"/>
+<geom type="mesh" mesh="chemistry_set__part_50_s160" material="m_chemistry_set__part_50_s160" pos="-0.6354 -0.0000 -0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="beaker_b1_col" type="cylinder" size="0.0773 0.0969" pos="0 0 0.0969" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_dark_b1" pos="9.7200 9.1500 0.7880" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_dark_b1_free"/>
+<geom type="mesh" mesh="chemistry_set__part_37_s160" material="m_chemistry_set__part_37_s160" pos="0.3200 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_38_s160" material="m_chemistry_set__part_38_s160" pos="0.3200 0.1600 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_dark_b1_col" type="cylinder" size="0.0397 0.0677" pos="0 0 0.0677" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="bottle_clear_b1" pos="10.2200 9.1500 0.7880" quat="1.000000 0 0 0.000000">
+<freejoint name="bottle_clear_b1_free"/>
+<geom type="mesh" mesh="chemistry_set__part_23_s160" material="m_chemistry_set__part_23_s160" pos="0.8000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="chemistry_set__part_24_s160" material="m_chemistry_set__part_24_s160" pos="0.8000 -0.0000 -0.0001" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="bottle_clear_b1_col" type="cylinder" size="0.0396 0.0913" pos="0 0 0.0913" group="4" mass="0.25" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="wrench_b" pos="9.7000 6.7200 0.7880" quat="0.707107 0 0 0.707107">
+<freejoint name="wrench_b_free"/>
+<geom type="mesh" mesh="combination_wrench__part_0" material="m_combination_wrench__part_0" pos="0.0002 -0.0071 0.0059" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="wrench_b_col" type="box" size="0.0283 0.1685 0.0108" pos="0 0 0.0108" group="4" mass="0.2" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="spray_paint_b" pos="11.1200 6.7000 0.7880" quat="1.000000 0 0 0.000000">
+<freejoint name="spray_paint_b_free"/>
+<geom type="mesh" mesh="spray_paint_bottles__part_0" material="m_spray_paint_bottles__part_0" pos="-0.0000 -0.0002 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="spray_paint_bottles__part_1" material="m_spray_paint_bottles__part_1" pos="-0.0000 -0.0002 0.0000" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="spray_paint_b_col" type="box" size="0.0791 0.0328 0.1143" pos="0 0 0.1143" group="4" mass="0.4" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="vice_b" pos="9.6000 6.0700 0.7880" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="bench_vice_01__part_0" material="m_bench_vice_01__part_0" pos="0.0001 0.0166 0.0856" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="bench_vice_01__part_1" material="m_bench_vice_01__part_1" pos="0.0001 0.0166 0.0856" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="bench_vice_01__part_2" material="m_bench_vice_01__part_2" pos="0.0001 0.0166 0.0856" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="bench_vice_01__part_3" material="m_bench_vice_01__part_3" pos="0.0001 0.0166 0.0856" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="vice_b_col" type="box" size="0.1002 0.1979 0.1426" pos="0 0 0.1426" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="desk_b" pos="12.1200 6.3000 0.0000" quat="0.707107 0 0 -0.707107">
+<geom type="mesh" mesh="SchoolDesk_01__part_0" material="m_SchoolDesk_01__part_0" pos="-0.0000 -0.0046 0.0005" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="desk_b_col" type="box" size="0.3559 0.2730 0.4413" pos="0 0 0.4413" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="binder_b" pos="12.1200 6.3000 0.7500" quat="0.707107 0 0 0.707107">
+<freejoint name="binder_b_free"/>
+<geom type="mesh" mesh="binder_notebook__part_0" material="m_binder_notebook__part_0" pos="-0.1352 0.0004 0.0021" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="binder_notebook__part_1" material="m_binder_notebook__part_1" pos="-0.1352 0.0004 0.0021" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="binder_b_col" type="box" size="0.2920 0.1000 0.0126" pos="0 0 0.0126" group="4" mass="0.3" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="crate_b2" pos="11.8000 4.5000 0.2600" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="plastic_crate_03__part_0" material="m_plastic_crate_03__part_0" pos="0.0000 -0.0000 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="crate_b2_col" type="box" size="0.2406 0.1325 0.1330" pos="0 0 0.1330" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="wood_crate_b" pos="10.6000 4.3000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="wooden_crate_01__part_0" material="m_wooden_crate_01__part_0" pos="-0.0000 0.0083 0.0079" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="wooden_crate_01__part_1" material="m_wooden_crate_01__part_1" pos="-0.0000 0.0083 0.0079" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="wooden_crate_01__part_2" material="m_wooden_crate_01__part_2" pos="-0.0000 0.0083 0.0079" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="wood_crate_b_col" type="box" size="0.4126 0.2045 0.1748" pos="0 0 0.1748" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="crate_b3" pos="10.4500 4.3000 0.3500" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="plastic_crate_01__part_0" material="m_plastic_crate_01__part_0" pos="-0.0000 -0.0000 0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="crate_b3_col" type="box" size="0.1490 0.2040 0.1321" pos="0 0 0.1321" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="sofa_2" pos="2.2000 0.5000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="sofa_02__part_0" material="m_sofa_02__part_0" pos="-0.0003 -0.0688 -0.0002" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="sofa_02__part_1" material="m_sofa_02__part_1" pos="-0.0003 -0.0688 -0.0002" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="sofa_2_col" type="box" size="0.9036 0.4089 0.3547" pos="0 0 0.3547" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="bookshelf" pos="4.0000 0.3600 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="wooden_bookshelf_worn__part_0" material="m_wooden_bookshelf_worn__part_0" pos="-0.0000 -0.0000 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="bookshelf_col" type="box" size="0.6870 0.2907 1.0317" pos="0 0 1.0317" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="side_table" pos="0.5500 0.5000 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="side_table_01__part_0" material="m_side_table_01__part_0" pos="-0.0000 -0.0000 0.0024" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="side_table_col" type="box" size="0.2750 0.2250 0.2753" pos="0 0 0.2753" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="vase" pos="0.5500 0.5000 0.5510" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="ceramic_vase_01__part_0" material="m_ceramic_vase_01__part_0" pos="-0.0000 -0.0000 -0.0012" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="vase_col" type="box" size="0.1018 0.1018 0.2001" pos="0 0 0.2001" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="books_lobby" pos="1.7500 1.6000 0.5230" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_0" material="m_book_encyclopedia_set_01__part_0" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_1" material="m_book_encyclopedia_set_01__part_1" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_2" material="m_book_encyclopedia_set_01__part_2" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_3" material="m_book_encyclopedia_set_01__part_3" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_4" material="m_book_encyclopedia_set_01__part_4" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_5" material="m_book_encyclopedia_set_01__part_5" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_6" material="m_book_encyclopedia_set_01__part_6" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_7" material="m_book_encyclopedia_set_01__part_7" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_8" material="m_book_encyclopedia_set_01__part_8" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_9" material="m_book_encyclopedia_set_01__part_9" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_10" material="m_book_encyclopedia_set_01__part_10" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_11" material="m_book_encyclopedia_set_01__part_11" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_12" material="m_book_encyclopedia_set_01__part_12" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_13" material="m_book_encyclopedia_set_01__part_13" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_14" material="m_book_encyclopedia_set_01__part_14" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_15" material="m_book_encyclopedia_set_01__part_15" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_16" material="m_book_encyclopedia_set_01__part_16" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_17" material="m_book_encyclopedia_set_01__part_17" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_18" material="m_book_encyclopedia_set_01__part_18" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_19" material="m_book_encyclopedia_set_01__part_19" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_20" material="m_book_encyclopedia_set_01__part_20" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_21" material="m_book_encyclopedia_set_01__part_21" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_22" material="m_book_encyclopedia_set_01__part_22" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_23" material="m_book_encyclopedia_set_01__part_23" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_24" material="m_book_encyclopedia_set_01__part_24" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_25" material="m_book_encyclopedia_set_01__part_25" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_26" material="m_book_encyclopedia_set_01__part_26" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_27" material="m_book_encyclopedia_set_01__part_27" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_28" material="m_book_encyclopedia_set_01__part_28" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_29" material="m_book_encyclopedia_set_01__part_29" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_30" material="m_book_encyclopedia_set_01__part_30" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_31" material="m_book_encyclopedia_set_01__part_31" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_32" material="m_book_encyclopedia_set_01__part_32" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_33" material="m_book_encyclopedia_set_01__part_33" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_34" material="m_book_encyclopedia_set_01__part_34" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_35" material="m_book_encyclopedia_set_01__part_35" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_36" material="m_book_encyclopedia_set_01__part_36" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_37" material="m_book_encyclopedia_set_01__part_37" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_38" material="m_book_encyclopedia_set_01__part_38" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="book_encyclopedia_set_01__part_39" material="m_book_encyclopedia_set_01__part_39" pos="-0.2563 0.0195 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="books_lobby_col" type="box" size="0.2756 0.0815 0.1187" pos="0 0 0.1187" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="chair_lobby" pos="2.8000 1.9000 0.0000" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="SchoolChair_01__part_0" material="m_SchoolChair_01__part_0" pos="-0.0000 -0.0000 0.0017" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="chair_lobby_col" type="box" size="0.2829 0.3376 0.5030" pos="0 0 0.5030" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="plant_big_1" pos="12.1000 3.6500 0.0000" quat="1.000000 0 0 0.000000">
+<geom type="mesh" mesh="potted_plant_01__part_0" material="m_potted_plant_01__part_0" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_01__part_1" material="m_potted_plant_01__part_1" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_01__part_2" material="m_potted_plant_01__part_2" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_01__part_3" material="m_potted_plant_01__part_3" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="plant_big_1_col" type="box" size="0.2937 0.3168 0.6751" pos="0 0 0.6751" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="plant_big_2" pos="7.9000 3.6500 0.0000" quat="0.877583 0 0 0.479426">
+<geom type="mesh" mesh="potted_plant_01__part_0" material="m_potted_plant_01__part_0" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_01__part_1" material="m_potted_plant_01__part_1" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_01__part_2" material="m_potted_plant_01__part_2" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="potted_plant_01__part_3" material="m_potted_plant_01__part_3" pos="0.0447 -0.0469 0.0137" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="plant_big_2_col" type="box" size="0.2937 0.3168 0.6751" pos="0 0 0.6751" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="cabinet_lobby" pos="12.0900 2.0000 0.0000" quat="0.707107 0 0 0.707107">
+<geom type="mesh" mesh="modern_wooden_cabinet__part_0" material="m_modern_wooden_cabinet__part_0" pos="-0.0000 -0.0100 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="modern_wooden_cabinet__part_1" material="m_modern_wooden_cabinet__part_1" pos="-0.0000 -0.0100 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom type="mesh" mesh="modern_wooden_cabinet__part_2" material="m_modern_wooden_cabinet__part_2" pos="-0.0000 -0.0100 -0.0000" contype="0" conaffinity="0" group="0" mass="0"/>
+<geom name="cabinet_lobby_col" type="box" size="1.2200 0.2600 0.3401" pos="0 0 0.3401" group="4" rgba="1 0 0 0.2"/>
+</body>
+<body name="binder_lobby" pos="10.3000 3.0000 0.7880" quat="0.988771 0 0 0.149438">
+<freejoint name="binder_lobby_free"/>
+<geom type="mesh" mesh="binder_notebook__part_0" material="m_binder_notebook__part_0" pos="-0.1352 0.0004 0.0021" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom type="mesh" mesh="binder_notebook__part_1" material="m_binder_notebook__part_1" pos="-0.1352 0.0004 0.0021" contype="1" conaffinity="1" condim="6" friction="1.5 0.05 0.01" group="0" mass="0"/>
+<geom name="binder_lobby_col" type="box" size="0.2920 0.1000 0.0126" pos="0 0 0.0126" group="4" mass="0.3" contype="0" conaffinity="0" rgba="0 1 0 0.2"/>
+</body>
+<body name="occluder" pos="0.0000 -3.0000 -2.0000" quat="1.000000 0 0 0.000000" mocap="true">
+<geom type="mesh" mesh="cardboard_box_01__part_0_s75" material="m_cardboard_box_01__part_0_s75" pos="-0.0008 0.0246 0.0051" contype="0" conaffinity="0" group="0" mass="0"/>
+</body>
+  </worldbody>
+  <contact>
+    <exclude body1="world" body2="door_a"/>
+    <exclude body1="world" body2="door_b"/>
+  </contact>
+  <actuator>
+    <position name="door_a_opener" joint="door_a_hinge" kp="400" kv="120" ctrlrange="-1.75 0"/>
+    <position name="door_b_opener" joint="door_b_hinge" kp="400" kv="120" ctrlrange="-1.75 0"/>
+  </actuator>
+</mujoco>

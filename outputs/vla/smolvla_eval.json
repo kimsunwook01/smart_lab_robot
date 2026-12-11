@@ -1,0 +1,169 @@
+{
+ "episodes": [
+  {
+   "episode": 0,
+   "seed": 1000,
+   "target_xy": [
+    2.613,
+    6.517
+   ],
+   "object_dz_cm": -0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 2.7,
+   "gripper_closed_at_s": 6.9,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 797.4
+  },
+  {
+   "episode": 1,
+   "seed": 1001,
+   "target_xy": [
+    2.668,
+    6.423
+   ],
+   "object_dz_cm": -0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 5.7,
+   "gripper_closed_at_s": 8.6,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 82.6
+  },
+  {
+   "episode": 2,
+   "seed": 1002,
+   "target_xy": [
+    2.528,
+    6.477
+   ],
+   "object_dz_cm": 0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 4.6,
+   "gripper_closed_at_s": 7.4,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 81.2
+  },
+  {
+   "episode": 3,
+   "seed": 1003,
+   "target_xy": [
+    2.413,
+    6.461
+   ],
+   "object_dz_cm": 0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 7.8,
+   "gripper_closed_at_s": 7.5,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 81.0
+  },
+  {
+   "episode": 4,
+   "seed": 1004,
+   "target_xy": [
+    2.301,
+    6.441
+   ],
+   "object_dz_cm": 3.8,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 7.9,
+   "gripper_closed_at_s": 9.0,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 81.2
+  },
+  {
+   "episode": 5,
+   "seed": 1005,
+   "target_xy": [
+    2.349,
+    6.569
+   ],
+   "object_dz_cm": 3.8,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 0.5,
+   "gripper_closed_at_s": 5.9,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 81.0
+  },
+  {
+   "episode": 6,
+   "seed": 1006,
+   "target_xy": [
+    2.502,
+    6.516
+   ],
+   "object_dz_cm": 0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 6.5,
+   "gripper_closed_at_s": 9.5,
+   "latency_ms_median": 3.2,
+   "latency_ms_max": 82.2
+  },
+  {
+   "episode": 7,
+   "seed": 1007,
+   "target_xy": [
+    2.343,
+    6.551
+   ],
+   "object_dz_cm": 0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 1.2,
+   "gripper_closed_at_s": 8.4,
+   "latency_ms_median": 3.2,
+   "latency_ms_max": 84.9
+  },
+  {
+   "episode": 8,
+   "seed": 1008,
+   "target_xy": [
+    2.4,
+    6.55
+   ],
+   "object_dz_cm": 0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 8.4,
+   "gripper_closed_at_s": 6.7,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 81.3
+  },
+  {
+   "episode": 9,
+   "seed": 1009,
+   "target_xy": [
+    2.334,
+    6.472
+   ],
+   "object_dz_cm": 0.0,
+   "finger_contact": false,
+   "success": false,
+   "min_tip_to_cap_cm": 6.4,
+   "gripper_closed_at_s": 7.7,
+   "latency_ms_median": 3.1,
+   "latency_ms_max": 80.6
+  }
+ ],
+ "train": {
+  "logged_points": 30,
+  "first": [
+   "100",
+   "0.420"
+  ],
+  "last": [
+   "3K",
+   "0.009"
+  ]
+ },
+ "demos": {
+  "episodes": 50,
+  "frames": 6659
+ }
+}

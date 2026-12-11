@@ -1,0 +1,143 @@
+{
+ "id": "metal_office_desk",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/metal_office_desk",
+ "bbox_min": [
+  -1.000001,
+  -0.478103,
+  0.0
+ ],
+ "bbox_max": [
+  1.0,
+  0.46911,
+  0.7875
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "metal_office_desk_tray_02",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 252
+  },
+  {
+   "name": "part_1",
+   "node": "metal_office_desk_drawer_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 368
+  },
+  {
+   "name": "part_2",
+   "node": "metal_office_desk_drawer_02",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 368
+  },
+  {
+   "name": "part_3",
+   "node": "metal_office_desk_drawer_05",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 368
+  },
+  {
+   "name": "part_4",
+   "node": "metal_office_desk_drawer_03",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 368
+  },
+  {
+   "name": "part_5",
+   "node": "metal_office_desk_drawer_04",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 368
+  },
+  {
+   "name": "part_6",
+   "node": "metal_office_desk",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 4186
+  },
+  {
+   "name": "part_7",
+   "node": "metal_office_desk_tray_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 252
+  },
+  {
+   "name": "part_8",
+   "node": "metal_office_desk_drawer_06",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "metal_office_desk",
+   "faces": 368
+  }
+ ]
+}

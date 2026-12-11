@@ -1,0 +1,50 @@
+asset,used_as,source,author,license,modifications
+RB-Y1 Model A (rby1a_1.2.xml + meshes),robot,https://github.com/google-deepmind/mujoco_menagerie/tree/main/rainbow_robotics_rby1,Rainbow Robotics / MuJoCo Menagerie,Apache-2.0,"added cameras (head RGB-D, 2 wrist), LiDAR/IMU/F-T sites & sensors; wheel servo kv=150 + torque limit 60 Nm; low-friction base (caster) contact; gravity compensation on upper body; mesh paths rewritten; grip site at finger pads"
+metal_office_desk,lab benches / reception desk,https://polyhaven.com/a/metal_office_desk,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up, box collider"
+chemistry_set,"reagent bottles (dark/clear), beakers, test tube rack, bunsen burner",https://polyhaven.com/a/chemistry_set,Poly Haven,CC0,"split by glTF node into 14 graspable items, scaled x1.6, glass alpha 0.45, convex-hull colliders"
+industrial_microscope,microscope,https://polyhaven.com/a/industrial_microscope,Poly Haven,CC0,converted to OBJ/PNG
+vintage_microscope,microscope,https://polyhaven.com/a/vintage_microscope,Poly Haven,CC0,converted to OBJ/PNG
+drawer_cabinet,storage cabinets,https://polyhaven.com/a/drawer_cabinet,Poly Haven,CC0,converted to OBJ/PNG
+Shelf_01,shelves,https://polyhaven.com/a/Shelf_01,Poly Haven,CC0,converted to OBJ/PNG
+desk_lamp_arm_01,desk lamp,https://polyhaven.com/a/desk_lamp_arm_01,Poly Haven,CC0,converted to OBJ/PNG
+metal_toolbox,toolbox,https://polyhaven.com/a/metal_toolbox,Poly Haven,CC0,"converted, free joint"
+bleach_bottle,plastic bottle,https://polyhaven.com/a/bleach_bottle,Poly Haven,CC0,"converted, free joint"
+multi_cleaner_bottle,spray bottle,https://polyhaven.com/a/multi_cleaner_bottle,Poly Haven,CC0,"converted, free joint"
+plastic_bottle_gallon,plastic bottle (jug),https://polyhaven.com/a/plastic_bottle_gallon,Poly Haven,CC0,"converted, free joint"
+medical_box,first aid kit,https://polyhaven.com/a/medical_box,Poly Haven,CC0,"converted, free joint"
+cardboard_box_01,box / occluder,https://polyhaven.com/a/cardboard_box_01,Poly Haven,CC0,converted; scaled x0.75 mocap occluder for occlusion tests
+plastic_crate_02,sample crate,https://polyhaven.com/a/plastic_crate_02,Poly Haven,CC0,converted to OBJ/PNG
+korean_fire_extinguisher_01,fire extinguishers,https://polyhaven.com/a/korean_fire_extinguisher_01,Poly Haven,CC0,converted to OBJ/PNG
+metal_trash_can,trash bins,https://polyhaven.com/a/metal_trash_can,Poly Haven,CC0,converted to OBJ/PNG
+WetFloorSign_01,wet floor sign,https://polyhaven.com/a/WetFloorSign_01,Poly Haven,CC0,converted to OBJ/PNG
+Sofa_01,lobby sofa,https://polyhaven.com/a/Sofa_01,Poly Haven,CC0,converted to OBJ/PNG
+CoffeeTable_01,lobby table,https://polyhaven.com/a/CoffeeTable_01,Poly Haven,CC0,converted to OBJ/PNG
+potted_plant_02,plant,https://polyhaven.com/a/potted_plant_02,Poly Haven,CC0,converted to OBJ/PNG
+SchoolChair_01,chair,https://polyhaven.com/a/SchoolChair_01,Poly Haven,CC0,converted to OBJ/PNG
+"floor/wall textures (white_marble_floor, light-gray-floor-tile, grigia_caldera_porcelain_floor, gray_floor, smooth_light_gray_plaster, light_gray_plaster, white_wall, light_blue_wall, seamless_wood_planks_floor)",floors / walls / door,LIBERO (via course Week10 package) https://github.com/Lifelong-Robot-Learning/LIBERO,Lifelong Robot Learning,MIT (assets/licenses/LIBERO-LICENSE.txt),copied unchanged
+"building shell (floors, walls, door frames, 2 hinged doors with levers, fume hood, signs, charging pad, lights, cameras)",environment,authored in package/scene.py,this project,—,—
+YOLOE-11L-seg weights + MobileCLIP text encoder,detector,https://docs.ultralytics.com/models/yoloe,Ultralytics / THU-MIG,AGPL-3.0 (Ultralytics),fine-tuned on synthetic data -> weights/yoloe_lab_best.pt
+SAM 2.1-B weights,prompted segmentation,https://github.com/facebookresearch/sam2 (via Ultralytics),Meta AI,Apache-2.0,unchanged
+SchoolDesk_01,lab B writing desk,https://polyhaven.com/a/SchoolDesk_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+book_encyclopedia_set_01,"books (lab A crate, lobby table)",https://polyhaven.com/a/book_encyclopedia_set_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+binder_notebook,binders (movable distractors),https://polyhaven.com/a/binder_notebook,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+plastic_crate_01,stacked crate,https://polyhaven.com/a/plastic_crate_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+plastic_crate_03,stacked crate,https://polyhaven.com/a/plastic_crate_03,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+wooden_bookshelf_worn,lobby bookshelf,https://polyhaven.com/a/wooden_bookshelf_worn,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+potted_plant_01,large plants,https://polyhaven.com/a/potted_plant_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+potted_plant_04,small plant on bench,https://polyhaven.com/a/potted_plant_04,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+side_table_01,lobby side table,https://polyhaven.com/a/side_table_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+sofa_02,lobby sofa,https://polyhaven.com/a/sofa_02,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+ceramic_vase_01,vase,https://polyhaven.com/a/ceramic_vase_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+combination_wrench,wrench (movable distractor),https://polyhaven.com/a/combination_wrench,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+spray_paint_bottles,spray paint cans (distractor),https://polyhaven.com/a/spray_paint_bottles,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+bench_vice_01,bench vice,https://polyhaven.com/a/bench_vice_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+modern_wooden_cabinet,lobby cabinet,https://polyhaven.com/a/modern_wooden_cabinet,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+wooden_crate_01,wooden crates,https://polyhaven.com/a/wooden_crate_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+WoodenChair_01,"downloaded, not placed",https://polyhaven.com/a/WoodenChair_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+adjustable_wrench,"downloaded, not placed",https://polyhaven.com/a/adjustable_wrench,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+power_box_01,"downloaded, not placed",https://polyhaven.com/a/power_box_01,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+industrial_wall_lamp,"downloaded, not placed",https://polyhaven.com/a/industrial_wall_lamp,Poly Haven,CC0,"glTF 1k -> OBJ/PNG, Y-up->Z-up"
+"MolmoBot code (MolmoBot/MolmoBot, third_party/MolmoBot)",VLA policy wrapper / model code (unchanged),https://github.com/allenai/MolmoBot,Allen Institute for AI,Apache-2.0,unchanged; served by third_party/molmobot_server.py
+"MolmoBot-RBY1Multitask checkpoint (model.pt, 20 GB)",zero-shot VLA,https://huggingface.co/allenai/MolmoBot-RBY1Multitask,Allen Institute for AI,Apache-2.0,none (not included in ZIP; download)
+lerobot/smolvla_base,VLA initialisation for fine-tuning,https://huggingface.co/lerobot/smolvla_base,Hugging Face LeRobot,Apache-2.0,fine-tuned on this scene's demonstrations -> runs/smolvla_rby1

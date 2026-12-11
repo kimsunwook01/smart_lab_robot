@@ -1,0 +1,45 @@
+{
+ "id": "spray_paint_bottles",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/spray_paint_bottles",
+ "bbox_min": [
+  -0.079083,
+  -0.032631,
+  -0.0
+ ],
+ "bbox_max": [
+  0.079083,
+  0.033013,
+  0.22864
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "spray_paint_bottles_dirty",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "spray_paint_bottles_dirty",
+   "faces": 2520
+  },
+  {
+   "name": "part_1",
+   "node": "spray_paint_bottles",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "spray_paint_bottles",
+   "faces": 2520
+  }
+ ]
+}

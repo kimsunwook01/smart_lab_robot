@@ -1,0 +1,745 @@
+{
+ "id": "chemistry_set",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/chemistry_set",
+ "bbox_min": [
+  -0.524792,
+  -0.125015,
+  -0.00902
+ ],
+ "bbox_max": [
+  0.553558,
+  0.228911,
+  0.419993
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "chemistry_set_test_tube_stand_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 6304
+  },
+  {
+   "name": "part_1",
+   "node": "chemistry_set_test_tube_stand_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 5536
+  },
+  {
+   "name": "part_2",
+   "node": "chemistry_set_bunsen_burner",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 2658
+  },
+  {
+   "name": "part_3",
+   "node": "chemistry_set_clamp_tool",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 1522
+  },
+  {
+   "name": "part_4",
+   "node": "chemistry_set_bottle_label_g",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 24
+  },
+  {
+   "name": "part_5",
+   "node": "chemistry_set_bottle_label_f",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 24
+  },
+  {
+   "name": "part_6",
+   "node": "chemistry_set_bottle_label_e",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 24
+  },
+  {
+   "name": "part_7",
+   "node": "chemistry_set_bottle_label_d",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 24
+  },
+  {
+   "name": "part_8",
+   "node": "chemistry_set_bottle_label_c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 16
+  },
+  {
+   "name": "part_9",
+   "node": "chemistry_set_bottle_label_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 16
+  },
+  {
+   "name": "part_10",
+   "node": "chemistry_set_bottle_label_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 16
+  },
+  {
+   "name": "part_11",
+   "node": "chemistry_set_bottle_content_f",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 272
+  },
+  {
+   "name": "part_12",
+   "node": "chemistry_set_bottle_content_e",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 272
+  },
+  {
+   "name": "part_13",
+   "node": "chemistry_set_bottle_content_d",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 304
+  },
+  {
+   "name": "part_14",
+   "node": "chemistry_set_bottle_content_c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 272
+  },
+  {
+   "name": "part_15",
+   "node": "chemistry_set_bottle_content_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 272
+  },
+  {
+   "name": "part_16",
+   "node": "chemistry_set_bottle_content_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 272
+  },
+  {
+   "name": "part_17",
+   "node": "chemistry_set_bottle_clear_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 480
+  },
+  {
+   "name": "part_18",
+   "node": "chemistry_set_bottle_clear_e_dropper_8e4783",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 1004
+  },
+  {
+   "name": "part_19",
+   "node": "chemistry_set_bottle_clear_e_dropper_c80d86",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 320
+  },
+  {
+   "name": "part_20",
+   "node": "chemistry_set_bottle_clear_e",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 1468
+  },
+  {
+   "name": "part_21",
+   "node": "chemistry_set_bottle_clear_d_cork",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 224
+  },
+  {
+   "name": "part_22",
+   "node": "chemistry_set_bottle_clear_d",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 1056
+  },
+  {
+   "name": "part_23",
+   "node": "chemistry_set_bottle_clear_c_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 480
+  },
+  {
+   "name": "part_24",
+   "node": "chemistry_set_bottle_clear_c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 800
+  },
+  {
+   "name": "part_25",
+   "node": "chemistry_set_bottle_clear_b_cork",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 224
+  },
+  {
+   "name": "part_26",
+   "node": "chemistry_set_bottle_clear_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 864
+  },
+  {
+   "name": "part_27",
+   "node": "chemistry_set_bottle_clear_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 736
+  },
+  {
+   "name": "part_28",
+   "node": "chemistry_set_bottle_dark_e_dropper_1d76d8",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 1004
+  },
+  {
+   "name": "part_29",
+   "node": "chemistry_set_bottle_dark_e_dropper_d484c7",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 320
+  },
+  {
+   "name": "part_30",
+   "node": "chemistry_set_bottle_dark_e",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 1468
+  },
+  {
+   "name": "part_31",
+   "node": "chemistry_set_bottle_dark_d_cork",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 224
+  },
+  {
+   "name": "part_32",
+   "node": "chemistry_set_bottle_dark_d",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 1056
+  },
+  {
+   "name": "part_33",
+   "node": "chemistry_set_bottle_dark_c_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 608
+  },
+  {
+   "name": "part_34",
+   "node": "chemistry_set_bottle_dark_c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 800
+  },
+  {
+   "name": "part_35",
+   "node": "chemistry_set_bottle_dark_b_cork",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 224
+  },
+  {
+   "name": "part_36",
+   "node": "chemistry_set_bottle_dark_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 864
+  },
+  {
+   "name": "part_37",
+   "node": "chemistry_set_bottle_dark_a_lid",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 608
+  },
+  {
+   "name": "part_38",
+   "node": "chemistry_set_bottle_dark_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 736
+  },
+  {
+   "name": "part_39",
+   "node": "chemistry_set_clamp_stand",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 1830
+  },
+  {
+   "name": "part_40",
+   "node": "chemistry_set_clamp",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 1068
+  },
+  {
+   "name": "part_41",
+   "node": "chemistry_set_test_tube_content_f",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 224
+  },
+  {
+   "name": "part_42",
+   "node": "chemistry_set_test_tube_content_e",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 224
+  },
+  {
+   "name": "part_43",
+   "node": "chemistry_set_test_tube_content_d",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 224
+  },
+  {
+   "name": "part_44",
+   "node": "chemistry_set_test_tube_content_c",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 224
+  },
+  {
+   "name": "part_45",
+   "node": "chemistry_set_test_tube_content_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "chemistry_set",
+   "faces": 224
+  },
+  {
+   "name": "part_46",
+   "node": "chemistry_set_test_tube_content_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 224
+  },
+  {
+   "name": "part_47",
+   "node": "chemistry_set_test_tube_b",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 416
+  },
+  {
+   "name": "part_48",
+   "node": "chemistry_set_test_tube_a",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 416
+  },
+  {
+   "name": "part_49",
+   "node": "chemistry_set_beaker_small",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 1340
+  },
+  {
+   "name": "part_50",
+   "node": "chemistry_set_beaker_med",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 1340
+  },
+  {
+   "name": "part_51",
+   "node": "chemistry_set_beaker_large",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "chemistry_set_glass",
+   "faces": 808
+  }
+ ]
+}

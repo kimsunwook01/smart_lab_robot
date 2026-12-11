@@ -1,0 +1,73 @@
+{
+ "id": "bench_vice_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/bench_vice_01",
+ "bbox_min": [
+  -0.100358,
+  -0.214494,
+  -0.085586
+ ],
+ "bbox_max": [
+  0.100125,
+  0.181227,
+  0.199563
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "bench_vice_bar",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "bench_vice_01",
+   "faces": 288
+  },
+  {
+   "name": "part_1",
+   "node": "bench_vice_dial",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "bench_vice_01",
+   "faces": 198
+  },
+  {
+   "name": "part_2",
+   "node": "bench_vice_clamp",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "bench_vice_01",
+   "faces": 842
+  },
+  {
+   "name": "part_3",
+   "node": "bench_vice_frame",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "bench_vice_01",
+   "faces": 1536
+  }
+ ]
+}

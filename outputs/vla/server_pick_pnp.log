@@ -1,0 +1,53 @@
+INFO:olmo.eval.real_robot_molmobot_rby1_door:Loading checkpoint from: weights/molmobot/MolmoBot-RBY1Multitask
+INFO:olmo.models.molmobot.inference_wrapper:Loading config from weights/molmobot/MolmoBot-RBY1Multitask/config.yaml
+INFO:olmo.models.molmobot.inference_wrapper:Model config: action_horizon=16, action_dim=20, n_obs_steps=1, flow_steps=10, States mode: cross_attn
+INFO:olmo.models.molmobot.inference_wrapper:Building model...
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-4B-Instruct-2507/cdbee75f17c01a7cc42f958dc650907174af0554/config.json?%2FQwen%2FQwen3-4B-Instruct-2507%2Fresolve%2Fmain%2Fconfig.json=&etag=%226988f134db143052042f2bd6e0c897bc6a605189%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-4B-Instruct-2507/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json?%2FQwen%2FQwen3-4B-Instruct-2507%2Fresolve%2Fmain%2Ftokenizer_config.json=&etag=%2251c1be0d9192e7f6e6596de71d0f07d58fbc32ac%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-4B-Instruct-2507/cdbee75f17c01a7cc42f958dc650907174af0554/config.json?%2FQwen%2FQwen3-4B-Instruct-2507%2Fresolve%2Fmain%2Fconfig.json=&etag=%226988f134db143052042f2bd6e0c897bc6a605189%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-4B-Instruct-2507/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json?%2FQwen%2FQwen3-4B-Instruct-2507%2Fresolve%2Fmain%2Ftokenizer_config.json=&etag=%2251c1be0d9192e7f6e6596de71d0f07d58fbc32ac%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507 "HTTP/1.1 200 OK"
+INFO:root:Padding tokenizer with 267 tokens
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-4B-Instruct-2507/cdbee75f17c01a7cc42f958dc650907174af0554/config.json?%2FQwen%2FQwen3-4B-Instruct-2507%2Fresolve%2Fmain%2Fconfig.json=&etag=%226988f134db143052042f2bd6e0c897bc6a605189%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-4B-Instruct-2507/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json?%2FQwen%2FQwen3-4B-Instruct-2507%2Fresolve%2Fmain%2Ftokenizer_config.json=&etag=%2251c1be0d9192e7f6e6596de71d0f07d58fbc32ac%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507 "HTTP/1.1 200 OK"
+INFO:olmo.train.checkpointer:Loading model state from unsharded checkpoint weights/molmobot/MolmoBot-RBY1Multitask...
+INFO:olmo.train.checkpointer:Done in 3.3 seconds
+INFO:olmo.models.molmobot.inference_wrapper:Model loaded successfully
+third_party/MolmoBot/olmo/data/video_loader.py:55: RuntimeWarning: Mean of empty slice
+  return 1 / (self.timestamps[1:] - self.timestamps[:-1]).mean()
+~/micromamba/envs/molmobot/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+INFO:olmo.models.molmobot.inference_wrapper:Built state preprocessor from checkpoint config
+INFO:olmo.models.molmobot.inference_wrapper:Built action postprocessor from checkpoint config
+INFO:olmo.models.molmobot.inference_wrapper:  action_key: action
+INFO:olmo.models.molmobot.inference_wrapper:  action_norm_mode: quantiles
+INFO:olmo.models.molmobot.inference_wrapper:  repos with stats: ['synthmanip']
+INFO:olmo.models.molmobot.inference_wrapper:    synthmanip/observation.state/min: len=22
+INFO:olmo.models.molmobot.inference_wrapper:    synthmanip/observation.state/max: len=22
+INFO:olmo.models.molmobot.inference_wrapper:    synthmanip/action/q01: len=20
+INFO:olmo.models.molmobot.inference_wrapper:    synthmanip/action/q99: len=20
+INFO:olmo.eval.real_robot_molmobot_rby1_door:Model loaded successfully
+INFO:root:model loaded in 13.0s
+READY
+INFO:olmo.eval.real_robot_molmobot_rby1_multitask:Observation keys: ['wrist_camera_r', 'head_camera', 'wrist_camera_l', 'qpos', 'task']
+INFO:olmo.eval.real_robot_molmobot_rby1_multitask:  qpos keys: ['base', 'left_arm', 'left_gripper', 'right_arm', 'right_gripper', 'torso']
+~/micromamba/envs/molmobot/lib/python3.11/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4314.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+INFO:olmo.eval.real_robot_molmobot_rby1_multitask:Observation keys: ['wrist_camera_r', 'head_camera', 'wrist_camera_l', 'qpos', 'task']
+INFO:olmo.eval.real_robot_molmobot_rby1_multitask:  qpos keys: ['base', 'left_arm', 'left_gripper', 'right_arm', 'right_gripper', 'torso']
+INFO:olmo.eval.real_robot_molmobot_rby1_multitask:Observation keys: ['wrist_camera_r', 'head_camera', 'wrist_camera_l', 'qpos', 'task']
+INFO:olmo.eval.real_robot_molmobot_rby1_multitask:  qpos keys: ['base', 'left_arm', 'left_gripper', 'right_arm', 'right_gripper', 'torso']

@@ -1,0 +1,87 @@
+{
+ "id": "drawer_cabinet",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/drawer_cabinet",
+ "bbox_min": [
+  -0.570539,
+  -0.240431,
+  -0.0
+ ],
+ "bbox_max": [
+  0.570539,
+  0.247653,
+  1.881254
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "drawer_cabinet_drawer_04",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "drawer_cabinet",
+   "faces": 2052
+  },
+  {
+   "name": "part_1",
+   "node": "drawer_cabinet_drawer_03",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "drawer_cabinet",
+   "faces": 2052
+  },
+  {
+   "name": "part_2",
+   "node": "drawer_cabinet_drawer_02",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "drawer_cabinet",
+   "faces": 2052
+  },
+  {
+   "name": "part_3",
+   "node": "drawer_cabinet_drawer_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "drawer_cabinet",
+   "faces": 2052
+  },
+  {
+   "name": "part_4",
+   "node": "drawer_cabinet",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "drawer_cabinet",
+   "faces": 18198
+  }
+ ]
+}

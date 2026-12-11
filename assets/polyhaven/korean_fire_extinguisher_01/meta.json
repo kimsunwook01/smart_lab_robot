@@ -1,0 +1,59 @@
+{
+ "id": "korean_fire_extinguisher_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+ "bbox_min": [
+  -0.139979,
+  -0.244203,
+  0.0
+ ],
+ "bbox_max": [
+  0.139979,
+  0.12324,
+  0.659251
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "korean_fire_extinguisher_01_2964d7",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "korean_fire_extinguisher_01_body",
+   "faces": 9561
+  },
+  {
+   "name": "part_1",
+   "node": "korean_fire_extinguisher_01_af8923",
+   "texture": true,
+   "rgba": [
+    1.0,
+    1.0,
+    1.0,
+    0.30196078431372547
+   ],
+   "glass": true,
+   "material": "korean_fire_extinguisher_01_glass",
+   "faces": 320
+  },
+  {
+   "name": "part_2",
+   "node": "korean_fire_extinguisher_01_cb4cc2",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "korean_fire_extinguisher_01_paper",
+   "faces": 32
+  }
+ ]
+}

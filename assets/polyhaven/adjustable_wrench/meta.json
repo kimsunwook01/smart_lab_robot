@@ -1,0 +1,59 @@
+{
+ "id": "adjustable_wrench",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/adjustable_wrench",
+ "bbox_min": [
+  -0.052672,
+  -0.015294,
+  -0.04867
+ ],
+ "bbox_max": [
+  0.015672,
+  0.015296,
+  0.20546
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "adjustable_wrench",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "adjustable_wrench",
+   "faces": 3244
+  },
+  {
+   "name": "part_1",
+   "node": "adjustable_wrench_nut",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "adjustable_wrench",
+   "faces": 256
+  },
+  {
+   "name": "part_2",
+   "node": "adjustable_wrench_jaw",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "adjustable_wrench",
+   "faces": 1890
+  }
+ ]
+}

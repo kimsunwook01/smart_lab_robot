@@ -1,0 +1,45 @@
+{
+ "id": "industrial_wall_lamp",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/industrial_wall_lamp",
+ "bbox_min": [
+  -0.136724,
+  -0.140378,
+  -0.214953
+ ],
+ "bbox_max": [
+  0.136737,
+  -0.0,
+  0.214953
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "industrial_wall_lamp_f10dfe",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "industrial_wall_lamp",
+   "faces": 3698
+  },
+  {
+   "name": "part_1",
+   "node": "industrial_wall_lamp_09aca2",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": true,
+   "material": "industrial_wall_lamp_glass",
+   "faces": 748
+  }
+ ]
+}

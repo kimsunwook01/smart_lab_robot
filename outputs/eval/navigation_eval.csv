@@ -1,0 +1,7 @@
+goal,x,y,success,time_s,final_err_m,driven_m,doors_opened,replans
+lab_a,2.6,7.8,True,31.7,0.12,9.53,1,1
+lab_b,9.9,7.8,True,35.3,0.104,8.02,1,2
+charging,11.3,0.95,True,39.8,0.086,13.07,0,1
+lab_a_bench,1.4,8.2,True,41.6,0.084,14.44,0,1
+corridor,6.25,7.0,True,21.0,0.099,5.27,0,1
+lobby,6.25,1.6,True,14.1,0.162,5.37,0,0

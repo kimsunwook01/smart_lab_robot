@@ -1,0 +1,12 @@
+bench,target,class,detected_as,n_feasible,grasp,width_cm,lift_cm,contact,result,why
+bench_a2,bottle_dark_b,reagent bottle,reagent bottle,1,top,4.5,10.3,True,lifted,
+bench_a2,beaker_small,beaker,beaker,0,,,,,no feasible grasp,too wide
+bench_a2,bottle_clear_a,reagent bottle,reagent bottle,2,top,5.5,10.0,True,lifted,
+bench_a2,bottle_dark_c,reagent bottle,reagent bottle,3,top,3.6,10.6,True,lifted,
+bench_a2,gallon_jug_a,plastic bottle,beaker,1,top,4.9,0.0,False,failed,
+bench_a2,spray_bottle_a,spray bottle,spray bottle,3,side,5.6,4.4,False,failed,
+bench_b2,toolbox_b,toolbox,toolbox,0,,,,,no feasible grasp,too wide
+bench_b2,spray_bottle_b,spray bottle,spray bottle,1,top,4.2,-0.0,False,failed,
+bench_b2,bottle_clear_d,reagent bottle,reagent bottle,1,top,2.7,6.9,False,failed,
+bench_b2,bottle_dark_e,reagent bottle,reagent bottle,0,,,,,no feasible grasp,robot body collision; too wide; unreachable
+bench_b2,bleach_bottle_b,plastic bottle,plastic bottle,2,top,2.4,0.0,False,failed,

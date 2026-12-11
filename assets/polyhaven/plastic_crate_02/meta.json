@@ -1,0 +1,31 @@
+{
+ "id": "plastic_crate_02",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/plastic_crate_02",
+ "bbox_min": [
+  -0.252751,
+  -0.202751,
+  -1.6e-05
+ ],
+ "bbox_max": [
+  0.252751,
+  0.202751,
+  0.254073
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "plastic_crate_02",
+   "texture": true,
+   "rgba": [
+    1.0,
+    0.40784313725490196,
+    0.0,
+    1.0
+   ],
+   "glass": false,
+   "material": "plastic_crate_02",
+   "faces": 5840
+  }
+ ]
+}

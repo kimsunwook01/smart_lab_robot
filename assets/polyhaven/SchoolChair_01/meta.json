@@ -1,0 +1,31 @@
+{
+ "id": "SchoolChair_01",
+ "license": "CC0",
+ "source": "https://polyhaven.com/a/SchoolChair_01",
+ "bbox_min": [
+  -0.282927,
+  -0.337627,
+  -0.001709
+ ],
+ "bbox_max": [
+  0.282927,
+  0.337627,
+  1.004327
+ ],
+ "parts": [
+  {
+   "name": "part_0",
+   "node": "SchoolChair_01",
+   "texture": true,
+   "rgba": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "glass": false,
+   "material": "schoolchair_01",
+   "faces": 5072
+  }
+ ]
+}

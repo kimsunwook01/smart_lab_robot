@@ -1,0 +1,1431 @@
+{
+ "rooms": {
+  "lobby": [
+   0.0,
+   0.0,
+   12.5,
+   4.0
+  ],
+  "corridor": [
+   5.0,
+   4.0,
+   7.5,
+   10.0
+  ],
+  "lab_a": [
+   0.0,
+   4.0,
+   5.0,
+   10.0
+  ],
+  "lab_b": [
+   7.5,
+   4.0,
+   12.5,
+   10.0
+  ]
+ },
+ "room_names_ko": {
+  "lobby": "로비",
+  "corridor": "복도",
+  "lab_a": "실험실 A (소재 합성실)",
+  "lab_b": "실험실 B (소재 분석실)"
+ },
+ "doors": {
+  "door_a": {
+   "hinge": [
+    5.0,
+    7.6
+   ],
+   "width": 1.2,
+   "sign": -1,
+   "dir": -1,
+   "room": "lab_a"
+  },
+  "door_b": {
+   "hinge": [
+    7.5,
+    6.4
+   ],
+   "width": 1.2,
+   "sign": -1,
+   "dir": 1,
+   "room": "lab_b"
+  }
+ },
+ "robot_start": [
+  6.25,
+  1.0,
+  1.5707963267948966
+ ],
+ "objects": [
+  {
+   "name": "door_a",
+   "cls": "door",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    5.0,
+    7.0,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "mjcf",
+   "size": [
+    0.05,
+    1.2,
+    2.1
+   ]
+  },
+  {
+   "name": "door_b",
+   "cls": "door",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    7.5,
+    7.0,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "mjcf",
+   "size": [
+    0.05,
+    1.2,
+    2.1
+   ]
+  },
+  {
+   "name": "bench_a1",
+   "cls": "lab bench",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    2.5,
+    9.45,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "metal_office_desk",
+   "size": [
+    2.000001,
+    0.9472130000000001,
+    0.7875
+   ]
+  },
+  {
+   "name": "bench_a2",
+   "cls": "lab bench",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    2.2,
+    6.4,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "metal_office_desk",
+   "size": [
+    2.000001,
+    0.9472130000000001,
+    0.7875
+   ]
+  },
+  {
+   "name": "cabinet_a",
+   "cls": "storage cabinet",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    0.33,
+    7.6,
+    0
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "drawer_cabinet",
+   "size": [
+    0.4880840000000001,
+    1.141078,
+    1.881254
+   ]
+  },
+  {
+   "name": "shelf_a",
+   "cls": "shelf",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    0.75,
+    4.25,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "Shelf_01",
+   "size": [
+    1.003444,
+    0.256979,
+    2.08031
+   ]
+  },
+  {
+   "name": "fume_hood_a",
+   "cls": "fume hood",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    3.8,
+    4.5,
+    0
+   ],
+   "yaw": 3.141592653589793,
+   "model": "mjcf",
+   "size": [
+    1.44,
+    0.8,
+    2.28
+   ]
+  },
+  {
+   "name": "bottle_dark_a",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    1.75,
+    9.3,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07933440000000003,
+    0.07933440000000001,
+    0.1353952
+   ]
+  },
+  {
+   "name": "bottle_dark_d",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    1.9,
+    9.55,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.0798048,
+    0.07980480000000001,
+    0.1710768
+   ]
+  },
+  {
+   "name": "bottle_clear_c",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.05,
+    9.3,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07928640000000009,
+    0.0792864,
+    0.182592
+   ]
+  },
+  {
+   "name": "bottle_clear_b",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.2,
+    9.5,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07872639999999997,
+    0.0787264,
+    0.117984
+   ]
+  },
+  {
+   "name": "beaker_large",
+   "cls": "beaker",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.55,
+    9.35,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.17138560000000003,
+    0.1490592,
+    0.4997584
+   ]
+  },
+  {
+   "name": "beaker_med",
+   "cls": "beaker",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.8,
+    9.25,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.15452319999999997,
+    0.1452768,
+    0.1938352
+   ]
+  },
+  {
+   "name": "test_tube_rack",
+   "cls": "test tube rack",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    3.15,
+    9.5,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.2189792,
+    0.25247200000000003,
+    0.4758112
+   ]
+  },
+  {
+   "name": "bunsen_burner",
+   "cls": "bunsen burner",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    3.45,
+    9.3,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.12481920000000002,
+    0.14098880000000005,
+    0.2447008
+   ]
+  },
+  {
+   "name": "bleach_bottle_a",
+   "cls": "plastic bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    1.62,
+    9.72,
+    0.7875
+   ],
+   "yaw": 0.3,
+   "model": "bleach_bottle",
+   "size": [
+    0.10253289479653115,
+    0.08459776860658746,
+    0.293739
+   ]
+  },
+  {
+   "name": "bottle_dark_b",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    1.75,
+    6.25,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.0787264,
+    0.0787264,
+    0.117984
+   ]
+  },
+  {
+   "name": "beaker_small",
+   "cls": "beaker",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.05,
+    6.2,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.1004912,
+    0.09447680000000001,
+    0.11680000000000001
+   ]
+  },
+  {
+   "name": "bottle_clear_a",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.35,
+    6.3,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07933600000000007,
+    0.07933440000000001,
+    0.1094304
+   ]
+  },
+  {
+   "name": "bottle_dark_c",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.6,
+    6.5,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07928640000000003,
+    0.0792864,
+    0.182592
+   ]
+  },
+  {
+   "name": "gallon_jug_a",
+   "cls": "plastic bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.95,
+    6.3,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "plastic_bottle_gallon",
+   "size": [
+    0.16627999999999998,
+    0.126351,
+    0.274493
+   ]
+  },
+  {
+   "name": "spray_bottle_a",
+   "cls": "spray bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    1.45,
+    6.5,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "multi_cleaner_bottle",
+   "size": [
+    0.088472,
+    0.089751,
+    0.228563
+   ]
+  },
+  {
+   "name": "extinguisher_a",
+   "cls": "fire extinguisher",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    4.7,
+    9.7,
+    0
+   ],
+   "yaw": 3.141592653589793,
+   "model": "korean_fire_extinguisher_01",
+   "size": [
+    0.27995800000000004,
+    0.3674430000000001,
+    0.659251
+   ]
+  },
+  {
+   "name": "bench_b1",
+   "cls": "lab bench",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    10.0,
+    9.45,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "metal_office_desk",
+   "size": [
+    2.000001,
+    0.9472130000000001,
+    0.7875
+   ]
+  },
+  {
+   "name": "bench_b2",
+   "cls": "lab bench",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    10.3,
+    6.4,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "metal_office_desk",
+   "size": [
+    2.000001,
+    0.9472130000000001,
+    0.7875
+   ]
+  },
+  {
+   "name": "shelf_b",
+   "cls": "shelf",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    12.3,
+    7.6,
+    0
+   ],
+   "yaw": -1.5707963267948966,
+   "model": "Shelf_01",
+   "size": [
+    0.25697900000000007,
+    1.003444,
+    2.08031
+   ]
+  },
+  {
+   "name": "cabinet_b",
+   "cls": "storage cabinet",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    9.0,
+    4.33,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "drawer_cabinet",
+   "size": [
+    1.141078,
+    0.488084,
+    1.881254
+   ]
+  },
+  {
+   "name": "microscope_b1",
+   "cls": "microscope",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    9.4,
+    9.5,
+    0.7875
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "industrial_microscope",
+   "size": [
+    0.49809,
+    0.21453500000000003,
+    0.461744
+   ]
+  },
+  {
+   "name": "microscope_b2",
+   "cls": "microscope",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    9.95,
+    9.5,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "vintage_microscope",
+   "size": [
+    0.106799,
+    0.181875,
+    0.399553
+   ]
+  },
+  {
+   "name": "lamp_b",
+   "cls": "desk lamp",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    10.85,
+    9.75,
+    0.7875
+   ],
+   "yaw": 3.141592653589793,
+   "model": "desk_lamp_arm_01",
+   "size": [
+    0.20172900000000007,
+    0.613873,
+    0.892611
+   ]
+  },
+  {
+   "name": "medical_box_b",
+   "cls": "first aid kit",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    10.62,
+    9.35,
+    0.7875
+   ],
+   "yaw": 3.141592653589793,
+   "model": "medical_box",
+   "size": [
+    0.525482,
+    0.350169,
+    0.097512
+   ]
+  },
+  {
+   "name": "toolbox_b",
+   "cls": "toolbox",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    9.6,
+    6.4,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "metal_toolbox",
+   "size": [
+    0.40001,
+    0.270533,
+    0.304724
+   ]
+  },
+  {
+   "name": "spray_bottle_b",
+   "cls": "spray bottle",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    10.15,
+    6.25,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "multi_cleaner_bottle",
+   "size": [
+    0.088472,
+    0.089751,
+    0.228563
+   ]
+  },
+  {
+   "name": "bottle_clear_d",
+   "cls": "reagent bottle",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    10.45,
+    6.3,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07980480000000001,
+    0.07980480000000001,
+    0.1710768
+   ]
+  },
+  {
+   "name": "bottle_dark_e",
+   "cls": "reagent bottle",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    10.7,
+    6.5,
+    0.7875
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.0796288,
+    0.0796288,
+    0.18156
+   ]
+  },
+  {
+   "name": "bleach_bottle_b",
+   "cls": "plastic bottle",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    11.0,
+    6.3,
+    0.7875
+   ],
+   "yaw": 1.2,
+   "model": "bleach_bottle",
+   "size": [
+    0.08907963908575606,
+    0.10456471703833226,
+    0.293739
+   ]
+  },
+  {
+   "name": "crate_b",
+   "cls": "plastic crate",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    11.8,
+    4.5,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "plastic_crate_02",
+   "size": [
+    0.505502,
+    0.405502,
+    0.254089
+   ]
+  },
+  {
+   "name": "box_b",
+   "cls": "cardboard box",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    11.8,
+    5.35,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "cardboard_box_01",
+   "size": [
+    0.38702400000000003,
+    0.515871,
+    0.3418
+   ]
+  },
+  {
+   "name": "extinguisher_c",
+   "cls": "fire extinguisher",
+   "room": "corridor",
+   "movable": false,
+   "pos": [
+    5.25,
+    9.6,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "korean_fire_extinguisher_01",
+   "size": [
+    0.279958,
+    0.367443,
+    0.659251
+   ]
+  },
+  {
+   "name": "wet_sign_c",
+   "cls": "wet floor sign",
+   "room": "corridor",
+   "movable": false,
+   "pos": [
+    7.2,
+    9.7,
+    0
+   ],
+   "yaw": -0.4,
+   "model": "WetFloorSign_01",
+   "size": [
+    0.4159780159772737,
+    0.4470551871820601,
+    0.629544
+   ]
+  },
+  {
+   "name": "sofa",
+   "cls": "sofa",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    0.45,
+    1.9,
+    0
+   ],
+   "yaw": -1.5707963267948966,
+   "model": "Sofa_01",
+   "size": [
+    0.6580150000000001,
+    1.5714679999999999,
+    0.796515
+   ]
+  },
+  {
+   "name": "coffee_table",
+   "cls": "table",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    1.75,
+    1.9,
+    0
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "CoffeeTable_01",
+   "size": [
+    0.9728470000000001,
+    1.540011,
+    0.5232370000000001
+   ]
+  },
+  {
+   "name": "plant",
+   "cls": "potted plant",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    0.5,
+    3.45,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "potted_plant_02",
+   "size": [
+    0.701157,
+    0.6573869999999999,
+    0.841179
+   ]
+  },
+  {
+   "name": "reception_desk",
+   "cls": "desk",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    10.6,
+    3.0,
+    0
+   ],
+   "yaw": 3.141592653589793,
+   "model": "metal_office_desk",
+   "size": [
+    2.000001,
+    0.9472130000000003,
+    0.7875
+   ]
+  },
+  {
+   "name": "chair",
+   "cls": "chair",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    10.6,
+    3.6,
+    0
+   ],
+   "yaw": 3.141592653589793,
+   "model": "SchoolChair_01",
+   "size": [
+    0.5658540000000001,
+    0.6752540000000001,
+    1.006036
+   ]
+  },
+  {
+   "name": "trash_bins",
+   "cls": "trash can",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    3.8,
+    3.65,
+    0
+   ],
+   "yaw": 3.141592653589793,
+   "model": "metal_trash_can",
+   "size": [
+    1.77801,
+    0.5562900000000002,
+    0.906169
+   ]
+  },
+  {
+   "name": "hood_beaker",
+   "cls": "beaker",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    3.55,
+    4.45,
+    0.94
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.1004912,
+    0.09447680000000001,
+    0.11680000000000001
+   ]
+  },
+  {
+   "name": "hood_bottle_clear",
+   "cls": "reagent bottle",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    3.85,
+    4.4,
+    0.94
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07962879999999994,
+    0.0796288,
+    0.18156
+   ]
+  },
+  {
+   "name": "hood_tube_rack",
+   "cls": "test tube rack",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    4.2,
+    4.5,
+    0.94
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.446016,
+    0.080848,
+    0.193872
+   ]
+  },
+  {
+   "name": "binder_a",
+   "cls": "binder",
+   "room": "lab_a",
+   "movable": true,
+   "pos": [
+    2.95,
+    9.76,
+    0.788
+   ],
+   "yaw": 0.0,
+   "model": "binder_notebook",
+   "size": [
+    0.584029,
+    0.199958,
+    0.02529
+   ]
+  },
+  {
+   "name": "plant_small_a",
+   "cls": "small plant",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    3.55,
+    9.78,
+    0.788
+   ],
+   "yaw": 0.0,
+   "model": "potted_plant_04",
+   "size": [
+    0.167886,
+    0.184751,
+    0.267458
+   ]
+  },
+  {
+   "name": "chair_a",
+   "cls": "chair",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    1.0,
+    9.3,
+    0
+   ],
+   "yaw": -1.5707963267948966,
+   "model": "SchoolChair_01",
+   "size": [
+    0.675254,
+    0.565854,
+    1.006036
+   ]
+  },
+  {
+   "name": "crate_a",
+   "cls": "wooden crate",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    2.3,
+    4.36,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "wooden_crate_01",
+   "size": [
+    0.825272,
+    0.40895400000000004,
+    0.34961800000000004
+   ]
+  },
+  {
+   "name": "books_a",
+   "cls": "books",
+   "room": "lab_a",
+   "movable": false,
+   "pos": [
+    2.3,
+    4.36,
+    0.35
+   ],
+   "yaw": 0.0,
+   "model": "book_encyclopedia_set_01",
+   "size": [
+    0.551297,
+    0.16306199999999998,
+    0.237418
+   ]
+  },
+  {
+   "name": "beaker_b1",
+   "cls": "beaker",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    9.15,
+    9.2,
+    0.788
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.15452319999999997,
+    0.1452768,
+    0.1938352
+   ]
+  },
+  {
+   "name": "bottle_dark_b1",
+   "cls": "reagent bottle",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    9.72,
+    9.15,
+    0.788
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07933440000000003,
+    0.07933440000000001,
+    0.1353952
+   ]
+  },
+  {
+   "name": "bottle_clear_b1",
+   "cls": "reagent bottle",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    10.22,
+    9.15,
+    0.788
+   ],
+   "yaw": 0.0,
+   "model": "chemistry_set",
+   "size": [
+    0.07928640000000009,
+    0.0792864,
+    0.182592
+   ]
+  },
+  {
+   "name": "wrench_b",
+   "cls": "wrench",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    9.7,
+    6.72,
+    0.788
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "combination_wrench",
+   "size": [
+    0.336984,
+    0.05658100000000002,
+    0.021513
+   ]
+  },
+  {
+   "name": "spray_paint_b",
+   "cls": "spray paint cans",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    11.12,
+    6.7,
+    0.788
+   ],
+   "yaw": 0.0,
+   "model": "spray_paint_bottles",
+   "size": [
+    0.158166,
+    0.06564400000000001,
+    0.22864
+   ]
+  },
+  {
+   "name": "vice_b",
+   "cls": "bench vice",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    9.6,
+    6.07,
+    0.788
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "bench_vice_01",
+   "size": [
+    0.395721,
+    0.20048300000000005,
+    0.285149
+   ]
+  },
+  {
+   "name": "desk_b",
+   "cls": "desk",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    12.12,
+    6.3,
+    0
+   ],
+   "yaw": -1.5707963267948966,
+   "model": "SchoolDesk_01",
+   "size": [
+    0.545968,
+    0.711776,
+    0.88263
+   ]
+  },
+  {
+   "name": "binder_b",
+   "cls": "binder",
+   "room": "lab_b",
+   "movable": true,
+   "pos": [
+    12.12,
+    6.3,
+    0.75
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "binder_notebook",
+   "size": [
+    0.19995800000000002,
+    0.584029,
+    0.02529
+   ]
+  },
+  {
+   "name": "crate_b2",
+   "cls": "plastic crate",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    11.8,
+    4.5,
+    0.26
+   ],
+   "yaw": 0.0,
+   "model": "plastic_crate_03",
+   "size": [
+    0.481101,
+    0.264972,
+    0.265925
+   ]
+  },
+  {
+   "name": "wood_crate_b",
+   "cls": "wooden crate",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    10.6,
+    4.3,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "wooden_crate_01",
+   "size": [
+    0.825272,
+    0.40895400000000004,
+    0.34961800000000004
+   ]
+  },
+  {
+   "name": "crate_b3",
+   "cls": "plastic crate",
+   "room": "lab_b",
+   "movable": false,
+   "pos": [
+    10.45,
+    4.3,
+    0.35
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "plastic_crate_01",
+   "size": [
+    0.408004,
+    0.298,
+    0.264169
+   ]
+  },
+  {
+   "name": "sofa_2",
+   "cls": "sofa",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    2.2,
+    0.5,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "sofa_02",
+   "size": [
+    1.807167,
+    0.817751,
+    0.7094889999999999
+   ]
+  },
+  {
+   "name": "bookshelf",
+   "cls": "bookshelf",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    4.0,
+    0.36,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "wooden_bookshelf_worn",
+   "size": [
+    1.373952,
+    0.581302,
+    2.063442
+   ]
+  },
+  {
+   "name": "side_table",
+   "cls": "side table",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    0.55,
+    0.5,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "side_table_01",
+   "size": [
+    0.55,
+    0.45,
+    0.550662
+   ]
+  },
+  {
+   "name": "vase",
+   "cls": "vase",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    0.55,
+    0.5,
+    0.551
+   ],
+   "yaw": 0.0,
+   "model": "ceramic_vase_01",
+   "size": [
+    0.203634,
+    0.203636,
+    0.40026799999999996
+   ]
+  },
+  {
+   "name": "books_lobby",
+   "cls": "books",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    1.75,
+    1.6,
+    0.523
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "book_encyclopedia_set_01",
+   "size": [
+    0.163062,
+    0.551297,
+    0.237418
+   ]
+  },
+  {
+   "name": "chair_lobby",
+   "cls": "chair",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    2.8,
+    1.9,
+    0
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "SchoolChair_01",
+   "size": [
+    0.675254,
+    0.565854,
+    1.006036
+   ]
+  },
+  {
+   "name": "plant_big_1",
+   "cls": "potted plant",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    12.1,
+    3.65,
+    0
+   ],
+   "yaw": 0.0,
+   "model": "potted_plant_01",
+   "size": [
+    0.587387,
+    0.6335649999999999,
+    1.350164
+   ]
+  },
+  {
+   "name": "plant_big_2",
+   "cls": "potted plant",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    7.9,
+    3.65,
+    0
+   ],
+   "yaw": 1.0,
+   "model": "potted_plant_01",
+   "size": [
+    0.8504931150267838,
+    0.8365857477707038,
+    1.350164
+   ]
+  },
+  {
+   "name": "cabinet_lobby",
+   "cls": "cabinet",
+   "room": "lobby",
+   "movable": false,
+   "pos": [
+    12.09,
+    2.0,
+    0
+   ],
+   "yaw": 1.5707963267948966,
+   "model": "modern_wooden_cabinet",
+   "size": [
+    0.5200000000000001,
+    2.44,
+    0.6801419999999999
+   ]
+  },
+  {
+   "name": "binder_lobby",
+   "cls": "binder",
+   "room": "lobby",
+   "movable": true,
+   "pos": [
+    10.3,
+    3.0,
+    0.788
+   ],
+   "yaw": 0.3,
+   "model": "binder_notebook",
+   "size": [
+    0.6170358438911268,
+    0.3636195444687934,
+    0.02529
+   ]
+  },
+  {
+   "name": "occluder",
+   "cls": "occluder box",
+   "room": "none",
+   "movable": false,
+   "pos": [
+    0.0,
+    -3.0,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "model": "cardboard_box_01",
+   "size": [
+    0.29026799999999997,
+    0.38690325000000003,
+    0.25635
+   ]
+  }
+ ]
+}
