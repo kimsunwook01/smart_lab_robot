@@ -1,7 +1,8 @@
 # ---- course material / planning documents (not published)
 로봇비전_과제안내문.pdf
 PROJECT_PLAN.md
-figures/
+figures/*
+!figures/g1_vla_test/
 
 # ---- large or re-downloadable / re-generatable files (GitHub: 100 MB per file limit)
 weights/*
@@ -24,3 +25,9 @@ outputs/groot/
 
 # ---- YCB objects (downloaded on first use by g1_tasks.ycb_files, CC BY 4.0)
 assets/ycb/
+
+# ---- Demonstration datasets written by g1_vla_test.ipynb (section 11)
+datasets/
+
+# ---- GR00T fine-tuning checkpoints (g1_vla_test.ipynb section 11)
+outputs/groot_ft/

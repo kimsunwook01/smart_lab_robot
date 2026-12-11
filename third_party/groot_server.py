@@ -11,6 +11,7 @@ and raw bytes cross the connection (numpy 1.x / 2.x pickles are not compatible b
   {"cmd": "reset"} / {"cmd": "shutdown"}
 
 Usage: .venv/bin/python groot_server.py --model_path <dir> [--embodiment_tag REAL_G1] [--port 6021]
+       [--modality_config <file.py>]   (registers a NEW_EMBODIMENT config, e.g. third_party/g1_inspire_config.py)
 """
 import argparse
 import logging
@@ -35,7 +36,12 @@ def main():
     ap.add_argument("--embodiment_tag", default="REAL_G1")
     ap.add_argument("--port", type=int, default=6021)
     ap.add_argument("--device", default="cuda:0")
+    ap.add_argument("--modality_config", default=None)
     args = ap.parse_args()
+    if args.modality_config:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("modality_config", args.modality_config)
+        spec.loader.exec_module(importlib.util.module_from_spec(spec))
     from gr00t.policy.gr00t_policy import Gr00tPolicy
 
     t = time.time()

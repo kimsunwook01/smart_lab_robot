@@ -386,6 +386,17 @@ def add_table(spec, center, size, top_z, name="table"):
     return b
 
 
+def ycb_pose(name, xy, z, yaw=0.0):
+    """Body pos and quat that put the mesh's bottom-centre at (xy, z), turned by yaw about the vertical."""
+    lo, hi = _obj_bounds(ycb_files(name)[0])
+    c = (lo + hi) / 2
+    R = rot_z(yaw)
+    off = R @ np.array([c[0], c[1], lo[2]])
+    q = np.zeros(4)
+    mujoco.mju_mat2Quat(q, R.flatten())
+    return np.array([xy[0] - off[0], xy[1] - off[1], z - off[2]]), q
+
+
 def add_ycb(spec, name, xy, z, yaw=0.0, free=True):
     """YCB object as a free body whose mesh bottom-centre sits at (xy, z). Collision = convex hull of the mesh."""
     obj, png = ycb_files(name)
@@ -397,11 +408,8 @@ def add_ycb(spec, name, xy, z, yaw=0.0, free=True):
     spec.add_texture(name=f"tex_{name}", type=mujoco.mjtTexture.mjTEXTURE_2D, file=f"{name}.png")
     mat = spec.add_material(name=f"mat_{name}", specular=0.2, shininess=0.3)
     mat.textures[mujoco.mjtTextureRole.mjTEXROLE_RGB] = f"tex_{name}"
-    R = rot_z(yaw)
-    off = R @ np.array([c[0], c[1], lo[2]])
-    q = np.zeros(4)
-    mujoco.mju_mat2Quat(q, R.flatten())
-    b = spec.worldbody.add_body(name=name, pos=[xy[0] - off[0], xy[1] - off[1], z - off[2]], quat=q)
+    pos, q = ycb_pose(name, xy, z, yaw)
+    b = spec.worldbody.add_body(name=name, pos=pos.tolist(), quat=q)
     if free:
         b.add_freejoint(name=f"{name}_free")
     if name == "024_bowl":
@@ -450,14 +458,20 @@ def pick_scene_setup(spec):
         add_ycb(spec, name, xy, t["top_z"] + 0.001)
 
 
+def bowl_center(model, data, bowl="024_bowl"):
+    """World position of the bowl's rim centre at table height (accounts for the bowl's yaw)."""
+    lo, hi = _obj_bounds(ycb_files(bowl)[0])
+    c = (lo + hi) / 2
+    return data.body(bowl).xpos + data.body(bowl).xmat.reshape(3, 3) @ [c[0], c[1], 0.0]
+
+
 def pick_place_waypoints(model, data, target=PICK_TARGET, bowl="024_bowl"):
     """Waypoints (r_grasp site = object centre when grasped): raise the hand, come down on the object from above
     with the palm down, close, lift, carry over the bowl, lower, open, retract."""
     mujoco.mj_forward(model, data)
     c = data.geom_xpos[model.geom(f"{target}_geom").id].copy()     # mesh geom frame = object centre of mass
     top = PICK_TABLE["top_z"]
-    blo, bhi = _obj_bounds(ycb_files(bowl)[0])
-    bc = data.body(bowl).xpos + (blo + bhi) / 2 * [1, 1, 0]
+    bc = bowl_center(model, data, bowl)
     R, R0 = R_TOP_GRASP, R_HANDSHAKE
     raised = np.array([0.12, -0.26, top + 0.20])          # hand up beside the body, clear of the table edge
     over_bowl = np.array([bc[0], bc[1], top + 0.17])
@@ -475,8 +489,7 @@ def pick_place_waypoints(model, data, target=PICK_TARGET, bowl="024_bowl"):
 
 def object_in_bowl(model, data, target=PICK_TARGET, bowl="024_bowl"):
     p = data.geom_xpos[model.geom(f"{target}_geom").id]
-    blo, bhi = _obj_bounds(ycb_files(bowl)[0])
-    bc = data.body(bowl).xpos + (blo + bhi) / 2 * [1, 1, 0]
+    bc = bowl_center(model, data, bowl)
     return bool(np.hypot(*(p[:2] - bc[:2])) < 0.07 and p[2] < PICK_TABLE["top_z"] + 0.09), p
 
 
@@ -615,3 +628,159 @@ def settle(model, data, seconds=0.3):
     for _ in range(int(seconds / model.opt.timestep)):
         mujoco.mj_step(model, data)
     data.time = 0.0
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Demonstration data for fine-tuning: randomized pick-and-place episodes recorded at the control rate
+# ---------------------------------------------------------------------------------------------------------------
+# Target fruit -> instruction. Only the apple for now: the lighter, smaller orange slips out of this grasp
+# (5 of 8 dropped in a test) and stays on the table as a distractor.
+PICK_TASKS = {"013_apple": "pick up the apple and place it in the bowl"}
+# Sampling regions (x range, y range) for the bottom-centre of each object on the table
+PICK_REGIONS = {"target": ((0.30, 0.37), (-0.24, -0.14)),
+                "024_bowl": ((0.40, 0.48), (-0.05, 0.07)),
+                "other_fruit": ((0.44, 0.60), (0.14, 0.32)),
+                "005_tomato_soup_can": ((0.54, 0.62), (-0.34, -0.16))}
+# Recorded joints (the dataset's state and action vectors, in this order): 29 values
+HAND_JOINTS = ["index_proximal", "middle_proximal", "ring_proximal", "pinky_proximal",
+               "thumb_proximal_yaw", "thumb_proximal_pitch"]
+G1_LAYOUT = {
+    "left_arm": [f"left_{j}" for j in ("shoulder_pitch", "shoulder_roll", "shoulder_yaw", "elbow",
+                                       "wrist_roll", "wrist_pitch", "wrist_yaw")],
+    "right_arm": [f"right_{j}" for j in ("shoulder_pitch", "shoulder_roll", "shoulder_yaw", "elbow",
+                                         "wrist_roll", "wrist_pitch", "wrist_yaw")],
+    "waist": ["waist_yaw", "waist_roll", "waist_pitch"],
+    "left_hand": [f"L_{j}" for j in HAND_JOINTS],
+    "right_hand": [f"R_{j}" for j in HAND_JOINTS],
+}
+
+
+def layout_names():
+    return [n for names in G1_LAYOUT.values() for n in names]
+
+
+class G1Recorder:
+    """Reads the 29 recorded joints: state = joint positions, action = actuator targets (ctrl)."""
+
+    def __init__(self, model):
+        names = layout_names()
+        self.qadr = np.array([model.joint(n + "_joint").qposadr[0] for n in names])
+        self.act = np.array([model.actuator(n).id for n in names])
+
+    def state(self, data):
+        return data.qpos[self.qadr].astype(np.float32)
+
+    def action(self, data):
+        return data.ctrl[self.act].astype(np.float32)
+
+
+def _place(model, data, name, xy, yaw):
+    pos, q = ycb_pose(name, xy, PICK_TABLE["top_z"] + 0.001, yaw)
+    adr = model.joint(f"{name}_free").qposadr[0]
+    data.qpos[adr:adr + 3], data.qpos[adr + 3:adr + 7] = pos, q
+    data.qvel[model.joint(f"{name}_free").dofadr[0]:][:6] = 0
+
+
+def randomize_pick(model, data, rng, target=None, min_gap=0.13):
+    """Reset, choose the target fruit (from PICK_TASKS), sample object poses in PICK_REGIONS (rejecting overlaps),
+    settle the objects with the arms at rest. Returns the target name."""
+    target = target or str(rng.choice(list(PICK_TASKS)))
+    other = "017_orange" if target == "013_apple" else "013_apple"
+    regions = {target: PICK_REGIONS["target"], "024_bowl": PICK_REGIONS["024_bowl"],
+               other: PICK_REGIONS["other_fruit"], "005_tomato_soup_can": PICK_REGIONS["005_tomato_soup_can"]}
+    for _ in range(100):
+        xy = {n: np.array([rng.uniform(*rx), rng.uniform(*ry)]) for n, (rx, ry) in regions.items()}
+        names = list(xy)
+        if all(np.linalg.norm(xy[a] - xy[b]) > min_gap for i, a in enumerate(names) for b in names[i + 1:]):
+            break
+    mujoco.mj_resetData(model, data)
+    for n in names:
+        _place(model, data, n, xy[n], rng.uniform(0, 2 * np.pi))
+    settle(model, data)
+    return target
+
+
+def record_pick_episode(model, data, renderer, rng, fps=20, camera="policy_cam", time_jitter=0.15, tail=0.6):
+    """One randomized scripted pick-and-place episode, recorded at `fps` (the controller also runs at `fps`).
+    Returns dict(task, target, frames (T,H,W,3) uint8, state (T,29), action (T,29), success)."""
+    target = randomize_pick(model, data, rng)
+    wps = pick_place_waypoints(model, data, target=target)
+    wps = [(w[0] * rng.uniform(1 - time_jitter, 1 + time_jitter),) + tuple(w[1:]) for w in wps]
+    script = WaypointScript(model, wps, verbose=False)
+    rec = G1Recorder(model)
+    n_sub = int(round(1.0 / fps / model.opt.timestep))
+    frames, states, actions = [], [], []
+    while data.time < script.ends[-1] + tail:
+        renderer.update_scene(data, camera)
+        frames.append(renderer.render().copy())
+        states.append(rec.state(data))
+        script(model, data)
+        actions.append(rec.action(data))
+        for _ in range(n_sub):
+            mujoco.mj_step(model, data)
+    ok, _ = object_in_bowl(model, data, target=target)
+    return dict(task=PICK_TASKS[target], target=target, frames=np.stack(frames), state=np.stack(states),
+                action=np.stack(actions), success=ok, ik_err=max(script.ik_err))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Running a GR00T policy fine-tuned on that data (same joints, camera and rate as the recording)
+# ---------------------------------------------------------------------------------------------------------------
+class GrootJointRunner:
+    """run_viewer controller for a GR00T checkpoint fine-tuned on G1_LAYOUT data (third_party/g1_inspire_config.py).
+    client: anything with act(frames (T,H,W,3), {group: (D,)}, task) -> ({group: (horizon, D)}, ms).
+    Every `exec_horizon` control steps it renders policy_cam, queries the policy and then plays the chunk."""
+
+    def __init__(self, client, model, task, control_dt=0.05, exec_horizon=8, image_hw=(360, 640),
+                 camera="policy_cam"):
+        self.client, self.task, self.dt, self.h, self.camera = client, task, control_dt, exec_horizon, camera
+        self.rec = G1Recorder(model)
+        self.lo, self.hi = model.actuator_ctrlrange[self.rec.act].T
+        self.slices, k = {}, 0
+        for g, names in G1_LAYOUT.items():
+            self.slices[g] = slice(k, k + len(names))
+            k += len(names)
+        self.renderer = mujoco.Renderer(model, *image_hw)
+        self.next_t, self.chunk, self.k, self.latency_ms = 0.0, None, 0, []
+
+    def __call__(self, model, data):
+        if data.time + 1e-9 < self.next_t:
+            return
+        self.next_t = data.time + self.dt
+        if self.chunk is None or self.k >= self.h:
+            self.renderer.update_scene(data, self.camera)
+            frame = self.renderer.render()
+            st = self.rec.state(data)
+            self.chunk, ms = self.client.act(frame[None], {g: st[s] for g, s in self.slices.items()}, self.task)
+            self.k = 0
+            self.latency_ms.append(ms)
+        a = np.concatenate([self.chunk[g][min(self.k, len(self.chunk[g]) - 1)] for g in G1_LAYOUT])
+        data.ctrl[self.rec.act] = np.clip(a, self.lo, self.hi)
+        self.k += 1
+
+    def close(self):
+        self.renderer.close()
+
+
+def eval_pick_policy(model, data, make_runner, n=20, seconds=16.0, seed=1000, verbose=True):
+    """Closed-loop success rate on n randomized scenes (same distribution as the dataset, other seeds).
+    make_runner(model) -> controller with .close(); the scene is stepped like run_viewer (20 ms frames)."""
+    rng = np.random.default_rng(seed)
+    results = []
+    for i in range(n):
+        target = randomize_pick(model, data, rng)
+        runner = make_runner(model)
+        try:
+            while data.time < seconds:
+                runner(model, data)
+                for _ in range(10):
+                    mujoco.mj_step(model, data)
+        finally:
+            runner.close()
+        ok, p = object_in_bowl(model, data, target=target)
+        lifted = data.geom_xpos[model.geom(f"{target}_geom").id][2] > PICK_TABLE["top_z"] + 0.06
+        results.append(ok)
+        if verbose:
+            print(f"  scene {i:2d}: {'in the bowl' if ok else ('held up' if lifted else 'not in the bowl')}"
+                  f" | apple at {np.round(p, 2)}")
+    return float(np.mean(results)), results
