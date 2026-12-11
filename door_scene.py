@@ -20,6 +20,7 @@ Camera "policy_cam": training simulator.config.cameras (resolved_config) on d435
   URDF torso_link frame.
 """
 import math
+from pathlib import Path
 
 import mujoco
 import numpy as np
@@ -35,6 +36,14 @@ CAM_OFF_POS, CAM_OFF_QUAT = (0.0, 0.035, 0.0), (0.99955, 0.0, 0.0299955, 0.0)
 FOVY = math.degrees(2 * math.atan(1.4621 / 2 / 1.88))
 CAM_W, CAM_H = 384, 216
 
+# Optional door-like look (visual only, physics unchanged): robosuite textures (MIT), see ASSET_SOURCES.csv.
+TEX_DIR = Path(__file__).resolve().parent / "assets/textures/door"
+DOOR_LOOK = {   # material: (texture file, specular, shininess, geom name prefixes)
+    "door_wood": ("light-wood.png", 0.3, 0.2, ("door_panel_geom",)),
+    "door_wall": ("white-plaster.png", 0.05, 0.05, ("door_frame_",)),
+    "door_metal": ("steel-brushed.png", 0.8, 0.6, ("door_axle", "door_lever_", "door_latch_bolt")),
+}
+
 
 def _box(body, name, pos, half, rgba, mass=None, contype=1):
     g = body.add_geom(name=name, type=mujoco.mjtGeom.mjGEOM_BOX, pos=list(pos), size=list(half), rgba=list(rgba))
@@ -44,7 +53,25 @@ def _box(body, name, pos, half, rgba, mass=None, contype=1):
     return g
 
 
-def add_lever_door(spec):
+def _apply_door_look(spec):
+    """Texture the lever door: light wood panel, white plaster wall, brushed-steel lever / axle / latch."""
+    # Specs parsed from URDF have compiler.strippath on (directories are dropped from file names), so an absolute
+    # path does not survive: point texturedir at our folder instead when the scene has none of its own.
+    if not spec.compiler.texturedir:
+        spec.compiler.texturedir = str(TEX_DIR)
+    use_name = Path(spec.compiler.texturedir).resolve() == TEX_DIR
+    for mat, (fname, specular, shininess, prefixes) in DOOR_LOOK.items():
+        spec.add_texture(name=mat, type=mujoco.mjtTexture.mjTEXTURE_CUBE,
+                         file=fname if use_name else str(TEX_DIR / fname))
+        spec.add_material(name=mat, specular=specular, shininess=shininess).textures[
+            mujoco.mjtTextureRole.mjTEXROLE_RGB] = mat
+        for g in spec.geoms:
+            if g.name.startswith(prefixes):
+                g.material, g.rgba = mat, [1, 1, 1, 1]          # white rgba: show the texture unmodulated
+
+
+def add_lever_door(spec, textured=True):
+    """textured=False keeps the original flat colours."""
     hw, wall = W / 2, 2.7
     root = spec.worldbody.add_body(name="door_root", pos=list(DOOR_T))
     frame_rgba = (0.55, 0.45, 0.35, 1)
@@ -80,6 +107,8 @@ def add_lever_door(spec):
         a.gainprm[0] = kp                                  # ctrl stays 0 (the harness zeroes ctrl): bias holds target
         a.biasprm[0:3] = [kp * tgt, -kp, -kd]
         a.forcelimited, a.forcerange = mujoco.mjtLimited.mjLIMITED_TRUE, [-mx, mx]
+    if textured:
+        _apply_door_look(spec)
     return root
 
 

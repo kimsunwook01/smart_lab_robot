@@ -48,3 +48,4 @@ industrial_wall_lamp,"downloaded, not placed",https://polyhaven.com/a/industrial
 "MolmoBot code (MolmoBot/MolmoBot, third_party/MolmoBot)",VLA policy wrapper / model code (unchanged),https://github.com/allenai/MolmoBot,Allen Institute for AI,Apache-2.0,unchanged; served by third_party/molmobot_server.py
 "MolmoBot-RBY1Multitask checkpoint (model.pt, 20 GB)",zero-shot VLA,https://huggingface.co/allenai/MolmoBot-RBY1Multitask,Allen Institute for AI,Apache-2.0,none (not included in ZIP; download)
 lerobot/smolvla_base,VLA initialisation for fine-tuning,https://huggingface.co/lerobot/smolvla_base,Hugging Face LeRobot,Apache-2.0,fine-tuned on this scene's demonstrations -> runs/smolvla_rby1
+"door textures (light-wood, white-plaster, steel-brushed) in assets/textures/door",lever door panel / wall / lever + latch (door_scene.py),robosuite 1.4.0 https://github.com/ARISE-Initiative/robosuite,Stanford SVL / UT RPL,MIT (assets/licenses/robosuite-LICENSE.txt),copied unchanged
