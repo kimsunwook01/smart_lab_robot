@@ -17,3 +17,7 @@ runs/smolvla_rby1/checkpoints/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# ---- GR00T N1.7 (re-clonable code with its own .venv, server logs)
+third_party/Isaac-GR00T/
+outputs/groot/
