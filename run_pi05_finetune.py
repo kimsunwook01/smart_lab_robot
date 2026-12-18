@@ -44,7 +44,8 @@ def log(msg):
 
 
 def pi_env(**extra):
-    return dict(os.environ, OPENPI_DATA_HOME=str(ROOT / "weights/openpi"),
+    # PYTHONUNBUFFERED: train.py prints the loss lines to stdout, which is block-buffered when redirected
+    return dict(os.environ, OPENPI_DATA_HOME=str(ROOT / "weights/openpi"), PYTHONUNBUFFERED="1",
                 LD_LIBRARY_PATH=f"{FFMPEG_LIB}:{os.environ.get('LD_LIBRARY_PATH', '')}", **extra)
 
 
