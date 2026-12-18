@@ -31,3 +31,8 @@ datasets/
 
 # ---- GR00T fine-tuning checkpoints (g1_vla_test.ipynb section 11)
 outputs/groot_ft/
+
+# ---- openpi (pi0.5): re-clonable code with its own .venv, server logs, fine-tuning outputs
+third_party/openpi/
+outputs/pi05/
+outputs/pi05_ft/

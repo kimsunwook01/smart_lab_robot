@@ -762,6 +762,27 @@ class GrootJointRunner:
         self.renderer.close()
 
 
+JointPolicyRunner = GrootJointRunner          # the runner is not GR00T-specific: any client with act()
+
+
+class FlatPolicy:
+    """Adapter for a policy server that takes one concatenated state vector and returns one action array
+    (pi0.5, third_party/pi05_server.py): gives it the act() interface GrootJointRunner expects.
+    client: policy_client.PolicyClient."""
+
+    def __init__(self, client, video_key="ego_view", state_key="state", action_key="actions"):
+        self.client, self.video_key, self.state_key, self.action_key = client, video_key, state_key, action_key
+
+    def act(self, frames, state, task):
+        vec = np.concatenate([np.asarray(state[g], np.float32).ravel() for g in G1_LAYOUT])
+        out, ms = self.client.get_action({self.video_key: frames}, {self.state_key: vec}, task)
+        a, chunk, k = out[self.action_key], {}, 0
+        for g, names in G1_LAYOUT.items():
+            chunk[g] = a[:, k:k + len(names)]
+            k += len(names)
+        return chunk, ms
+
+
 def eval_pick_policy(model, data, make_runner, n=20, seconds=16.0, seed=1000, verbose=True):
     """Closed-loop success rate on n randomized scenes (same distribution as the dataset, other seeds).
     make_runner(model) -> controller with .close(); the scene is stepped like run_viewer (20 ms frames)."""
